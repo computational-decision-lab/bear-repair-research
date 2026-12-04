@@ -1,40 +1,173 @@
-# BEAR · 预算约束下的仓库修复研究
+# BEAR: Budgeted Evidence And Repair
 
-BEAR 是一套用于研究代码修复 Agent 的 Python 工具和评测流程。它将源码定位、补丁生成、验证和提交放在同一任务预算内，记录时间和工具调用究竟消耗在哪里，再用独立测试判断补丁是否解决问题。项目面向 [Google Gemma 4 Developer Agent Competition](https://www.kaggle.com/competitions/gemma-4-developer-agent/overview) 的离线运行环境，也提供可在本地独立执行的审计和检查诊断工具。
+BEAR is a research toolkit for studying repository-repair agents under task time limits. It packages a declarative coding agent, audits task and source evidence, runs frozen experiments, and checks submitted patches in an independent test environment. The goal is to distinguish a useful source repair from a plausible explanation, scratch-only change, stale test result, or empty patch.
 
-截至 2026 年 12 月 4 日，主赛和论文赛道的提交窗口均已结束。31B 固定流程与提前修改版本已完成主赛评分，最高公开分为 **0.13**。本仓库的配对开发实验与 Kaggle 榜单分数分别记录。论文赛道的历史材料见 [v6 稿件](revisions/20261112_v6/kaggle_writeup.md)，正式 Writeup 提交状态以 Kaggle 页面为准。
+The repository is not a hosted coding service, trading system, database application, or production repair product. It has command-line tools and offline experiment runners. Compute, model weights, evaluation data, and the competition harness are external dependencies.
 
-## 架构与数据流
+As of 2026-12-04, the Gemma 4 competition submission windows have closed. Kaggle records the 12B baseline at 0.05 and two 31B submissions at 0.13 public score each. These scores do not establish that the BEAR workflow caused an improvement. The paired development studies below are separate experiments.
+
+## System Context
 
 ```mermaid
 flowchart LR
-    Data["Kaggle 任务、快照和代码图"] --> Audit["数据审计与任务资格核验"]
-    Plan["冻结任务、策略与预算"] --> Build["构建 Agent ZIP"]
-    Agent["ADK YAML、提示词与 BEAR Skill"] --> Build
-    Audit --> Run["离线评测运行器"]
-    Build --> Run
-    Model["本地 Gemma 4 推理服务"] <--> Run
-    Run --> Workspace["修复环境：定位、修改、局部检查"]
-    Workspace --> Patch["工作区补丁"]
-    Patch --> Verify["独立环境与外部测试"]
-    Run --> Trace["工具与时间轨迹"]
-    Verify --> Report["哈希核验、结果复核与配对分析"]
-    Trace --> Report
+    Researcher[Researcher] --> BEAR[BEAR tools and experiment plans]
+    Competition[Kaggle task data, snapshots, graphs, model mount] --> BEAR
+    BEAR --> Agent[Declarative agent package]
+    Agent --> Runner[Offline ADK and swegemma runner]
+    Model[Local vLLM Gemma service] <--> Runner
+    Runner --> Workspace[Task workspace and patch]
+    Workspace --> Verifier[Independent patch verifier]
+    Runner --> Records[Raw result and trace records]
+    Verifier --> Records
+    Records --> Review[Hash-bound review and paired analysis]
+    Review --> Researcher
 ```
 
-| 层 | 职责与实现 |
+The evaluator, official data, and model are outside this repository. BEAR stages a private offline run on the competition platform, validates frozen assets before inference, and analyzes downloaded results afterward. There is no public HTTP API, database, message queue, persistent daemon, or independent deployment target.
+
+## Architecture
+
+```mermaid
+flowchart TB
+    subgraph Protocol[Experimental protocol]
+        Qualification[Task and environment qualification]
+        Plan[Frozen tasks, policies, order, limits]
+        Qualification --> Plan
+    end
+    subgraph Package[Agent package]
+        YAML[agent.yaml and eval_config.yaml]
+        Prompt[Prompts and sampling]
+        Skill[BEAR retrieval and adviser]
+    end
+    subgraph Execution[Evaluation run]
+        Stage[Build and offline bootstrap]
+        Compile[ADK validation and tool declarations]
+        Inference[Sequential task runner]
+        Patch[Workspace patch extraction]
+        Verify[Fresh independent test environment]
+        Stage --> Compile --> Inference --> Patch --> Verify
+    end
+    subgraph Evidence[Review and analysis]
+        Hashes[Input, environment and asset hashes]
+        Trace[ATIF traces and request audit]
+        Decisions[Per-assignment review]
+        Paired[Paired outcomes and runtime projection]
+        Hashes --> Decisions
+        Trace --> Decisions
+        Decisions --> Paired
+    end
+    Plan --> Stage
+    YAML --> Compile
+    Prompt --> Compile
+    Skill --> Compile
+    Inference --> Trace
+    Patch --> Decisions
+    Verify --> Decisions
+```
+
+| Component | Responsibility | Implementation and boundary |
+| --- | --- | --- |
+| Qualification and audit | Test empty-patch/reference controls, source import origin, graph coverage, and environment identity before interpreting repair runs. | [`qualify_pilot.py`](scripts/qualify_pilot.py), [`audit_evidence.py`](scripts/audit_evidence.py), [`audit_snapshot.py`](scripts/audit_snapshot.py). Qualification is evidence about the evaluation setup, not agent accuracy. |
+| Agent package | Declare model, tools, prompts, sampling settings, Skill scripts, and task limits. | [`submission/agent.yaml`](submission/agent.yaml), [`submission/eval_config.yaml`](submission/eval_config.yaml), and [`build_submission.py`](scripts/build_submission.py). |
+| BEAR Skill | Retrieve Python symbols by lexical/AST overlap and optionally rank actions using a per-task heuristic. | [`bear.py`](submission/skills/bear-tools/scripts/bear.py). The adviser uses hand-authored priors and is not a calibrated probability or enforceable global scheduler. |
+| Offline runtime | Materialize the package, validate declarations, start a local model server, and evaluate frozen assignments. | [`bootstrap_runtime.py`](kaggle/bootstrap_runtime.py), [`run_architecture.py`](kaggle/run_architecture.py), and [`stage_architecture_experiment.py`](scripts/stage_architecture_experiment.py). Requires Kaggle infrastructure and competition assets. |
+| Review and analysis | Classify independent test outcomes, check source scope and artifact identity, and compare paired runs. | [`pilot_results.py`](scripts/pilot_results.py), [`check_architecture_identity.py`](scripts/check_architecture_identity.py), and [`analyze_main_time_budget.py`](scripts/analyze_main_time_budget.py). The analysis gate requires complete reviewed results. |
+| Check diagnostics | Record whether a Python check executed against current and HEAD source and whether an assertion has a supported syntactic link to an observed call. | [`bearcheck` documentation](docs/BEARCHECK_PACKAGE.md). This is a bounded diagnostic, not a sandbox or semantic oracle. |
+
+### Run Lifecycle
+
+```mermaid
+sequenceDiagram
+    participant E as Experiment plan
+    participant S as Stager
+    participant K as Kaggle runner
+    participant M as Local model server
+    participant A as Agent and task workspace
+    participant V as Independent verifier
+    participant R as Reviewer and analyzer
+    E->>S: freeze policies, assignments, input hashes
+    S->>K: upload private offline experiment
+    K->>K: install pinned cache and validate environment
+    K->>M: load competition model
+    loop Frozen assignments in registered order
+        M-->>A: model response and tool calls
+        A->>A: locate, edit, test and submit
+        A->>V: source patch
+        V-->>K: independent test result
+        K->>K: persist raw result and trace
+    end
+    K-->>R: terminal run artifacts
+    R->>R: identity checks, review, paired analysis
+```
+
+Each experiment is versioned in a new staging directory. The runner checks frozen model and asset identity, logs actual model request parameters and per-task phase duration, writes results as it progresses, and stops the server in a `finally` block. A collector waits for a terminal platform status before downloading. The collector currently has no automatic recovery if terminal download or identity verification fails; collection must then be retried manually without rerunning inference.
+
+## Design and Evidence
+
+### Correctness and data integrity
+
+An accepted harness result alone is not sufficient for architectural analysis. The project separately checks for a non-empty repository implementation patch, independent test acceptance, a qualified task, a matching environment, and intact raw/trace assets. Review decisions bind to raw result and trace SHA-256 hashes. Incomplete or infrastructure-failed pairs remain visible and close the analysis gate.
+
+The qualification process uses an empty-patch negative control, a passing public reference-patch control, and workspace-source import checks. Those checks reduce known evaluation errors but do not prove the external test suite is a complete semantic oracle.
+
+### Observability
+
+Run artifacts include:
+
+| Artifact | Recorded evidence |
 | --- | --- |
-| 数据与资格核验 | 对官方任务和代码图做模块覆盖与检索审计。可评分任务要求空补丁控制失败、公开参考补丁通过，以及验证过程使用工作区源码。[审计入口](scripts/audit_evidence.py) · [资格判定](scripts/qualify_pilot.py) |
-| Agent 与工具 | YAML 声明模型、提示词、原生工具与预算。BEAR Skill 对当前仓库做词法与 Python AST 检索，依据剩余时间、动作成本先验和工作区差异指纹给出启发式建议。固定流程使用相同工具，按提示词完成定位、编辑、验证和提交。[Agent 配置](submission/agent.yaml) · [Skill 实现](submission/skills/bear-tools/scripts/bear.py) |
-| 推理与验证 | Kaggle 运行器通过 Google ADK 和官方 `swegemma` harness 构建任务环境，使用 vLLM 在离线环境服务 Gemma 4。Agent 可执行局部检查，独立验证环境应用补丁并运行外部测试。开发评测采用 subprocess 后端，官方主赛配置见赛事文档。[运行器](kaggle/run_architecture.py) · [运行环境与复现](docs/ARCHITECTURE_REPRODUCTION.md) |
-| 证据与统计 | 保存补丁、测试输出、ATIF 轨迹及资产哈希，区分超时、空补丁、测试拒绝和环境异常。配对实验在同一题上比较策略，31B 预算实验按仓库分层估算 120 题串行耗时。[产物核验](scripts/check_architecture_identity.py) · [预算分析](scripts/analyze_main_time_budget.py) |
-| 检查诊断 | `bearcheck` 可对照工作区和 Git HEAD 执行同一检查，记录调用、断言和源码版本。断言契约仅覆盖有限的语法形式，诊断结果中的机械证据由外部测试或人工复核补充。[工具与 API](docs/BEARCHECK_PACKAGE.md) |
+| `run_manifest.json` | Plan, model/runtime versions, task-file hash, environment identity, source and built-agent hashes |
+| `architecture_runs.json` | One compact result per policy/task assignment |
+| `per_run/<policy>/<task>.json` | Raw patch, test output, status, tool counts, elapsed time |
+| `results/<policy>/traces/` | ATIF tool calls and observations |
+| `model_request_audit.jsonl` | Tool declarations, request generation settings, request status and time |
+| `agent_phase_metrics.jsonl` | Agent phase duration including per-task setup/cleanup, excluding external verification |
+| review JSON | Per-assignment decision bound to the raw result and trace hashes |
 
-项目采用 Python 命令行、YAML 配置、JSON/JSONL 记录及 ZIP 交付格式。Kaggle 阶段使用平台提供的模型、数据和沙箱，不涉及独立 Web 服务、数据库或生产部署。
+Platform kernel state is the run health signal. There is no application health endpoint, alerting integration, or service-level dashboard.
 
-## 快速开始
+### Performance methodology
 
-以下命令从仓库根目录执行。证据审计与诊断示例需要 Python 3.10+ 和 Git，可在没有 Kaggle 凭证、GPU 或官方任务文件的环境运行。
+The runner serializes frozen task assignments while the model server uses the platform's four-L4 tensor-parallel configuration. There is no horizontally scalable task queue or measured concurrent-throughput guarantee. Timing reports separate model startup, Agent phase, request calls, and independent verification. The official overall time budget and the per-task Agent limit are different clocks.
+
+The 31B budget study used 23 public development issues and 10,000 bootstrap draws stratified by repository to project 120 sequential tasks. The estimated 95th-percentile totals were 7.48, 8.77, and 11.05 hours for 4-, 5-, and 8-minute limits. The 8-minute estimate had 1 of 10,000 draws at or above 12 hours. These estimates are not measurements of the hidden competition run and do not constitute a service SLO.
+
+The CPU benchmark [`benchmark_runtime_cost.py`](scripts/benchmark_runtime_cost.py) measures source snapshot/fingerprint/search overhead only. It does not run Gemma, repair tasks, or establish end-to-end latency or throughput.
+
+## Research Results
+
+| Evaluation | Observed result | Interpretation |
+| --- | --- | --- |
+| Kaggle public submissions | 12B baseline 0.05; 31B fixed 0.13; 31B early-modification prompt 0.13 | Model size and prompt differ from baseline. No causal BEAR gain is established. |
+| 12B frozen 23-issue holdout | Fixed 9/23; official-prompt adaptation 9/23; staged-history 9/23; staged-compact 8/23 | The selected staged approach did not outperform fixed. The paired interval is wide and includes a modest gain and a meaningful deficit. |
+| 31B time-budget comparison | 4 minutes 12/23; 5 minutes 10/23; 8 minutes 11/23 | Neither longer budget achieved the registered net gain of two tasks. |
+| 129-task localization audit | BM25 changed-module hit@10: 85/129 | This is retrieval coverage, not repair success. |
+| `bearcheck` designed cases | 64 structured templates across supported, negative, and unsupported forms | These are related designed cases, not 64 independent repairs or an accuracy estimate. |
+| Real-check replay | 10 retrospective invocations; no added contract certificates | Applicability was limited on the observed checks. This is an exposed-development replay, not a held-out accuracy estimate. |
+
+The BEAR adviser was not called in the initial six-task adaptive pilot. No current experiment demonstrates that its budget decisions improve repair acceptance. LoRA training and cross-task global scheduling have not been implemented.
+
+For details see the [v7 holdout report](revisions/20261117_v7/research_update.md), [v8 matched-prompt report](revisions/20261117_v8/research_update.md), [23-issue reviewed results](docs/RESERVED23_REVIEW_20261113_ZH.md), [31B budget analysis](results/main_time_budget_31b_final_analysis_20261201.json), and [competition status](docs/MAIN_COMPETITION_NEXT_STEPS_ZH.md).
+
+## Capability Status
+
+| Capability | Status | Constraint |
+| --- | --- | --- |
+| Graph/source audits and qualification | **Implemented** | Raw task data and repository snapshots must be acquired under competition terms. |
+| Declarative agent packaging | **Implemented** | Package builds locally; official scoring requires the external evaluator. |
+| Lexical/AST retrieval | **Implemented** | Python-only, token-overlap heuristic; no trained semantic retriever. |
+| Per-task adviser | **Experimental** | Hand-authored priors, uncalibrated, advisory only, not globally budget-aware. |
+| Hash-bound experiment runner and analysis | **Implemented** | Requires official model/data/dependency mounts and platform execution. |
+| `bearcheck` partial execution diagnostics | **Partially implemented** | Supports a restricted syntax subset and conservatively abstains. Cannot decide semantic relevance. |
+| Production service, REST API, database, auth system | **Not implemented** | The repository is a research CLI/experiment toolkit. |
+| Automated backups, alerts, HA or crash-resume | **Not implemented** | Platform state and versioned artifacts support manual investigation only. |
+| LoRA, calibrated repair model, global scheduler | **Planned research** | No trained model or validated implementation is included. |
+
+## Getting Started
+
+### Dependency-light local checks
+
+Python 3.10+ and Git are sufficient for the evidence audit fixture and generic diagnostic demo. From the repository root:
 
 ```bash
 python3 -m unittest discover -s tests -p 'test_evidence_audit.py' -v
@@ -42,14 +175,15 @@ python3 scripts/verify_results.py
 python3 examples/assertion_contract_demo.py
 ```
 
-生成候选 Agent ZIP。解包后，`agent.yaml` 与 `eval_config.yaml` 位于根目录。默认模板声明 Gemma 4 E4B，已评分的主赛固定流程使用 31B。
+The package builder needs PyYAML:
 
 ```bash
+python3 -m pip install PyYAML
 python3 scripts/build_submission.py --policy fixed --output artifacts/local_fixed
 unzip -t artifacts/local_fixed.zip
 ```
 
-生成独立的 `bearcheck` 源码包并运行 CLI 帮助。执行自定义检查时，检查脚本会以调用者权限运行，应使用可信脚本及独立的工作区。
+Build the standalone diagnostic package:
 
 ```bash
 python3 scripts/build_bearcheck_package.py --output /tmp/bearcheck-local.zip
@@ -58,46 +192,64 @@ unzip -q /tmp/bearcheck-local.zip -d "$bearcheck_dir"
 (cd "$bearcheck_dir" && python3 -m bearcheck --help)
 ```
 
-## 复现与测试
+### Official data and offline evaluation
 
-- **本地验证。** `python3 scripts/verify_results.py` 从随仓库提供的派生数据复算论文统计。测试覆盖检索、断言契约、源码路径约束、Agent 包结构、ADK 编译和配对分析。完整测试使用 Python 3.12、官方 `adk-submission` 0.2.13、`google-adk` 1.36.1、PyYAML、jsonschema 及其依赖。部分回归测试还读取原实验记录和任务清单，需要先取得相应归档与官方数据。运行命令为 `python -m unittest discover -s tests -v`。[依赖与验证方法](docs/ARCHITECTURE_REPRODUCTION.md)
-- **从原始数据复算。** 在安装 `kagglesdk` 且有赛事数据访问权限的环境运行下载脚本。认证读取环境变量 `KAGGLE_API_TOKEN` 或本机 `~/.kaggle/access_token`。下载脚本默认写入 `data/official/`。[数据入口](scripts/fetch_competition.py) · [来源与许可](docs/SOURCES.md)
+Raw data retrieval needs an installed Kaggle SDK and an account with competition data access. The client reads `KAGGLE_API_TOKEN` or `~/.kaggle/access_token`. It writes to `data/official/`, excluded from Git.
 
 ```bash
-python3 scripts/fetch_competition.py
 python3 scripts/fetch_competition.py --download tasks.jsonl HARNESS_README.md
 python3 scripts/fetch_competition.py --group graphs
 python3 scripts/audit_evidence.py
 python3 scripts/verify_results.py
 ```
 
-完整快照符号覆盖复算还需要通过同一下载入口获取 `snapshots/httpx_3672.tgz` 和 `snapshots/fastapi_14479.tgz`，再分别执行 `python3 scripts/audit_snapshot.py` 和 `python3 scripts/audit_snapshot.py --instance-id fastapi_14479`。
+Full snapshot symbol-coverage reproduction additionally needs `snapshots/httpx_3672.tgz` and `snapshots/fastapi_14479.tgz`. The full historical ADK tests require Python 3.12, `adk-submission` 0.2.13, `google-adk` 1.36.1, `swegemma` 0.2.11, and their dependencies. There is no root requirements/lock file. `vendor/`, `.venv/`, official task data, and model weights are intentionally absent from the release. Several integration tests also require private historical traces/results and official task manifests; they are not clean-clone tests.
 
-- **Kaggle 历史评测运行方式。** 冻结配置和文件哈希后，通过官方 wheel、模型挂载、数据集和依赖缓存启动私有离线运行。先核对编译和实际生效的预算，再运行资格已通过的任务。读取平台回执中的实际实验地址，收集终态产物并检查文件、环境和题库哈希。官方阶段的算力、赛事数据访问和评测可用性受 Kaggle 管理。[离线复现说明](docs/PILOT.md) · [31B 评测配置](scripts/stage_main_time_budget.py)
+GPU experiments require an authorized platform account, current accelerator quota, offline model and data mounts, and the pinned CPU-built runtime cache. The staged runner uses sequential assignment order, hashes the actual mounted task file and writes terminal records under a versioned output directory. A session status alone is not a score. See [runtime reproduction](docs/PILOT.md) and [experiment reproduction](docs/ARCHITECTURE_REPRODUCTION.md).
 
-## 结果与局限
+## Reliability and Security Boundaries
 
-| 范围 | 已观察到的结果 |
-| --- | --- |
-| 官方主赛公榜 | 12B 基准 **0.05**，两份 31B 提交均为 **0.13**。 |
-| 12B 保留题配对评测 | 23 题上固定流程、官方提示词适配和保留历史的两阶段流程均为 **9/23**，压缩历史的两阶段流程为 **8/23**。 |
-| 31B 预算配对评测 | 23 道公开开发题，每题 4、5、8 分钟分别通过 **12/23、10/23、11/23**。两份延时版本均未达到预设提升门槛。按本地开发轨迹模拟，120 题总时长的 95 分位数约为 **7.48、8.77、11.05 小时**，实际评分环境的耗时仍取决于隐藏题与平台。 |
-| 检索审计 | 129 题中，问题文本 BM25 前十检索命中参考补丁修改模块 **85/129**。该指标衡量定位覆盖。 |
+- Runtime bootstrap verifies cached wheel hashes and creates an isolated Python 3.12 environment. The experiment runner records device/runtime identity, validates built-agent hashes and shuts down the model server in a `finally` block.
+- Frozen schedules and complete-artifact checks prevent silent assignment drift. Agent failures are not automatically retried. Transient request retries are supplied by the external harness, not a BEAR-wide recovery controller.
+- The result collector waits for terminal status and checks identity, but a failed download currently needs manual recovery. There is no alerting or automatic resume.
+- Kaggle credentials must remain outside source, experiment packages and logs. Private tokens should be revoked if pasted into chat, code, shell history or artifacts.
+- `bearcheck` runs supplied Python with the caller's permissions. It is neither a sandbox nor a security boundary. Use only trusted checks inside the separately configured workspace.
+- The release repository is curated. It does not include official raw task content, hidden tests, source snapshots, raw model traces, wheelhouse binaries or credentials.
 
-结果来源见 [12B 保留题报告](revisions/20261117_v7/research_update.md)、[31B 复核结果](results/main_time_budget_31b_final_analysis_20261201.json) 和 [主赛交接](docs/MAIN_COMPETITION_NEXT_STEPS_ZH.md)。
+## Repository Map
 
-预算建议器采用手工先验，最早六次 BEAR 运行均未调用它。现有结果尚未证明 BEAR 提高修复通过率。配对实验的题量、仓库覆盖与种子数量有限，外推要另行验证。断言检查可诊断部分执行证据，在真实检查回放中经常弃权。当前未训练 LoRA，跨任务预算调度仍是后续研究方向。
+```text
+architecture/       Runtime and diagnostic implementations
+configs/            Frozen plans, schedules and qualifications
+docs/               Reproduction, design, results and evidence boundaries
+examples/            Generic local demonstrations
+kaggle/              Offline bootstrap, evaluator runners and kernel metadata
+manuscript/          Paper source and selected figures
+resources/           Bearcheck source package and generic reproduction helpers
+results/              Allowlisted derived audit and analysis records
+revisions/            Frozen paper and post-deadline research snapshots
+scripts/              Build, qualify, stage, collect, review and analysis CLIs
+submission/           Agent YAML, prompts, sampling and BEAR Skill
+tests/                Unit, compiler-contract, trace and analysis tests
+```
 
-## 目录与许可
+Results are curated, not copied wholesale from the development workspace. Some dated experiment documents preserve status as of their own timestamp; prefer the final hash-bound analysis for the 31B budget study and the v7/v8 reports for post-deadline research. The v6 paper is the frozen Paper Track artifact.
 
-| 目录 | 内容 |
-| --- | --- |
-| `submission/` | Agent YAML、采样预算、提示词和原生 Skill |
-| `architecture/`、`resources/`、`examples/` | 运行与诊断原型、`bearcheck` 包骨架和通用示例 |
-| `configs/`、`scripts/`、`kaggle/` | 冻结实验计划、构建与分析脚本、离线评测源代码 |
-| `tests/`、`results/` | 测试与可共享的派生审计记录 |
-| `docs/`、`manuscript/`、`revisions/` | 技术说明、论文源稿和历史快照 |
+## Roadmap
 
-提交流程或评测变更时，报告配置、样本、运行版本和独立测试结果，保留失败项与原始分母。使用通用 fixture 覆盖可复现的代码行为，官方数据与运行归档按其资料条款获取。
+1. Make the default test suite reproducible without private raw-run artifacts; isolate private-data integration tests behind an explicit target.
+2. Make result collection resumable after download/identity failures and validate mounted task identity in the generic collector.
+3. Add a reproducible dependency manifest for the local ADK test environment.
+4. Reassess adviser activation with pre-registered multi-repository, multi-seed experiments before calibrating or training a repairability model.
+5. Consider global task-budget scheduling or LoRA only after an independent repair-acceptance gain is established.
 
-原创代码、派生研究记录和论文材料采用 Apache-2.0。官方数据、模型和第三方依赖保留各自的许可。[LICENSE](LICENSE) · [第三方声明](THIRD_PARTY_NOTICES.md)
+## Further Reading and License
+
+- [Architecture experiments and interpretation](docs/ARCHITECTURE_EXPERIMENTS.md)
+- [Reproduction and provenance](docs/ARCHITECTURE_REPRODUCTION.md)
+- [BEARcheck scope and evidence](docs/BEARCHECK_PACKAGE.md)
+- [Evidence contract](docs/EVIDENCE_CONTRACT_V1.md)
+- [Data sources and terms](docs/SOURCES.md)
+- [Frozen v6 paper](revisions/20261112_v6/kaggle_writeup.md) and [post-deadline v7 report](revisions/20261117_v7/research_update.md)
+
+Original BEAR source, derived research records and manuscript material are licensed under Apache-2.0. Official competition data, model weights and third-party dependencies retain their own terms. See [LICENSE](LICENSE) and [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md).
