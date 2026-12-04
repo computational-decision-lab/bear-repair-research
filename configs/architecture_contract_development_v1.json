@@ -1,0 +1,68 @@
+{
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "seed": 42,
+  "max_tool_calls": 40,
+  "per_task_seconds": 240,
+  "max_turns": 60,
+  "tasks": [
+    {
+      "instance_id": "fastapi_14479",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7"
+    },
+    {
+      "instance_id": "fastapi_14962",
+      "repo": "fastapi/fastapi",
+      "base_commit": "1e78a36b7310003f0ff634627d8a7bc53c6ccdee"
+    },
+    {
+      "instance_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "base_commit": "577def22dd83b999c5937cb2bf2ed49600943325"
+    },
+    {
+      "instance_id": "rich_3935",
+      "repo": "Textualize/rich",
+      "base_commit": "fe55a131c2780fa856464ad04d7d6dc8a1079b72"
+    },
+    {
+      "instance_id": "requests_7315",
+      "repo": "psf/requests",
+      "base_commit": "6360477c52303c9445b45fa8744b02d05a2f0905"
+    },
+    {
+      "instance_id": "requests_7433",
+      "repo": "psf/requests",
+      "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca"
+    }
+  ],
+  "primary_endpoint": "Qualified external test acceptance with a nonempty source patch; agent-induced syntax/import faults are failures.",
+  "infra_rule": "Keep all raw outcomes. Exclude unresolved infrastructure/qualification errors from matched comparison; retry zero-call infrastructure faults with identical assets and label sensitivity results.",
+  "created_utc": "2026-11-12T14:35:05.646471+00:00",
+  "stage": "postfreeze_development_assertion_contract_v1",
+  "policies": [
+    "fixed",
+    "official_prompt",
+    "contract_current_control",
+    "contract_paired_control",
+    "contract_paired"
+  ],
+  "primary_contrast": {
+    "candidate": "contract_paired",
+    "control": "contract_paired_control"
+  },
+  "purpose": "New user-requested development direction after reserved23 freeze. Test executed-assertion and result-link feedback separately from the fixed old slow-helper round; all model agents use equal shared time and same base. This is not a conditionally launched old fast backup and does not alter original pool selection or reserved23 evaluation.",
+  "paired_controls": "All three contract_* policies use identical new installer/coder prompts and native tool permissions. current_control and paired_control share frozen v4; only HEAD setting differs. contract_paired adds optional assertion contract diagnostics and implementation overhead; account for measured time, support abstentions and nonadherence.",
+  "selection": "Development only; no guaranteed winner. Candidate qualifies for independent expansion only if complete reviewed external accepted count strictly exceeds fixed, official_prompt, contract_current_control and contract_paired_control; no filtering by tool invocation. Reject any unresolved classification. New results never select a new method for the already running reserved23 endpoint.",
+  "launch_condition": "Only after CPU installation/real ADK preflight succeeds, use GPU slots as existing reserved23 shards finish; never exceed two active GPU sessions. No duplicate pushes, no interruption of original cohort. If before-deadline timing is insufficient retain as registered future work.",
+  "new_task_evaluation": "If strict gate is satisfied, freeze this exact built configuration on separately registered untouched tasks, not the reserved23 cohort. Require all assignments and keep negative results. Otherwise no expansion or efficacy claim.",
+  "secondary_metrics": [
+    "actual installer/helper invocations",
+    "mechanical diagnostic versus independently reviewed relevance",
+    "unsupported script shapes",
+    "phase/setup/helper costs",
+    "protected-test edits",
+    "source patch acceptance"
+  ],
+  "limitations": "New method extends established assertion slicing/taint and reproduction checks. Synthetic conformance and real integration fixtures are not repair gains. Reused six development issues, one seed, exploratory comparisons; no calibrated EVI estimator or global-budget optimum. Preserve every previous negative result."
+}

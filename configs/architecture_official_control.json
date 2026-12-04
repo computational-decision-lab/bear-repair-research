@@ -1,0 +1,8 @@
+{
+  "created_utc": "2026-11-12T08:13:30Z",
+  "timing": "No new architecture repair outcomes have been downloaded or inspected.",
+  "control": "Official starter system prompt, adapted to E4B/no-LoRA, the same nine native tools, and the study sampling/time configuration. No optional analyzer or example adapter. This is a prompt/control adaptation, not reproduction of the full official submitted agent.",
+  "purpose": "Prevent claiming advantage only over a weak custom prompt. Include this stronger independent control in new-task evaluation, regardless of which development variant wins.",
+  "prompt_path": "data/official/sample_submission/prompts/system.md",
+  "prompt_sha256": "f1cbf7943ee9687382321b1dfd9cd88581d608c1c8b8e6ea61a763bd1a3234af"
+}

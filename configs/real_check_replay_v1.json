@@ -1,0 +1,138 @@
+{
+  "registered_utc": "2026-11-12T15:18:58.078650+00:00",
+  "study": "Retrospective diagnostic replay of every helper invocation in the frozen source-witness development round",
+  "cases": [
+    {
+      "instance_id": "fastapi_14479",
+      "policy": "witness_current",
+      "check_step": 11,
+      "witness_write_step": 10,
+      "witness_sha256": "e62dca06fab37a8d0518790cb81a15ae4f41816504e68c0f5e5248e32de83912",
+      "trace_sha256": "f97ea439c676c85d1fd57679aed78befb85395e7de305b950048d886377503ef",
+      "snapshot": "snapshots/fastapi_14479.tgz",
+      "snapshot_sha256": "24f21d72321d3dc6e7a6258e4bee0ffd169d0b449f518a0c72fd141b6989c0b8",
+      "original_tool_exit_code": 0
+    },
+    {
+      "instance_id": "fastapi_14479",
+      "policy": "witness_current",
+      "check_step": 13,
+      "witness_write_step": 12,
+      "witness_sha256": "8386d0bb4ca57df0b8233893c195104d1b809e73cce8a2c7625ba861c31ae623",
+      "trace_sha256": "f97ea439c676c85d1fd57679aed78befb85395e7de305b950048d886377503ef",
+      "snapshot": "snapshots/fastapi_14479.tgz",
+      "snapshot_sha256": "24f21d72321d3dc6e7a6258e4bee0ffd169d0b449f518a0c72fd141b6989c0b8",
+      "original_tool_exit_code": 0
+    },
+    {
+      "instance_id": "fastapi_14479",
+      "policy": "witness_current",
+      "check_step": 21,
+      "witness_write_step": 12,
+      "witness_sha256": "8386d0bb4ca57df0b8233893c195104d1b809e73cce8a2c7625ba861c31ae623",
+      "trace_sha256": "f97ea439c676c85d1fd57679aed78befb85395e7de305b950048d886377503ef",
+      "snapshot": "snapshots/fastapi_14479.tgz",
+      "snapshot_sha256": "24f21d72321d3dc6e7a6258e4bee0ffd169d0b449f518a0c72fd141b6989c0b8",
+      "original_tool_exit_code": 0
+    },
+    {
+      "instance_id": "fastapi_14962",
+      "policy": "witness_current",
+      "check_step": 9,
+      "witness_write_step": 8,
+      "witness_sha256": "a824d5eb07a36e0d2115a777f3f85a59ba0b021fcbe648859eb18c32e6dd39f8",
+      "trace_sha256": "a81a62845fe1477913e94d8905f7224bba440053d3068df57903c819191f05ff",
+      "snapshot": "snapshots/fastapi_14962.tgz",
+      "snapshot_sha256": "b6d6572e9eba6e2696fbd34ec182a6f62760bdb03de4813446d6569b4e6495bb",
+      "original_tool_exit_code": 0
+    },
+    {
+      "instance_id": "requests_7315",
+      "policy": "witness_current",
+      "check_step": 12,
+      "witness_write_step": 11,
+      "witness_sha256": "bf43d8e1eb76821fe3ec2df50528e85f4c573e4bb83d99b5f8fd534aac0d4195",
+      "trace_sha256": "f65351ebb8af4b0262a8048ce6f0f472d5ff4e532fd0a076bb8869957710ccdd",
+      "snapshot": "snapshots/requests_7315.tgz",
+      "snapshot_sha256": "be20432ae7d54b96a5532c98ac545798bb76237376c7fd546e2275f7f19e93ac",
+      "original_tool_exit_code": 0
+    },
+    {
+      "instance_id": "requests_7315",
+      "policy": "witness_current",
+      "check_step": 14,
+      "witness_write_step": 13,
+      "witness_sha256": "8b9825f14e804f48330a77e0000714dd9d1c52c74b3f183fd5a302f76cdd974d",
+      "trace_sha256": "f65351ebb8af4b0262a8048ce6f0f472d5ff4e532fd0a076bb8869957710ccdd",
+      "snapshot": "snapshots/requests_7315.tgz",
+      "snapshot_sha256": "be20432ae7d54b96a5532c98ac545798bb76237376c7fd546e2275f7f19e93ac",
+      "original_tool_exit_code": 0
+    },
+    {
+      "instance_id": "requests_7315",
+      "policy": "witness_current",
+      "check_step": 18,
+      "witness_write_step": 17,
+      "witness_sha256": "eea189d1fb79e559b2740cef38b1ea5dde1618d3adf033078732b1f3cf91c716",
+      "trace_sha256": "f65351ebb8af4b0262a8048ce6f0f472d5ff4e532fd0a076bb8869957710ccdd",
+      "snapshot": "snapshots/requests_7315.tgz",
+      "snapshot_sha256": "be20432ae7d54b96a5532c98ac545798bb76237376c7fd546e2275f7f19e93ac",
+      "original_tool_exit_code": 0
+    },
+    {
+      "instance_id": "requests_7433",
+      "policy": "witness_current",
+      "check_step": 11,
+      "witness_write_step": 10,
+      "witness_sha256": "97a6e18b690fde2e7dcaa3cb2837f3655dc2fa257ff2bff3cbaecefb919474e8",
+      "trace_sha256": "d3d1c122ba9aefefc7b8eb9ea6dbb07934cf1e5e314dbd521066a1b03628d592",
+      "snapshot": "snapshots/requests_7433.tgz",
+      "snapshot_sha256": "96292b6471c5f428feedcbf65a013c234ac9e2a0ced8b802d7450720ba9d22f3",
+      "original_tool_exit_code": 0
+    },
+    {
+      "instance_id": "requests_7433",
+      "policy": "witness_current",
+      "check_step": 16,
+      "witness_write_step": 16,
+      "witness_sha256": "97a6e18b690fde2e7dcaa3cb2837f3655dc2fa257ff2bff3cbaecefb919474e8",
+      "trace_sha256": "d3d1c122ba9aefefc7b8eb9ea6dbb07934cf1e5e314dbd521066a1b03628d592",
+      "snapshot": "snapshots/requests_7433.tgz",
+      "snapshot_sha256": "96292b6471c5f428feedcbf65a013c234ac9e2a0ced8b802d7450720ba9d22f3",
+      "original_tool_exit_code": 0
+    },
+    {
+      "instance_id": "requests_7433",
+      "policy": "witness_paired",
+      "check_step": 11,
+      "witness_write_step": 10,
+      "witness_sha256": "b15ff8341134a6d3058eb3449bc0962b26b64d9b49cd9cb5f8e3593e9a1ff092",
+      "trace_sha256": "1930e4ed6a7ebb815e7f8bae099a45b1fc92a50e2324e53ec5c17ab7f0a54579",
+      "snapshot": "snapshots/requests_7433.tgz",
+      "snapshot_sha256": "96292b6471c5f428feedcbf65a013c234ac9e2a0ced8b802d7450720ba9d22f3",
+      "original_tool_exit_code": 0
+    }
+  ],
+  "case_count": 10,
+  "independent_issue_count": 4,
+  "source_manifest_sha256": "bc3cfb9234249b800574951b21253a06158e07b75012e844125d8c81d17a6b0d",
+  "private_capsule_sha256": "577c6938765c4fbd51ccd8aa1b7e45c9d068dd68bc3e9f3ac9731098abfc150e",
+  "environment_sha256": "717935cdc0acf5c6d34414a3897447128c50b0eb37dd039c481302fda4915868",
+  "source_reconstruction": "Snapshot baseline plus only successful native edit_file calls observed before each check. Known quoted witness heredocs are parsed; no recorded shell commands are replayed. Source scripts/trace shapes were already inspected.",
+  "selection": "All ten original helper checks; includes invalid checks, repeated scripts and every failure. Not held-out or model-independent checks.",
+  "comparators": [
+    "frozen_v4_paired",
+    "assertion_contract_v1_paired"
+  ],
+  "reported": [
+    "current and starting child status",
+    "source-call observations",
+    "static supported-shape coverage",
+    "partial assertion linkage",
+    "diagnostic certificate",
+    "cost",
+    "reconstruction completeness"
+  ],
+  "limits": "Zero model calls. Retrospective replay does not recover original timing, change delivered original results, establish repair gains or measure semantic diagnostic accuracy. Identical repeated witnesses are retained but not independent. No original shell command, reference patch or acceptance label is executed/used.",
+  "distribution": "Private capsule contains original generated scripts and edits; public-ready resources use aggregates and hashes only."
+}

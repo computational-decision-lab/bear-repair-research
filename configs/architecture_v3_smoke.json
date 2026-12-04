@@ -1,0 +1,37 @@
+{
+  "model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "seed": 42,
+  "max_tool_calls": 40,
+  "primary_endpoint": "Qualified external test acceptance with a nonempty source patch; agent-induced syntax/import faults are failures.",
+  "infra_rule": "Keep all raw outcomes. Exclude unresolved infrastructure/qualification errors from matched comparison; retry zero-call infrastructure faults with identical assets and label sensitivity results.",
+  "multiplicity": "Development is exploratory architecture search, not a confirmatory test. Record every tried revision and all new holdout allocations.",
+  "per_task_seconds": 120,
+  "max_turns": 35,
+  "tasks": [
+    {
+      "instance_id": "fastapi_14479",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7"
+    },
+    {
+      "instance_id": "requests_7433",
+      "repo": "psf/requests",
+      "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca"
+    }
+  ],
+  "created_utc": "2026-11-12T08:54:25.519773+00:00",
+  "stage": "development_protocol_smoke_v3",
+  "policies": [
+    "command",
+    "bootstrap",
+    "probe"
+  ],
+  "directions": {
+    "command": "Native three-tool control, identical prompt to prior smoke and full native development.",
+    "bootstrap": "One explicit no-argument Skill installation, then native run_command calls to transactional active runtime_v4.",
+    "probe": "Same three native tools as command; baseline behavioral reproduction and exact check replay before/after editing."
+  },
+  "selection": "Mechanism diagnostic on two existing development issues, same 120-second cap as v2 smoke. Count all assigned trials. Do not interpret two-task repair differences as general advantages.",
+  "next_step": "Only functioning interfaces advance to full six-task equal 240-second comparison against fixed and official-prompt controls. Twelve new-task issues remain unused by model inference.",
+  "motivation": "Complete outer JSON examples in v2 did not activate skills: the model invented bear-runtime.search/read names. Bootstrap explicitly names the real tool for its single installation call; subsequent operations use native commands. Source and settings are frozen before outcomes."
+}

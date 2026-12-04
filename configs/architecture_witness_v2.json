@@ -1,0 +1,68 @@
+{
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "seed": 42,
+  "max_tool_calls": 40,
+  "primary_endpoint": "Qualified external test acceptance with a nonempty source patch; agent-induced syntax/import faults are failures.",
+  "infra_rule": "Keep all raw outcomes. Exclude unresolved infrastructure/qualification errors from matched comparison; retry zero-call infrastructure faults with identical assets and label sensitivity results.",
+  "multiplicity": "Development is exploratory architecture search, not a confirmatory test. Record every tried revision and all new holdout allocations.",
+  "advantage_rule": "A positive heldout paired difference is an observed advantage only. A general or statistically supported advantage requires a suitably precise interval and additional repositories/seeds; do not equate nonsignificance with equivalence.",
+  "per_task_seconds": 240,
+  "max_turns": 60,
+  "tasks": [
+    {
+      "instance_id": "fastapi_14479",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7"
+    },
+    {
+      "instance_id": "fastapi_14962",
+      "repo": "fastapi/fastapi",
+      "base_commit": "1e78a36b7310003f0ff634627d8a7bc53c6ccdee"
+    },
+    {
+      "instance_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "base_commit": "577def22dd83b999c5937cb2bf2ed49600943325"
+    },
+    {
+      "instance_id": "rich_3935",
+      "repo": "Textualize/rich",
+      "base_commit": "fe55a131c2780fa856464ad04d7d6dc8a1079b72"
+    },
+    {
+      "instance_id": "requests_7315",
+      "repo": "psf/requests",
+      "base_commit": "6360477c52303c9445b45fa8744b02d05a2f0905"
+    },
+    {
+      "instance_id": "requests_7433",
+      "repo": "psf/requests",
+      "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca"
+    }
+  ],
+  "limitations": "The same 12B base is used in all phases/policies. The helper establishes limited source execution, frozen witness identity, baseline sensitivity and source freshness, not semantic relevance or hidden-test success. Counterfactual regression checks and staged installation are established engineering; no calibrated EVI estimator, new optimality theorem or broad generalization claim. Current-only and paired policies share coder prompts, phase/tool permissions and sampling; paired mode adds actual baseline work within the same budget.",
+  "source_assets_frozen": true,
+  "created_utc": "2026-11-12T11:32:29.862612+00:00",
+  "stage": "development_source_bound_witness_v2_scheduling_only",
+  "policies": [
+    "fixed",
+    "official_prompt",
+    "witness_current",
+    "witness_paired"
+  ],
+  "motivation": "Executed E4B verification phases often test copied logic, imports or altered tests. Compare the same source-grounded behavioral-check helper with versus without a pristine HEAD counterfactual under one shared native-tool/time budget.",
+  "primary_contrast": {
+    "candidate": "witness_paired",
+    "control": "witness_current"
+  },
+  "selection": "All witness assignments reviewed with no unresolved infrastructure. witness_paired qualifies only if it strictly exceeds fixed, official_prompt and witness_current. witness_current qualifies as engineering only if it strictly exceeds fixed/official_prompt and is at least as successful as witness_paired; no paired-mechanism efficacy claim follows. Do not freeze any new-task cohort until both sequential model rounds AND this witness round have fully reviewed results, and, when the original conditional primed round is triggered, until that round is fully reviewed. Rank every eligible staged/witness/primed candidate by accepted count, margin over its strongest declared control, lower summed observed agent-phase time, then policy name. Freeze one candidate for all 23 reserved issues with same-model controls; no cross-model architecture attribution.",
+  "secondary_mechanism": "Count every installer/helper call, source execution, missing/invalid/disconnected witness, assertion failure on HEAD, paired transition, source freshness, final external acceptance and time. Review original issue relevance explicitly; neither copied logic nor passing modified tests establishes meaningful verification.",
+  "selection_across_models": "Complete both registered sequential model rounds and all their assigned development issues before choosing a sequential winner. Each candidate must strictly beat fixed and official_prompt within its own model. Among eligible sequential candidates rank by accepted count, then accepted-count margin over strongest control, then lower summed observed agent phase time (same measurement), then lexical policy name. This is exploratory selection. Freeze only one primary configuration for the preselected new-task cohort; never tune from that cohort.",
+  "launch_condition": "May launch after the already-running source-identical CPU compilation preflight passes while 12B sequential inference is still running. No sequential result or witness model outcome has been accessed at this amendment. At most two GPU sessions. The original primed fallback condition (neither sequential model round qualifies) remains intact.",
+  "scheduling_amendment": {
+    "previous_plan_sha256": "a111f906acbe2134ae429a9168ec673d7012b1fa9d34a1a99280d1085cc1497c",
+    "previous_source": "kaggle/architecture_witness_v1",
+    "changed": "Launch scheduling and the pre-outcome candidate-selection pool only. Model, issues, sampling, prompts, tool permissions, helper code, budget and endpoints are unchanged.",
+    "reason": "Use the idle second authorized GPU; no dependent model results have been inspected. The search remains exploratory and all attempts are retained."
+  }
+}

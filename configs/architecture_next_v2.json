@@ -1,0 +1,55 @@
+{
+  "schema_version": "bear_next_v2_matched_prompt",
+  "created_utc": "2026-11-17T00:00:00Z",
+  "status": "pre_registered_not_launched",
+  "research_question": "When tools, skills, model, sampling, and task budget are held fixed, does a first-source-patch deadline change repair outcomes?",
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "seed": 42,
+  "temperature": 0.2,
+  "per_task_seconds": 240,
+  "max_tool_calls": 40,
+  "policies": ["matched_control", "early_patch_matched"],
+  "primary_contrast": {
+    "candidate": "early_patch_matched",
+    "control": "matched_control",
+    "endpoint": "paired external test acceptance with a nonempty repository-source patch",
+    "analysis": "paired difference, exact two-sided McNemar test, issue-resampled exploratory bootstrap"
+  },
+  "mechanism_endpoints": [
+    "agent_no_patch rate",
+    "time to first repository-source edit when trace evidence is available",
+    "independent behavioral-check failure rate",
+    "agent-induced syntax/import failure rate",
+    "observed agent seconds"
+  ],
+  "selection_rule": "This is a mechanism pilot. Retain the deadline prompt for a later held-out study only if accepted repairs are not lower and no-patch failures decrease; this pilot does not establish generalization.",
+  "freshness_rule": "The twelve tasks below are qualified and were frozen before this matched-prompt build. Do not tune prompts, tasks, or budgets after observing outcomes.",
+  "qualification_inputs": {
+    "data/official/tasks.jsonl": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+    "results/architecture_v1/public_qualifications_v1.json": "41c6eecf99cb9519ee657670b9c8bab935f5530c43048f63d25f7553ff5f2257",
+    "results/architecture_v1/expanded_qualifications_v1.json": "2af75c414fdaa854ab50f53ec653393db356ae014de0768fe78e4b97572c5ac2",
+    "results/architecture_v1/remaining_qualifications_v1_shard0.json": "f174330aa91ef6648df1042425322944767eb7126ed697ddb2fe3c731d7abd51",
+    "results/architecture_v1/remaining_qualifications_v1_shard1.json": "10ade7d87194aa6f176f5ddee82d561a33f6773d90105462f7a85849aa1d7b5a",
+    "results/architecture_v1/reserved23_reviewed_analysis_v1.json": "817445df72a8cb053e66aaabbe5a60e3890bf8eee3a88d5ce62448abde460a8d"
+  },
+  "tasks": [
+    {"instance_id": "fastapi_14306", "repo": "fastapi/fastapi", "base_commit": "08b09e5236e315b6f10265ed229f130d4befb4ea"},
+    {"instance_id": "rich_3521", "repo": "Textualize/rich", "base_commit": "66074922edabeac684434b4d87ee994fb97b0627"},
+    {"instance_id": "fastapi_11355", "repo": "fastapi/fastapi", "base_commit": "811fa898752e7f5697733a2958ff79ad8dfb5276"},
+    {"instance_id": "fastapi_14301", "repo": "fastapi/fastapi", "base_commit": "972a967d5d3fa24d450637c36c6b7ad1f1d8c1b6"},
+    {"instance_id": "rich_3675", "repo": "Textualize/rich", "base_commit": "edc6b0a39b6df1c0e26d409bb5c5eda7149b2de6"},
+    {"instance_id": "fastapi_14258", "repo": "fastapi/fastapi", "base_commit": "e94028ab60d18080810910352bc9129e8046c92d"},
+    {"instance_id": "rich_3043", "repo": "Textualize/rich", "base_commit": "8a616de8e25db3c93abaaa220c493d80878de69d"},
+    {"instance_id": "rich_3471", "repo": "Textualize/rich", "base_commit": "e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf"},
+    {"instance_id": "rich_3777", "repo": "Textualize/rich", "base_commit": "49117ced6648a432d85951f72dce777038f6ce09"},
+    {"instance_id": "fastapi_13786", "repo": "fastapi/fastapi", "base_commit": "e2354a0a063f2fcb890ec568f1a98e136a39fd25"},
+    {"instance_id": "fastapi_14266", "repo": "fastapi/fastapi", "base_commit": "2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211"},
+    {"instance_id": "rich_2943", "repo": "Textualize/rich", "base_commit": "610fd75c433c3dfcd9c296e8b91363979127b9fa"}
+  ],
+  "limitations": [
+    "This is a single-seed, twelve-task mechanism pilot with six FastAPI and six Rich tasks; no Requests task was fresh and qualified for this freeze.",
+    "A prompt deadline is not enforced by the harness; actual first-edit timing is an observed mechanism endpoint.",
+    "The first queued early_patch bundle changed tools and skills as well as prompt text and is not part of this matched contrast.",
+    "A positive pilot difference is not a competition score or evidence of hidden-task generalization."
+  ]
+}

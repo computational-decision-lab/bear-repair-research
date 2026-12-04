@@ -1,0 +1,63 @@
+{
+  "model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "seed": 42,
+  "max_tool_calls": 40,
+  "primary_endpoint": "Qualified external test acceptance with a nonempty source patch; agent-induced syntax/import faults are failures.",
+  "infra_rule": "Keep all raw outcomes. Exclude unresolved infrastructure/qualification errors from matched comparison; retry zero-call infrastructure faults with identical assets and label sensitivity results.",
+  "multiplicity": "Development is exploratory architecture search, not a confirmatory test. Record every tried revision and all new holdout allocations.",
+  "advantage_rule": "A positive heldout paired difference is an observed advantage only. A general or statistically supported advantage requires a suitably precise interval and additional repositories/seeds; do not equate nonsignificance with equivalence.",
+  "per_task_seconds": 240,
+  "max_turns": 60,
+  "tasks": [
+    {
+      "instance_id": "fastapi_14479",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7"
+    },
+    {
+      "instance_id": "fastapi_14962",
+      "repo": "fastapi/fastapi",
+      "base_commit": "1e78a36b7310003f0ff634627d8a7bc53c6ccdee"
+    },
+    {
+      "instance_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "base_commit": "577def22dd83b999c5937cb2bf2ed49600943325"
+    },
+    {
+      "instance_id": "rich_3935",
+      "repo": "Textualize/rich",
+      "base_commit": "fe55a131c2780fa856464ad04d7d6dc8a1079b72"
+    },
+    {
+      "instance_id": "requests_7315",
+      "repo": "psf/requests",
+      "base_commit": "6360477c52303c9445b45fa8744b02d05a2f0905"
+    },
+    {
+      "instance_id": "requests_7433",
+      "repo": "psf/requests",
+      "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca"
+    }
+  ],
+  "limitations": "Ordinary dependency scheduling and sandbox guards are established engineering. No calibrated EVI estimator or theoretical novelty is asserted. This comparison tests a delivered execution mechanism on reused development tasks; all directions and results must be retained.",
+  "source_assets_frozen": true,
+  "created_utc": "2026-11-12T10:28:39.747011+00:00",
+  "stage": "development_preparation_phase_v1",
+  "policies": [
+    "fixed",
+    "official_prompt",
+    "guarded",
+    "primed_guarded"
+  ],
+  "motivation": "All six guarded E4B v4 assignments skip installation and execute zero runtime operations. Add a narrow installation-only phase before the otherwise identical guarded coder. Test whether making the prerequisite a separate configuration phase activates the runtime and improves final external acceptance under the same shared budget.",
+  "primary_contrast": {
+    "candidate": "primed_guarded",
+    "control": "guarded"
+  },
+  "selection": "Require primed_guarded to strictly exceed fixed, official_prompt and guarded on all six matched 240-second development assignments before any new-task evaluation. Retain skipped installations and all assigned failures. Preparation activation alone is not a repair advantage.",
+  "runtime": "architecture/runtime_v5.py",
+  "transport_check": "Synthetic real-ADK materialization verifies installer writes sandbox TMPDIR, then native CLI reads/edits/tests/reviews the same repository. This is a local integration check, not repair efficacy.",
+  "launch_condition": "Registered backup. Do not launch unless both registered sequential verification model comparisons have completed and no staged candidate qualifies for new-task evaluation under their within-model rule. Never modify this plan from new-task outcomes.",
+  "mechanism": "Same guarded coder prompt, installer/runtime payload, sampling, native tools and implicit Skill tools. Add an installation-only LlmAgent with no native command/submission tools. Transfers disabled in both child phases. Preparation uses the same base model and shared budget; it can still fail or consume budget. Audit actual script execution/output, not claims of readiness."
+}

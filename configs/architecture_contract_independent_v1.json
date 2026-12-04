@@ -1,0 +1,23 @@
+{
+  "registered_utc": "2026-11-12T14:36:08.488179+00:00",
+  "stage": "conditional_independent_contract_expansion_v1",
+  "tasks": [],
+  "selection": "First up to four eligible unused IDs per development repository by SHA256(BEAR-contract-independent-v1|id). Excludes every earlier registered architecture task, not merely the 23 cohort and six development issues. Qualification controls had zero model calls.",
+  "launch_condition": "Only the strict complete contract-development-v1 gate, identical frozen built candidate, strong native and matched paired controls, and enough time for the entire registered cohort. Maximum two GPU sessions. Never replace or rescore the original reserved23 endpoint.",
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "seed": 42,
+  "per_task_seconds": 240,
+  "policies": [
+    "fixed",
+    "official_prompt",
+    "contract_paired_control",
+    "contract_paired"
+  ],
+  "primary_contrast": {
+    "candidate": "contract_paired",
+    "control": "contract_paired_control"
+  },
+  "qualification_sha256": "41c6eecf99cb9519ee657670b9c8bab935f5530c43048f63d25f7553ff5f2257",
+  "new_model_outcomes_inspected_before_registration": false,
+  "reporting": "All registered tasks, assignments, costs, mechanism activation, independent external acceptance and uncertainty. Single-seed related repositories; no guaranteed superiority or prize. If incomplete by evidence freeze, no positive partial-cohort efficacy claim."
+}

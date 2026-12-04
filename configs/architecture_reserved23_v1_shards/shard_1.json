@@ -1,0 +1,642 @@
+{
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "seed": 42,
+  "per_task_seconds": 240,
+  "max_tool_calls": 40,
+  "stage": "frozen_architecture_new_task_evaluation",
+  "tasks": [
+    {
+      "instance_id": "rich_3938",
+      "repo": "Textualize/rich",
+      "base_commit": "05ff970926cbd0b5d0acb6fc18cdbd1fc971e582"
+    },
+    {
+      "instance_id": "rich_3518",
+      "repo": "Textualize/rich",
+      "base_commit": "5ba9cb56e68dcdf2db50c214d8f1412c8a50761b"
+    },
+    {
+      "instance_id": "fastapi_14492",
+      "repo": "fastapi/fastapi",
+      "base_commit": "a456e92a21d5b94a67d6d0fd070218df09444443"
+    },
+    {
+      "instance_id": "fastapi_14371",
+      "repo": "fastapi/fastapi",
+      "base_commit": "3fe6522aaed4d36d6a38175a4a8137ee0fc62451"
+    },
+    {
+      "instance_id": "requests_7505",
+      "repo": "psf/requests",
+      "base_commit": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6"
+    },
+    {
+      "instance_id": "requests_7205",
+      "repo": "psf/requests",
+      "base_commit": "1b40fdd004bfc8ba5301bcf8a6908264e9b6b877"
+    },
+    {
+      "instance_id": "rich_3454",
+      "repo": "Textualize/rich",
+      "base_commit": "e1e6d745f670ff3df6b8f47377c0a4006cb74066"
+    },
+    {
+      "instance_id": "rich_3105",
+      "repo": "Textualize/rich",
+      "base_commit": "9f620dc50c0008c35e9f8493f198e6e593574a70"
+    },
+    {
+      "instance_id": "fastapi_14482",
+      "repo": "fastapi/fastapi",
+      "base_commit": "71a17b5932e38bcf798fcd05c5bb384e6d4db5bf"
+    },
+    {
+      "instance_id": "fastapi_14463",
+      "repo": "fastapi/fastapi",
+      "base_commit": "f2687dc1bb01f4cb62eee90e656b61c38c2aaf6a"
+    },
+    {
+      "instance_id": "requests_6644",
+      "repo": "psf/requests",
+      "base_commit": "382fc2c0c6c0ef0874bc65bc1175f97c073e5086"
+    }
+  ],
+  "policies": [
+    "fixed",
+    "official_prompt",
+    "staged_history",
+    "staged_compact"
+  ],
+  "frozen_selection": {
+    "created_utc": "2026-11-12T13:30:13Z",
+    "candidate": "staged_compact",
+    "policies": [
+      "fixed",
+      "official_prompt",
+      "staged_history",
+      "staged_compact"
+    ],
+    "tasks": [
+      {
+        "instance_id": "rich_3052",
+        "repo": "Textualize/rich",
+        "base_commit": "7a168a27c5097805b3bafa495f35e3955004ff4a"
+      },
+      {
+        "instance_id": "rich_3938",
+        "repo": "Textualize/rich",
+        "base_commit": "05ff970926cbd0b5d0acb6fc18cdbd1fc971e582"
+      },
+      {
+        "instance_id": "rich_3067",
+        "repo": "Textualize/rich",
+        "base_commit": "1ad6f73a4d1d3b40ac3f879feccfaad66412bd1d"
+      },
+      {
+        "instance_id": "rich_3518",
+        "repo": "Textualize/rich",
+        "base_commit": "5ba9cb56e68dcdf2db50c214d8f1412c8a50761b"
+      },
+      {
+        "instance_id": "fastapi_15588",
+        "repo": "fastapi/fastapi",
+        "base_commit": "cb83b83dcf78eab4ea17d504db5abcda705fbdc4"
+      },
+      {
+        "instance_id": "fastapi_14492",
+        "repo": "fastapi/fastapi",
+        "base_commit": "a456e92a21d5b94a67d6d0fd070218df09444443"
+      },
+      {
+        "instance_id": "fastapi_15589",
+        "repo": "fastapi/fastapi",
+        "base_commit": "22b02e26f9e8c7e32bd8266e2b0ebe8bb3a0db2b"
+      },
+      {
+        "instance_id": "fastapi_14371",
+        "repo": "fastapi/fastapi",
+        "base_commit": "3fe6522aaed4d36d6a38175a4a8137ee0fc62451"
+      },
+      {
+        "instance_id": "requests_7328",
+        "repo": "psf/requests",
+        "base_commit": "cbce031327be4f1b4b5fd041ff4dcaa8efa2ce53"
+      },
+      {
+        "instance_id": "requests_7505",
+        "repo": "psf/requests",
+        "base_commit": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6"
+      },
+      {
+        "instance_id": "requests_7427",
+        "repo": "psf/requests",
+        "base_commit": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c"
+      },
+      {
+        "instance_id": "requests_7205",
+        "repo": "psf/requests",
+        "base_commit": "1b40fdd004bfc8ba5301bcf8a6908264e9b6b877"
+      },
+      {
+        "instance_id": "rich_3894",
+        "repo": "Textualize/rich",
+        "base_commit": "4d6d631a3d2deddf8405522d4b8c976a6d35726c"
+      },
+      {
+        "instance_id": "rich_3454",
+        "repo": "Textualize/rich",
+        "base_commit": "e1e6d745f670ff3df6b8f47377c0a4006cb74066"
+      },
+      {
+        "instance_id": "rich_3953",
+        "repo": "Textualize/rich",
+        "base_commit": "1d402e0c59f8765e420a5a4440eb2fca7465d1ae"
+      },
+      {
+        "instance_id": "rich_3105",
+        "repo": "Textualize/rich",
+        "base_commit": "9f620dc50c0008c35e9f8493f198e6e593574a70"
+      },
+      {
+        "instance_id": "fastapi_14360",
+        "repo": "fastapi/fastapi",
+        "base_commit": "eead41bf4cf8587b4d86091dd3eabbb85796e717"
+      },
+      {
+        "instance_id": "fastapi_14482",
+        "repo": "fastapi/fastapi",
+        "base_commit": "71a17b5932e38bcf798fcd05c5bb384e6d4db5bf"
+      },
+      {
+        "instance_id": "fastapi_15280",
+        "repo": "fastapi/fastapi",
+        "base_commit": "6ee87478d821171139264cd9cd17cbd2232934ce"
+      },
+      {
+        "instance_id": "fastapi_14463",
+        "repo": "fastapi/fastapi",
+        "base_commit": "f2687dc1bb01f4cb62eee90e656b61c38c2aaf6a"
+      },
+      {
+        "instance_id": "requests_7309",
+        "repo": "psf/requests",
+        "base_commit": "7407309c8a8a73aa2f4337184025d440bbedab7a"
+      },
+      {
+        "instance_id": "requests_6644",
+        "repo": "psf/requests",
+        "base_commit": "382fc2c0c6c0ef0874bc65bc1175f97c073e5086"
+      },
+      {
+        "instance_id": "requests_7502",
+        "repo": "psf/requests",
+        "base_commit": "661970d171d9c3e12e4c789c4768db647d8c4da0"
+      }
+    ],
+    "qualification_exclusions": [
+      {
+        "instance_id": "fastapi_15745",
+        "reason": "verification_unavailable"
+      },
+      {
+        "instance_id": "requests_6629",
+        "reason": "reference_patch_not_verified_on_workspace_source"
+      }
+    ],
+    "primary_contrast": {
+      "candidate": "staged_compact",
+      "control": "fixed"
+    },
+    "development_pass_counts": {
+      "fixed": 2,
+      "official_prompt": 1,
+      "staged_history": 2,
+      "staged_compact": 3
+    },
+    "environment_sha256": "717935cdc0acf5c6d34414a3897447128c50b0eb37dd039c481302fda4915868",
+    "expected_built_agent_hashes": {
+      "fixed": {
+        "agent.yaml": "f9ff29e67e4e846a1fb05265b7a86ee207979b467b879503ea69d012733d42b9",
+        "configs/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+        "eval_config.yaml": "35d21a9b175983c9a803397fb65e5b59f12f9b5ff7a1e575209a6ecddfcc7d3a",
+        "prompts/bear_policy.md": "ffbb255e5efba1c74a777822abf03a73cbb77ae5e7d1a39879777fcc31bf7329",
+        "prompts/common.md": "c5e98a749ae7a1c5c1ce4d75250f8787159d2d8013085cd7b08c4c6b76d154c3",
+        "prompts/fixed_policy.md": "9575608242431288df7159695aa7998c0bf26944bea6ae3f7471dec4de2f82b9",
+        "prompts/system.md": "b1b40ab9fc8332657ce75ea82804d162a91422a1e712208c5c3b94ddbc3ef001",
+        "skills/bear-tools/SKILL.md": "0a6880e218a6ec83aa84b4ab8a659c1cea8540f5c5183d9b226135b8d42733f4",
+        "skills/bear-tools/scripts/bear.py": "5ce74d3753da8ffbd130955dd8ad805e39f1cd18d115ee394356f471b4b1552f"
+      },
+      "official_prompt": {
+        "agent.yaml": "a1b4f9077f33c440a9914964e7b2301c9330540fade5c2564956af1fdee55938",
+        "configs/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+        "prompts/system.md": "f1cbf7943ee9687382321b1dfd9cd88581d608c1c8b8e6ea61a763bd1a3234af"
+      },
+      "staged_history": {
+        "agent.yaml": "7f35cc0101272849692e695e305eb10682b3b9ef55bb20a7f28f1b13fb10c702",
+        "configs/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+        "sub_agents/draft.md": "8b54de41f5b47fd5a1627ff8ff2bd899867a471a4d250f90e7c33325105e6e3a",
+        "sub_agents/draft.yaml": "a4f3a9612cec682bd3825a1fafd7a612a833404e02418ee322a0164023f13027",
+        "sub_agents/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+        "sub_agents/verify.md": "8ee7b13272c064c7c4a7f4875e5b9614c3c3c763ea3bc9f34a2498679cf8f8ba",
+        "sub_agents/verify.yaml": "3491e7fe6d48cfdfc97cb376677ea2410fe78c65fa709fbb90e2714f26ceebdc"
+      },
+      "staged_compact": {
+        "agent.yaml": "3ca35ae1ae84d972da9fd27986fa6a23ca7ad2ca7f777b7860f8cdef8d5de1e9",
+        "configs/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+        "sub_agents/draft.md": "8b54de41f5b47fd5a1627ff8ff2bd899867a471a4d250f90e7c33325105e6e3a",
+        "sub_agents/draft.yaml": "a4f3a9612cec682bd3825a1fafd7a612a833404e02418ee322a0164023f13027",
+        "sub_agents/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+        "sub_agents/verify.md": "8ee7b13272c064c7c4a7f4875e5b9614c3c3c763ea3bc9f34a2498679cf8f8ba",
+        "sub_agents/verify.yaml": "211429d06590075d3f2f3e2e7d1ce11d6d93be4a88f75ba5877b99b99fd63f69"
+      }
+    },
+    "analysis_sha256": "8c27820a5c236051a7517f7c68b71a7c168d3fa948881dac0c7192fdf7cf38da",
+    "manifest_sha256": "9399ee3b79a0c3aefb8b6912e4079b950c27005de6f7ddabda87c4369c1214d6",
+    "qualification_sha256": "2af75c414fdaa854ab50f53ec653393db356ae014de0768fe78e4b97572c5ac2",
+    "task_groups": {
+      "original_new_tasks": [
+        "rich_3052",
+        "rich_3938",
+        "rich_3067",
+        "rich_3518",
+        "fastapi_15588",
+        "fastapi_14492",
+        "fastapi_15589",
+        "fastapi_14371",
+        "requests_7328",
+        "requests_7505",
+        "requests_7427",
+        "requests_7205"
+      ],
+      "extension_new_tasks": [
+        "rich_3894",
+        "rich_3454",
+        "rich_3953",
+        "rich_3105",
+        "fastapi_14360",
+        "fastapi_14482",
+        "fastapi_15280",
+        "fastapi_14463",
+        "requests_7309",
+        "requests_6644",
+        "requests_7502"
+      ]
+    },
+    "extension_plan_sha256": "4e89e4256bafa0b63f88ecc6de4af789c93537aac1c5bf740d677d05f3036191",
+    "interpretation": "Exploratory architecture selection, followed by frozen new-task evaluation. Report every attempted design and uncertainty. Never tune this frozen candidate against these outcomes."
+  },
+  "cohort_shard": {
+    "index": 1,
+    "count": 2,
+    "full_plan_sha256": "579cf01116ec2a4f6476a45c1ae522588f68aa8b719b4ab6a36660081ca41466",
+    "full_plan": {
+      "model": "gemma-4-12b-it-qat-w4a16-ct",
+      "seed": 42,
+      "per_task_seconds": 240,
+      "max_tool_calls": 40,
+      "stage": "frozen_architecture_new_task_evaluation",
+      "tasks": [
+        {
+          "instance_id": "rich_3052",
+          "repo": "Textualize/rich",
+          "base_commit": "7a168a27c5097805b3bafa495f35e3955004ff4a"
+        },
+        {
+          "instance_id": "rich_3938",
+          "repo": "Textualize/rich",
+          "base_commit": "05ff970926cbd0b5d0acb6fc18cdbd1fc971e582"
+        },
+        {
+          "instance_id": "rich_3067",
+          "repo": "Textualize/rich",
+          "base_commit": "1ad6f73a4d1d3b40ac3f879feccfaad66412bd1d"
+        },
+        {
+          "instance_id": "rich_3518",
+          "repo": "Textualize/rich",
+          "base_commit": "5ba9cb56e68dcdf2db50c214d8f1412c8a50761b"
+        },
+        {
+          "instance_id": "fastapi_15588",
+          "repo": "fastapi/fastapi",
+          "base_commit": "cb83b83dcf78eab4ea17d504db5abcda705fbdc4"
+        },
+        {
+          "instance_id": "fastapi_14492",
+          "repo": "fastapi/fastapi",
+          "base_commit": "a456e92a21d5b94a67d6d0fd070218df09444443"
+        },
+        {
+          "instance_id": "fastapi_15589",
+          "repo": "fastapi/fastapi",
+          "base_commit": "22b02e26f9e8c7e32bd8266e2b0ebe8bb3a0db2b"
+        },
+        {
+          "instance_id": "fastapi_14371",
+          "repo": "fastapi/fastapi",
+          "base_commit": "3fe6522aaed4d36d6a38175a4a8137ee0fc62451"
+        },
+        {
+          "instance_id": "requests_7328",
+          "repo": "psf/requests",
+          "base_commit": "cbce031327be4f1b4b5fd041ff4dcaa8efa2ce53"
+        },
+        {
+          "instance_id": "requests_7505",
+          "repo": "psf/requests",
+          "base_commit": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6"
+        },
+        {
+          "instance_id": "requests_7427",
+          "repo": "psf/requests",
+          "base_commit": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c"
+        },
+        {
+          "instance_id": "requests_7205",
+          "repo": "psf/requests",
+          "base_commit": "1b40fdd004bfc8ba5301bcf8a6908264e9b6b877"
+        },
+        {
+          "instance_id": "rich_3894",
+          "repo": "Textualize/rich",
+          "base_commit": "4d6d631a3d2deddf8405522d4b8c976a6d35726c"
+        },
+        {
+          "instance_id": "rich_3454",
+          "repo": "Textualize/rich",
+          "base_commit": "e1e6d745f670ff3df6b8f47377c0a4006cb74066"
+        },
+        {
+          "instance_id": "rich_3953",
+          "repo": "Textualize/rich",
+          "base_commit": "1d402e0c59f8765e420a5a4440eb2fca7465d1ae"
+        },
+        {
+          "instance_id": "rich_3105",
+          "repo": "Textualize/rich",
+          "base_commit": "9f620dc50c0008c35e9f8493f198e6e593574a70"
+        },
+        {
+          "instance_id": "fastapi_14360",
+          "repo": "fastapi/fastapi",
+          "base_commit": "eead41bf4cf8587b4d86091dd3eabbb85796e717"
+        },
+        {
+          "instance_id": "fastapi_14482",
+          "repo": "fastapi/fastapi",
+          "base_commit": "71a17b5932e38bcf798fcd05c5bb384e6d4db5bf"
+        },
+        {
+          "instance_id": "fastapi_15280",
+          "repo": "fastapi/fastapi",
+          "base_commit": "6ee87478d821171139264cd9cd17cbd2232934ce"
+        },
+        {
+          "instance_id": "fastapi_14463",
+          "repo": "fastapi/fastapi",
+          "base_commit": "f2687dc1bb01f4cb62eee90e656b61c38c2aaf6a"
+        },
+        {
+          "instance_id": "requests_7309",
+          "repo": "psf/requests",
+          "base_commit": "7407309c8a8a73aa2f4337184025d440bbedab7a"
+        },
+        {
+          "instance_id": "requests_6644",
+          "repo": "psf/requests",
+          "base_commit": "382fc2c0c6c0ef0874bc65bc1175f97c073e5086"
+        },
+        {
+          "instance_id": "requests_7502",
+          "repo": "psf/requests",
+          "base_commit": "661970d171d9c3e12e4c789c4768db647d8c4da0"
+        }
+      ],
+      "policies": [
+        "fixed",
+        "official_prompt",
+        "staged_history",
+        "staged_compact"
+      ],
+      "frozen_selection": {
+        "created_utc": "2026-11-12T13:30:13Z",
+        "candidate": "staged_compact",
+        "policies": [
+          "fixed",
+          "official_prompt",
+          "staged_history",
+          "staged_compact"
+        ],
+        "tasks": [
+          {
+            "instance_id": "rich_3052",
+            "repo": "Textualize/rich",
+            "base_commit": "7a168a27c5097805b3bafa495f35e3955004ff4a"
+          },
+          {
+            "instance_id": "rich_3938",
+            "repo": "Textualize/rich",
+            "base_commit": "05ff970926cbd0b5d0acb6fc18cdbd1fc971e582"
+          },
+          {
+            "instance_id": "rich_3067",
+            "repo": "Textualize/rich",
+            "base_commit": "1ad6f73a4d1d3b40ac3f879feccfaad66412bd1d"
+          },
+          {
+            "instance_id": "rich_3518",
+            "repo": "Textualize/rich",
+            "base_commit": "5ba9cb56e68dcdf2db50c214d8f1412c8a50761b"
+          },
+          {
+            "instance_id": "fastapi_15588",
+            "repo": "fastapi/fastapi",
+            "base_commit": "cb83b83dcf78eab4ea17d504db5abcda705fbdc4"
+          },
+          {
+            "instance_id": "fastapi_14492",
+            "repo": "fastapi/fastapi",
+            "base_commit": "a456e92a21d5b94a67d6d0fd070218df09444443"
+          },
+          {
+            "instance_id": "fastapi_15589",
+            "repo": "fastapi/fastapi",
+            "base_commit": "22b02e26f9e8c7e32bd8266e2b0ebe8bb3a0db2b"
+          },
+          {
+            "instance_id": "fastapi_14371",
+            "repo": "fastapi/fastapi",
+            "base_commit": "3fe6522aaed4d36d6a38175a4a8137ee0fc62451"
+          },
+          {
+            "instance_id": "requests_7328",
+            "repo": "psf/requests",
+            "base_commit": "cbce031327be4f1b4b5fd041ff4dcaa8efa2ce53"
+          },
+          {
+            "instance_id": "requests_7505",
+            "repo": "psf/requests",
+            "base_commit": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6"
+          },
+          {
+            "instance_id": "requests_7427",
+            "repo": "psf/requests",
+            "base_commit": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c"
+          },
+          {
+            "instance_id": "requests_7205",
+            "repo": "psf/requests",
+            "base_commit": "1b40fdd004bfc8ba5301bcf8a6908264e9b6b877"
+          },
+          {
+            "instance_id": "rich_3894",
+            "repo": "Textualize/rich",
+            "base_commit": "4d6d631a3d2deddf8405522d4b8c976a6d35726c"
+          },
+          {
+            "instance_id": "rich_3454",
+            "repo": "Textualize/rich",
+            "base_commit": "e1e6d745f670ff3df6b8f47377c0a4006cb74066"
+          },
+          {
+            "instance_id": "rich_3953",
+            "repo": "Textualize/rich",
+            "base_commit": "1d402e0c59f8765e420a5a4440eb2fca7465d1ae"
+          },
+          {
+            "instance_id": "rich_3105",
+            "repo": "Textualize/rich",
+            "base_commit": "9f620dc50c0008c35e9f8493f198e6e593574a70"
+          },
+          {
+            "instance_id": "fastapi_14360",
+            "repo": "fastapi/fastapi",
+            "base_commit": "eead41bf4cf8587b4d86091dd3eabbb85796e717"
+          },
+          {
+            "instance_id": "fastapi_14482",
+            "repo": "fastapi/fastapi",
+            "base_commit": "71a17b5932e38bcf798fcd05c5bb384e6d4db5bf"
+          },
+          {
+            "instance_id": "fastapi_15280",
+            "repo": "fastapi/fastapi",
+            "base_commit": "6ee87478d821171139264cd9cd17cbd2232934ce"
+          },
+          {
+            "instance_id": "fastapi_14463",
+            "repo": "fastapi/fastapi",
+            "base_commit": "f2687dc1bb01f4cb62eee90e656b61c38c2aaf6a"
+          },
+          {
+            "instance_id": "requests_7309",
+            "repo": "psf/requests",
+            "base_commit": "7407309c8a8a73aa2f4337184025d440bbedab7a"
+          },
+          {
+            "instance_id": "requests_6644",
+            "repo": "psf/requests",
+            "base_commit": "382fc2c0c6c0ef0874bc65bc1175f97c073e5086"
+          },
+          {
+            "instance_id": "requests_7502",
+            "repo": "psf/requests",
+            "base_commit": "661970d171d9c3e12e4c789c4768db647d8c4da0"
+          }
+        ],
+        "qualification_exclusions": [
+          {
+            "instance_id": "fastapi_15745",
+            "reason": "verification_unavailable"
+          },
+          {
+            "instance_id": "requests_6629",
+            "reason": "reference_patch_not_verified_on_workspace_source"
+          }
+        ],
+        "primary_contrast": {
+          "candidate": "staged_compact",
+          "control": "fixed"
+        },
+        "development_pass_counts": {
+          "fixed": 2,
+          "official_prompt": 1,
+          "staged_history": 2,
+          "staged_compact": 3
+        },
+        "environment_sha256": "717935cdc0acf5c6d34414a3897447128c50b0eb37dd039c481302fda4915868",
+        "expected_built_agent_hashes": {
+          "fixed": {
+            "agent.yaml": "f9ff29e67e4e846a1fb05265b7a86ee207979b467b879503ea69d012733d42b9",
+            "configs/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+            "eval_config.yaml": "35d21a9b175983c9a803397fb65e5b59f12f9b5ff7a1e575209a6ecddfcc7d3a",
+            "prompts/bear_policy.md": "ffbb255e5efba1c74a777822abf03a73cbb77ae5e7d1a39879777fcc31bf7329",
+            "prompts/common.md": "c5e98a749ae7a1c5c1ce4d75250f8787159d2d8013085cd7b08c4c6b76d154c3",
+            "prompts/fixed_policy.md": "9575608242431288df7159695aa7998c0bf26944bea6ae3f7471dec4de2f82b9",
+            "prompts/system.md": "b1b40ab9fc8332657ce75ea82804d162a91422a1e712208c5c3b94ddbc3ef001",
+            "skills/bear-tools/SKILL.md": "0a6880e218a6ec83aa84b4ab8a659c1cea8540f5c5183d9b226135b8d42733f4",
+            "skills/bear-tools/scripts/bear.py": "5ce74d3753da8ffbd130955dd8ad805e39f1cd18d115ee394356f471b4b1552f"
+          },
+          "official_prompt": {
+            "agent.yaml": "a1b4f9077f33c440a9914964e7b2301c9330540fade5c2564956af1fdee55938",
+            "configs/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+            "prompts/system.md": "f1cbf7943ee9687382321b1dfd9cd88581d608c1c8b8e6ea61a763bd1a3234af"
+          },
+          "staged_history": {
+            "agent.yaml": "7f35cc0101272849692e695e305eb10682b3b9ef55bb20a7f28f1b13fb10c702",
+            "configs/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+            "sub_agents/draft.md": "8b54de41f5b47fd5a1627ff8ff2bd899867a471a4d250f90e7c33325105e6e3a",
+            "sub_agents/draft.yaml": "a4f3a9612cec682bd3825a1fafd7a612a833404e02418ee322a0164023f13027",
+            "sub_agents/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+            "sub_agents/verify.md": "8ee7b13272c064c7c4a7f4875e5b9614c3c3c763ea3bc9f34a2498679cf8f8ba",
+            "sub_agents/verify.yaml": "3491e7fe6d48cfdfc97cb376677ea2410fe78c65fa709fbb90e2714f26ceebdc"
+          },
+          "staged_compact": {
+            "agent.yaml": "3ca35ae1ae84d972da9fd27986fa6a23ca7ad2ca7f777b7860f8cdef8d5de1e9",
+            "configs/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+            "sub_agents/draft.md": "8b54de41f5b47fd5a1627ff8ff2bd899867a471a4d250f90e7c33325105e6e3a",
+            "sub_agents/draft.yaml": "a4f3a9612cec682bd3825a1fafd7a612a833404e02418ee322a0164023f13027",
+            "sub_agents/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+            "sub_agents/verify.md": "8ee7b13272c064c7c4a7f4875e5b9614c3c3c763ea3bc9f34a2498679cf8f8ba",
+            "sub_agents/verify.yaml": "211429d06590075d3f2f3e2e7d1ce11d6d93be4a88f75ba5877b99b99fd63f69"
+          }
+        },
+        "analysis_sha256": "8c27820a5c236051a7517f7c68b71a7c168d3fa948881dac0c7192fdf7cf38da",
+        "manifest_sha256": "9399ee3b79a0c3aefb8b6912e4079b950c27005de6f7ddabda87c4369c1214d6",
+        "qualification_sha256": "2af75c414fdaa854ab50f53ec653393db356ae014de0768fe78e4b97572c5ac2",
+        "task_groups": {
+          "original_new_tasks": [
+            "rich_3052",
+            "rich_3938",
+            "rich_3067",
+            "rich_3518",
+            "fastapi_15588",
+            "fastapi_14492",
+            "fastapi_15589",
+            "fastapi_14371",
+            "requests_7328",
+            "requests_7505",
+            "requests_7427",
+            "requests_7205"
+          ],
+          "extension_new_tasks": [
+            "rich_3894",
+            "rich_3454",
+            "rich_3953",
+            "rich_3105",
+            "fastapi_14360",
+            "fastapi_14482",
+            "fastapi_15280",
+            "fastapi_14463",
+            "requests_7309",
+            "requests_6644",
+            "requests_7502"
+          ]
+        },
+        "extension_plan_sha256": "4e89e4256bafa0b63f88ecc6de4af789c93537aac1c5bf740d677d05f3036191",
+        "interpretation": "Exploratory architecture selection, followed by frozen new-task evaluation. Report every attempted design and uncertainty. Never tune this frozen candidate against these outcomes."
+      }
+    },
+    "allocation": "Task index modulo shard count, fixed before inference. All shards form one cohort; never select a winning batch."
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "created_utc": "2026-11-12T12:05:55.505733+00:00",
+  "stage": "remaining_public_test_qualification_v1",
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "seed": 42,
+  "per_task_seconds": 240,
+  "max_tool_calls": 40,
+  "policies": [],
+  "tasks": [
+    {
+      "instance_id": "fastapi_14485",
+      "repo": "fastapi/fastapi",
+      "base_commit": "60699f306b67dc1f4918ebea17f04d7a48cda645"
+    },
+    {
+      "instance_id": "fastapi_9555",
+      "repo": "fastapi/fastapi",
+      "base_commit": "4976568fc7cb7501729d8f84d946cde1e91299cd"
+    },
+    {
+      "instance_id": "fastapi_13920",
+      "repo": "fastapi/fastapi",
+      "base_commit": "0dd42b746e17d33a74ea267a62eace9ccdccf345"
+    },
+    {
+      "instance_id": "fastapi_13713",
+      "repo": "fastapi/fastapi",
+      "base_commit": "5c1f87c56387a96dbdddb2b1c4ec9ba48dcebc4e"
+    },
+    {
+      "instance_id": "rich_3521",
+      "repo": "Textualize/rich",
+      "base_commit": "66074922edabeac684434b4d87ee994fb97b0627"
+    },
+    {
+      "instance_id": "fastapi_14448",
+      "repo": "fastapi/fastapi",
+      "base_commit": "c57ac7bdf3613798c94caceff562a41fa16d4a2d"
+    },
+    {
+      "instance_id": "fastapi_14786",
+      "repo": "fastapi/fastapi",
+      "base_commit": "eacbce24c9d299c6a28110d9fc8ac50f53cddb08"
+    },
+    {
+      "instance_id": "rich_4070",
+      "repo": "Textualize/rich",
+      "base_commit": "fc41075a3206d2a5fd846c6f41c4d2becab814fa"
+    },
+    {
+      "instance_id": "rich_3064",
+      "repo": "Textualize/rich",
+      "base_commit": "01b85ac116c4635b6ddb8b488be8254be6df2a84"
+    },
+    {
+      "instance_id": "fastapi_14306",
+      "repo": "fastapi/fastapi",
+      "base_commit": "08b09e5236e315b6f10265ed229f130d4befb4ea"
+    },
+    {
+      "instance_id": "rich_4006",
+      "repo": "Textualize/rich",
+      "base_commit": "27701029082052c6541031b6f139097230253900"
+    },
+    {
+      "instance_id": "rich_3942",
+      "repo": "Textualize/rich",
+      "base_commit": "c595fa95068dd2c5095d25446b2f0571bc0b3995"
+    },
+    {
+      "instance_id": "rich_4077",
+      "repo": "Textualize/rich",
+      "base_commit": "58ac15120fe254886c10d6253667733c83604cb4"
+    },
+    {
+      "instance_id": "fastapi_9753",
+      "repo": "fastapi/fastapi",
+      "base_commit": "aee8e78078e8a7f2736d3cab7a1cb7197356951c"
+    },
+    {
+      "instance_id": "rich_3130",
+      "repo": "Textualize/rich",
+      "base_commit": "720800e6930d85ad027b1e9bd0cbb96b5e994ce3"
+    },
+    {
+      "instance_id": "rich_3772",
+      "repo": "Textualize/rich",
+      "base_commit": "2809954800af15b4027364cebf82390fe23dc194"
+    },
+    {
+      "instance_id": "rich_3278",
+      "repo": "Textualize/rich",
+      "base_commit": "4c5d305bb902ce97011666ada19e48d0b27b49e1"
+    },
+    {
+      "instance_id": "rich_3676",
+      "repo": "Textualize/rich",
+      "base_commit": "2b5d648b2c62960deb6439f4204ed8fa6eb3cf7b"
+    },
+    {
+      "instance_id": "rich_3535",
+      "repo": "Textualize/rich",
+      "base_commit": "0f2f51b872d14588de3a65968f5cdde6fb5694a3"
+    },
+    {
+      "instance_id": "fastapi_14964",
+      "repo": "fastapi/fastapi",
+      "base_commit": "bc06e4296d588f39f38c7ac2fc96d3913c565962"
+    },
+    {
+      "instance_id": "fastapi_14986",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2f9c914d440e99fe8b62646b51e4d24c5bcd858b"
+    },
+    {
+      "instance_id": "fastapi_14262",
+      "repo": "fastapi/fastapi",
+      "base_commit": "425a4c5bb1d1a8e00007e82e5188fc4d30585767"
+    },
+    {
+      "instance_id": "fastapi_14583",
+      "repo": "fastapi/fastapi",
+      "base_commit": "6513d4daa16a536d17743de6a292f49bd06388a4"
+    },
+    {
+      "instance_id": "fastapi_14361",
+      "repo": "fastapi/fastapi",
+      "base_commit": "5265c4f5cb4d8fb4fb5015bccf1a6de8f3fc6044"
+    },
+    {
+      "instance_id": "rich_3180",
+      "repo": "Textualize/rich",
+      "base_commit": "e76f3c3ea78481342e21a7b3328075462ab69c2b"
+    },
+    {
+      "instance_id": "fastapi_12942",
+      "repo": "fastapi/fastapi",
+      "base_commit": "27c0f7e75fc0ce26ca75295d455eb36f0ca033d3"
+    },
+    {
+      "instance_id": "fastapi_14459",
+      "repo": "fastapi/fastapi",
+      "base_commit": "eb1d50479ba0ac873e4ffa08a824b1d822ca3a17"
+    },
+    {
+      "instance_id": "rich_3506",
+      "repo": "Textualize/rich",
+      "base_commit": "4101991898ee7a09fe1706daca24af5e1e054862"
+    },
+    {
+      "instance_id": "fastapi_14873",
+      "repo": "fastapi/fastapi",
+      "base_commit": "cd31576d5704b6aef1bdadc43770238cd88aad2b"
+    },
+    {
+      "instance_id": "rich_3675",
+      "repo": "Textualize/rich",
+      "base_commit": "edc6b0a39b6df1c0e26d409bb5c5eda7149b2de6"
+    },
+    {
+      "instance_id": "fastapi_14099",
+      "repo": "fastapi/fastapi",
+      "base_commit": "861b22c40897a03d2d7e5926923d962121ed5e2e"
+    },
+    {
+      "instance_id": "fastapi_14487",
+      "repo": "fastapi/fastapi",
+      "base_commit": "4a98a66778987648d2195155c9cbe0824d67b02a"
+    },
+    {
+      "instance_id": "fastapi_15800",
+      "repo": "fastapi/fastapi",
+      "base_commit": "f1d750fddad90e2faad6c3cc5c85c7687b787e89"
+    },
+    {
+      "instance_id": "fastapi_14186",
+      "repo": "fastapi/fastapi",
+      "base_commit": "6e49dc029541aaa896fa63c47647ccd3f066df67"
+    },
+    {
+      "instance_id": "fastapi_14609",
+      "repo": "fastapi/fastapi",
+      "base_commit": "1b3bea8b6be2220cc1544653ea785d2134fcb35b"
+    },
+    {
+      "instance_id": "rich_3934",
+      "repo": "Textualize/rich",
+      "base_commit": "6764b24739b580c0c32ff5ef0b971ed4cfcf4f75"
+    },
+    {
+      "instance_id": "fastapi_14303",
+      "repo": "fastapi/fastapi",
+      "base_commit": "740ec2787b25e59f7aa9e3df1db09d4489c22718"
+    },
+    {
+      "instance_id": "rich_4076",
+      "repo": "Textualize/rich",
+      "base_commit": "9cb198944f8184df92217efc8b20d3fffa4b4fa0"
+    },
+    {
+      "instance_id": "rich_3718",
+      "repo": "Textualize/rich",
+      "base_commit": "7d36119f8378b36129502c3281a7faffef837e02"
+    },
+    {
+      "instance_id": "fastapi_14458",
+      "repo": "fastapi/fastapi",
+      "base_commit": "516169428d2fa189d34318ebc469a082c49c1189"
+    },
+    {
+      "instance_id": "rich_4075",
+      "repo": "Textualize/rich",
+      "base_commit": "1fc7cb210ae52eb099df39818ddb9569e5b14c7b"
+    },
+    {
+      "instance_id": "rich_3061",
+      "repo": "Textualize/rich",
+      "base_commit": "aca9467ec6a482b3bed1ba7d2e3de72271c5f817"
+    },
+    {
+      "instance_id": "fastapi_14978",
+      "repo": "fastapi/fastapi",
+      "base_commit": "94a1ee749e63591e6e275b726a66e07a25f6c407"
+    },
+    {
+      "instance_id": "fastapi_14266",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211"
+    },
+    {
+      "instance_id": "rich_3468",
+      "repo": "Textualize/rich",
+      "base_commit": "ae15db600976a7999d21653002f338d0761b180c"
+    }
+  ],
+  "qualification_only": true,
+  "model_calls": 0,
+  "cohort_sha256": "93337d83c00da1e9c77b1822782f30ea9691b57274b8b9ad53bde18973d437fe",
+  "shard_index": 0,
+  "shard_count": 2,
+  "scope": "Qualification controls for all remaining public issues; no model inference or candidate tuning. Original reserved 23 tasks and their endpoint remain unchanged. Any later expansion requires a frozen unchanged candidate and a complete predeclared cohort."
+}

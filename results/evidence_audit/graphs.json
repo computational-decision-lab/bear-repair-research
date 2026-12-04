@@ -1,0 +1,1399 @@
+[
+  {
+    "file": "fastapi_ee22a4b8ca46dcce26c8c183afc4992a888d8be2.json",
+    "sha256": "23c2f0bc5c610625128fb2e694cc787847d426e27d86133a760155f19f5e03d7",
+    "nodes": 4263,
+    "edges": 2430,
+    "inferred_modules": 758,
+    "definition_counts": {
+      "class": 682,
+      "def": 3581
+    }
+  },
+  {
+    "file": "fastapi_cb83b83dcf78eab4ea17d504db5abcda705fbdc4.json",
+    "sha256": "75391e4ff3e1531991700687c728c72e8dbee650dd2880fc208fbff3cfa1d9d6",
+    "nodes": 4256,
+    "edges": 2422,
+    "inferred_modules": 758,
+    "definition_counts": {
+      "class": 681,
+      "def": 3575
+    }
+  },
+  {
+    "file": "fastapi_22b02e26f9e8c7e32bd8266e2b0ebe8bb3a0db2b.json",
+    "sha256": "792ecce71e7278015e9ecab132c2a2d8350c5e0e07403ec7abb3cbff772f7539",
+    "nodes": 4259,
+    "edges": 2428,
+    "inferred_modules": 758,
+    "definition_counts": {
+      "def": 3578,
+      "class": 681
+    }
+  },
+  {
+    "file": "fastapi_48d58ae3b6ef4ded5a4794618c00345667256d98.json",
+    "sha256": "806f3736c8e1e53dea42fb7f15b8c6eb5c08e4757880d623872a624fd265ac61",
+    "nodes": 4194,
+    "edges": 2392,
+    "inferred_modules": 747,
+    "definition_counts": {
+      "def": 3523,
+      "class": 671
+    }
+  },
+  {
+    "file": "fastapi_1e78a36b7310003f0ff634627d8a7bc53c6ccdee.json",
+    "sha256": "03532c80dfbb810ec330454865fdc929c86d76168c9835d04817fd7a71eba20f",
+    "nodes": 4106,
+    "edges": 2326,
+    "inferred_modules": 729,
+    "definition_counts": {
+      "class": 663,
+      "def": 3443
+    }
+  },
+  {
+    "file": "fastapi_6ee87478d821171139264cd9cd17cbd2232934ce.json",
+    "sha256": "bb997345b9f67bfc7ceb880e817d59e8d423f31ffcbee0487fd16a4e2a8a28e4",
+    "nodes": 4248,
+    "edges": 2416,
+    "inferred_modules": 758,
+    "definition_counts": {
+      "def": 3570,
+      "class": 678
+    }
+  },
+  {
+    "file": "fastapi_bc06e4296d588f39f38c7ac2fc96d3913c565962.json",
+    "sha256": "01e65d6e3479aeeccc27f2bce4c295c03dea80f08d2ba7d4b908f4346f134180",
+    "nodes": 4115,
+    "edges": 2332,
+    "inferred_modules": 731,
+    "definition_counts": {
+      "def": 3451,
+      "class": 664
+    }
+  },
+  {
+    "file": "fastapi_c0836dc1b7f4ba91e9563c8c4ccd0ebe655bc914.json",
+    "sha256": "9576260f1efa5d4b257a59e10486bb6aa3d6756c6f38878959243bb07609dabb",
+    "nodes": 4193,
+    "edges": 2390,
+    "inferred_modules": 747,
+    "definition_counts": {
+      "def": 3522,
+      "class": 671
+    }
+  },
+  {
+    "file": "fastapi_2f9c914d440e99fe8b62646b51e4d24c5bcd858b.json",
+    "sha256": "689ed2c8579a26ef5bb1cb36e8cdedc14882aa909cd65a575adc6f6710967afa",
+    "nodes": 4151,
+    "edges": 2354,
+    "inferred_modules": 737,
+    "definition_counts": {
+      "class": 667,
+      "def": 3484
+    }
+  },
+  {
+    "file": "fastapi_94a1ee749e63591e6e275b726a66e07a25f6c407.json",
+    "sha256": "59bc93300c4b86b3a14c5e572564c6315347ee492f10371a7afbe24e29a66856",
+    "nodes": 4128,
+    "edges": 2354,
+    "inferred_modules": 732,
+    "definition_counts": {
+      "class": 666,
+      "def": 3462
+    }
+  },
+  {
+    "file": "requests_6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6.json",
+    "sha256": "c2849ec1c31437a9b10717f7c5008a6d2a398951a1af07817f61fea46113f4c0",
+    "nodes": 759,
+    "edges": 1884,
+    "inferred_modules": 30,
+    "definition_counts": {
+      "class": 91,
+      "def": 668
+    }
+  },
+  {
+    "file": "requests_661970d171d9c3e12e4c789c4768db647d8c4da0.json",
+    "sha256": "5e0de156b8933a1c72d11185c5fccbb0fd3d0bda4365529ddf8d50c33133cba5",
+    "nodes": 758,
+    "edges": 1884,
+    "inferred_modules": 30,
+    "definition_counts": {
+      "class": 91,
+      "def": 667
+    }
+  },
+  {
+    "file": "requests_0b401c76b6e80a4eecf3c690085b2553f6e261ca.json",
+    "sha256": "1ed2a986cef724ee411e656524cc6b3f61e35be4be3c00d3edc453405fe771fa",
+    "nodes": 754,
+    "edges": 1878,
+    "inferred_modules": 30,
+    "definition_counts": {
+      "class": 90,
+      "def": 664
+    }
+  },
+  {
+    "file": "requests_b684dcb9bbf3aa557d1238e72062c4a29737dd1c.json",
+    "sha256": "c17fa95aa7ff3e500614a0d366e037bd5657adab442d0c154d9734a3c499753b",
+    "nodes": 753,
+    "edges": 1876,
+    "inferred_modules": 30,
+    "definition_counts": {
+      "def": 663,
+      "class": 90
+    }
+  },
+  {
+    "file": "requests_6360477c52303c9445b45fa8744b02d05a2f0905.json",
+    "sha256": "e022fa3c8b32f83e131809d37711b24b530e4369f4058e14015dbbac196ae6b0",
+    "nodes": 733,
+    "edges": 1828,
+    "inferred_modules": 29,
+    "definition_counts": {
+      "class": 82,
+      "def": 651
+    }
+  },
+  {
+    "file": "requests_cbce031327be4f1b4b5fd041ff4dcaa8efa2ce53.json",
+    "sha256": "2b39f77d2fb079724752cda744f1cfadf73573ee9496f1ccdf9abfa74fa76281",
+    "nodes": 733,
+    "edges": 1828,
+    "inferred_modules": 29,
+    "definition_counts": {
+      "def": 651,
+      "class": 82
+    }
+  },
+  {
+    "file": "requests_7407309c8a8a73aa2f4337184025d440bbedab7a.json",
+    "sha256": "96bf1b6834765dfcf077c79f3987528ec08a9186213b2b8fb9ca601fde46dc00",
+    "nodes": 733,
+    "edges": 1828,
+    "inferred_modules": 29,
+    "definition_counts": {
+      "class": 82,
+      "def": 651
+    }
+  },
+  {
+    "file": "requests_1b40fdd004bfc8ba5301bcf8a6908264e9b6b877.json",
+    "sha256": "5873805965aacd3eed20f47635890f6f0568c22f8d78eb85f3921895c8618826",
+    "nodes": 732,
+    "edges": 1826,
+    "inferred_modules": 29,
+    "definition_counts": {
+      "class": 82,
+      "def": 650
+    }
+  },
+  {
+    "file": "rich_fc41075a3206d2a5fd846c6f41c4d2becab814fa.json",
+    "sha256": "2a7f4b8c2db98ba08db17f5a0a9aa45abc42de32b6ed29244fd52bed96bb90cc",
+    "nodes": 2015,
+    "edges": 5762,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "def": 1768,
+      "class": 247
+    }
+  },
+  {
+    "file": "rich_58ac15120fe254886c10d6253667733c83604cb4.json",
+    "sha256": "32fa58bf8483993b8bc1f4db9974753784a44306317f2917a4eac54cf7482d74",
+    "nodes": 2017,
+    "edges": 5776,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "class": 247,
+      "def": 1770
+    }
+  },
+  {
+    "file": "rich_19c67b9a3479841e9133bea94607c89ee931d3fc.json",
+    "sha256": "ddb68fddb9aed616d133fbeedf5a7cd94d54ede88206f75904a7920d38ba27e9",
+    "nodes": 2021,
+    "edges": 5786,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "class": 248,
+      "def": 1773
+    }
+  },
+  {
+    "file": "rich_9cb198944f8184df92217efc8b20d3fffa4b4fa0.json",
+    "sha256": "2fe3e293d2e6b7d6fc2d47c73ab9459c8a6a6b9d8f1b2db5b244a396b605850c",
+    "nodes": 2016,
+    "edges": 5774,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "def": 1769,
+      "class": 247
+    }
+  },
+  {
+    "file": "rich_1fc7cb210ae52eb099df39818ddb9569e5b14c7b.json",
+    "sha256": "4425313b2231691fc69c8b1a88e05684437348631e3198608748a971f429b195",
+    "nodes": 2015,
+    "edges": 5772,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "class": 247,
+      "def": 1768
+    }
+  },
+  {
+    "file": "rich_27701029082052c6541031b6f139097230253900.json",
+    "sha256": "8706f6e7ddc84a8da64d8b9d14c8bceb6b8d453c2fd1ea0ae2db7c4f663a26d5",
+    "nodes": 2014,
+    "edges": 5760,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "class": 247,
+      "def": 1767
+    }
+  },
+  {
+    "file": "fastapi_e94028ab60d18080810910352bc9129e8046c92d.json",
+    "sha256": "19354d620847e7cf29b0c90ca084b19e10662b512fc17472ad20206f7fb08220",
+    "nodes": 4364,
+    "edges": 2476,
+    "inferred_modules": 850,
+    "definition_counts": {
+      "def": 3544,
+      "class": 820
+    }
+  },
+  {
+    "file": "fastapi_8e50c55fd90c4433ddc9096ff439da9498a8314a.json",
+    "sha256": "5be70f847ffcb5a43e37283dad6f642f2ff9c93f2de2bf20c68063296a88537a",
+    "nodes": 4363,
+    "edges": 2470,
+    "inferred_modules": 850,
+    "definition_counts": {
+      "def": 3543,
+      "class": 820
+    }
+  },
+  {
+    "file": "fastapi_cd31576d5704b6aef1bdadc43770238cd88aad2b.json",
+    "sha256": "c316a09db4208699a1cf5a7724fa8450360f9a4988f4c6970a15f093b5e22764",
+    "nodes": 4363,
+    "edges": 2472,
+    "inferred_modules": 850,
+    "definition_counts": {
+      "def": 3543,
+      "class": 820
+    }
+  },
+  {
+    "file": "fastapi_0dd42b746e17d33a74ea267a62eace9ccdccf345.json",
+    "sha256": "cfd3b290697bf2011dacc554d677d24887804b55e2aca0517104e6fa70daf00a",
+    "nodes": 4353,
+    "edges": 2466,
+    "inferred_modules": 848,
+    "definition_counts": {
+      "def": 3533,
+      "class": 820
+    }
+  },
+  {
+    "file": "fastapi_464c359bb03f7ba72330198cc9f44df36194837d.json",
+    "sha256": "6fcfa4a4b5d14a0fa45199eebf37b63c818e5b96a142c30a475036b9fe502f25",
+    "nodes": 4338,
+    "edges": 2452,
+    "inferred_modules": 847,
+    "definition_counts": {
+      "def": 3518,
+      "class": 820
+    }
+  },
+  {
+    "file": "fastapi_eacbce24c9d299c6a28110d9fc8ac50f53cddb08.json",
+    "sha256": "abaeaaa0836c17d5b454c292c2abee3dd8e2e2c96430164c51517a3df69a4003",
+    "nodes": 4330,
+    "edges": 2448,
+    "inferred_modules": 845,
+    "definition_counts": {
+      "def": 3513,
+      "class": 817
+    }
+  },
+  {
+    "file": "fastapi_a456e92a21d5b94a67d6d0fd070218df09444443.json",
+    "sha256": "6ac7fc049d215fc19dc2f0d706f09daa8afc3abcaa1ee4e698fe2ab9341ccba2",
+    "nodes": 4330,
+    "edges": 2448,
+    "inferred_modules": 845,
+    "definition_counts": {
+      "def": 3513,
+      "class": 817
+    }
+  },
+  {
+    "file": "fastapi_2b212ddd7604891d42e2ffbafe764c334230bdb7.json",
+    "sha256": "ea123baa3278aa05f4c89ac228b6255f5685a201aca7cd8cddcccfbfc7548bdf",
+    "nodes": 4269,
+    "edges": 2668,
+    "inferred_modules": 779,
+    "definition_counts": {
+      "def": 3398,
+      "class": 871
+    }
+  },
+  {
+    "file": "fastapi_f2687dc1bb01f4cb62eee90e656b61c38c2aaf6a.json",
+    "sha256": "3608c29216d7453fd35f103c639a77596157316158913ddcda1c69151b5e8a7e",
+    "nodes": 4275,
+    "edges": 2384,
+    "inferred_modules": 832,
+    "definition_counts": {
+      "def": 3464,
+      "class": 811
+    }
+  },
+  {
+    "file": "fastapi_27c0f7e75fc0ce26ca75295d455eb36f0ca033d3.json",
+    "sha256": "279bde0e48dd55e406bcdc0cbe181c0d130f26d97a08decf93204fbebfc00bd7",
+    "nodes": 3314,
+    "edges": 2062,
+    "inferred_modules": 770,
+    "definition_counts": {
+      "def": 2514,
+      "class": 800
+    }
+  },
+  {
+    "file": "fastapi_861b22c40897a03d2d7e5926923d962121ed5e2e.json",
+    "sha256": "c6c91bd130c38392a0e693191c4e4998eb46efde6ab8e33e6d44498edcd4a8a6",
+    "nodes": 3263,
+    "edges": 2014,
+    "inferred_modules": 764,
+    "definition_counts": {
+      "def": 2469,
+      "class": 794
+    }
+  },
+  {
+    "file": "fastapi_1b3bea8b6be2220cc1544653ea785d2134fcb35b.json",
+    "sha256": "340793aa4e5b64ca43727129b1d8cace75674caa4662dc1a0d600476920d7ed7",
+    "nodes": 4596,
+    "edges": 2664,
+    "inferred_modules": 858,
+    "definition_counts": {
+      "def": 3724,
+      "class": 872
+    }
+  },
+  {
+    "file": "fastapi_566e3157a5517784c741dbf36e39687af326fe90.json",
+    "sha256": "6b8131ed41997f400b37cec9b1342c48fcc246ab0b22c81cb67220b4d2b52a93",
+    "nodes": 3689,
+    "edges": 2444,
+    "inferred_modules": 810,
+    "definition_counts": {
+      "def": 2817,
+      "class": 872
+    }
+  },
+  {
+    "file": "fastapi_eaf611f9ee56de4f16c837d4f487a4b9fca507c4.json",
+    "sha256": "39c97b1a1d7b89171c2d91ed4f2d6c257dba873633316e5cd5d2f2a8d3d66b4a",
+    "nodes": 3685,
+    "edges": 2442,
+    "inferred_modules": 809,
+    "definition_counts": {
+      "def": 2814,
+      "class": 871
+    }
+  },
+  {
+    "file": "fastapi_1fcec88ad2df4541b6a81c4786c4d039dc745e1e.json",
+    "sha256": "32e25b1a60d7cb206f29ccac7475ca20079ce399bde835bcacc6f19c204ea65c",
+    "nodes": 4479,
+    "edges": 2776,
+    "inferred_modules": 887,
+    "definition_counts": {
+      "def": 3462,
+      "class": 1017
+    }
+  },
+  {
+    "file": "fastapi_4a98a66778987648d2195155c9cbe0824d67b02a.json",
+    "sha256": "81f5e98404572bffa99513bb4f6bbb4f5b68e141f91fc39ed4627b9b8d302981",
+    "nodes": 3944,
+    "edges": 2680,
+    "inferred_modules": 861,
+    "definition_counts": {
+      "def": 2999,
+      "class": 945
+    }
+  },
+  {
+    "file": "fastapi_811fa898752e7f5697733a2958ff79ad8dfb5276.json",
+    "sha256": "71bd54efda92336e5cc202343f8d80d635b70367989e79cf416bb7fb7e858226",
+    "nodes": 3818,
+    "edges": 2542,
+    "inferred_modules": 826,
+    "definition_counts": {
+      "def": 2916,
+      "class": 902
+    }
+  },
+  {
+    "file": "fastapi_60699f306b67dc1f4918ebea17f04d7a48cda645.json",
+    "sha256": "fe50eff60fe36e3152c37fe66bfc0245e62102b562fe3dc0256f249adc6b3581",
+    "nodes": 3939,
+    "edges": 2674,
+    "inferred_modules": 860,
+    "definition_counts": {
+      "def": 2995,
+      "class": 944
+    }
+  },
+  {
+    "file": "fastapi_71a17b5932e38bcf798fcd05c5bb384e6d4db5bf.json",
+    "sha256": "44433b12f6fe0d99292fec00e22c7bc4f2b64050b53fe256e734b6d0229171af",
+    "nodes": 3931,
+    "edges": 2662,
+    "inferred_modules": 859,
+    "definition_counts": {
+      "def": 2989,
+      "class": 942
+    }
+  },
+  {
+    "file": "fastapi_08b09e5236e315b6f10265ed229f130d4befb4ea.json",
+    "sha256": "25898fc36a61623c5a3e1ca57e59936f28eee71c84e4ec5dce5e10c0f6b622f8",
+    "nodes": 3837,
+    "edges": 2564,
+    "inferred_modules": 829,
+    "definition_counts": {
+      "def": 2934,
+      "class": 903
+    }
+  },
+  {
+    "file": "fastapi_516169428d2fa189d34318ebc469a082c49c1189.json",
+    "sha256": "f56b0d06a09c0ee4d4c497517191d2f2a9a7134f3dcda8ccff596e0eb1c4a099",
+    "nodes": 3837,
+    "edges": 2564,
+    "inferred_modules": 829,
+    "definition_counts": {
+      "def": 2934,
+      "class": 903
+    }
+  },
+  {
+    "file": "fastapi_eb1d50479ba0ac873e4ffa08a824b1d822ca3a17.json",
+    "sha256": "668326c14a70131660e8d8bba2256afe00fc8039bf46b24fe2da37f58f5d8428",
+    "nodes": 3826,
+    "edges": 2548,
+    "inferred_modules": 828,
+    "definition_counts": {
+      "def": 2923,
+      "class": 903
+    }
+  },
+  {
+    "file": "fastapi_c57ac7bdf3613798c94caceff562a41fa16d4a2d.json",
+    "sha256": "a9112f3f07c4be8fefe61615fdda5a9821c6d6c5dad0c331c74dfc1d91a75799",
+    "nodes": 3792,
+    "edges": 2518,
+    "inferred_modules": 826,
+    "definition_counts": {
+      "def": 2903,
+      "class": 889
+    }
+  },
+  {
+    "file": "fastapi_603df6e36f59cc4a3e189f506b8f36d1e816c3ac.json",
+    "sha256": "fb1b33a645e4d6cb1ba05b41713cb67bd2e562cf9c284bc35c9b00b24fea237d",
+    "nodes": 3822,
+    "edges": 2548,
+    "inferred_modules": 827,
+    "definition_counts": {
+      "def": 2919,
+      "class": 903
+    }
+  },
+  {
+    "file": "fastapi_aee8e78078e8a7f2736d3cab7a1cb7197356951c.json",
+    "sha256": "fc71851d439aae0516733bd84e16c511516451a81de57688c43f408609bfe688",
+    "nodes": 3780,
+    "edges": 2510,
+    "inferred_modules": 825,
+    "definition_counts": {
+      "def": 2896,
+      "class": 884
+    }
+  },
+  {
+    "file": "fastapi_cff2236dacb7aedcaf2d2de0873cfbc9bb2b897a.json",
+    "sha256": "d665e35aef89ef7942d7381acad34ea6ddf627e593ce65f58c81999af88ebae8",
+    "nodes": 3774,
+    "edges": 2502,
+    "inferred_modules": 823,
+    "definition_counts": {
+      "def": 2891,
+      "class": 883
+    }
+  },
+  {
+    "file": "fastapi_930b27e5fa32ce150ddcea61f0c913435ae71c83.json",
+    "sha256": "f639a97b4c75b25351b5ed1b61bf789e181719c860ada7f8a9699ca82e665794",
+    "nodes": 3775,
+    "edges": 2506,
+    "inferred_modules": 823,
+    "definition_counts": {
+      "def": 2892,
+      "class": 883
+    }
+  },
+  {
+    "file": "fastapi_4976568fc7cb7501729d8f84d946cde1e91299cd.json",
+    "sha256": "d1df057d98138822650d52254879118d6effcad54f712e448eea63976e140a90",
+    "nodes": 3768,
+    "edges": 2500,
+    "inferred_modules": 822,
+    "definition_counts": {
+      "def": 2885,
+      "class": 883
+    }
+  },
+  {
+    "file": "fastapi_5265c4f5cb4d8fb4fb5015bccf1a6de8f3fc6044.json",
+    "sha256": "b0d317da283afe84f0216a01e423f9025aa8e868364dd474f4adc4c1277e7720",
+    "nodes": 3698,
+    "edges": 2456,
+    "inferred_modules": 811,
+    "definition_counts": {
+      "def": 2825,
+      "class": 873
+    }
+  },
+  {
+    "file": "fastapi_5126e099bdda51f261fd5a101b5f914991d31897.json",
+    "sha256": "03dee5d3d83d92a28ccc8683008d562e9071e5c7dd7af92aa1b364811a7eedaa",
+    "nodes": 3768,
+    "edges": 2500,
+    "inferred_modules": 822,
+    "definition_counts": {
+      "def": 2885,
+      "class": 883
+    }
+  },
+  {
+    "file": "fastapi_eead41bf4cf8587b4d86091dd3eabbb85796e717.json",
+    "sha256": "a3a729466d3290e29e2f8afd1ce40374dbf34df27588d1e5d410a91ced0ddd90",
+    "nodes": 3761,
+    "edges": 2500,
+    "inferred_modules": 821,
+    "definition_counts": {
+      "def": 2879,
+      "class": 882
+    }
+  },
+  {
+    "file": "fastapi_6cf40df24d1d199fd25d034fc87fcae284fc23a2.json",
+    "sha256": "f419006dc00b5eecf8d0f6a057e442ac456378e493a06179f3ef742eef0d9964",
+    "nodes": 3750,
+    "edges": 2492,
+    "inferred_modules": 819,
+    "definition_counts": {
+      "def": 2870,
+      "class": 880
+    }
+  },
+  {
+    "file": "fastapi_c6487ed632056e450d844846a1b63be551a3cbc6.json",
+    "sha256": "7e8b498c14aedcfd2316009e1704d3a8405d8f526a891ba49aa38c772a5b4965",
+    "nodes": 3715,
+    "edges": 2478,
+    "inferred_modules": 814,
+    "definition_counts": {
+      "def": 2840,
+      "class": 875
+    }
+  },
+  {
+    "file": "fastapi_63d7a2b9978258d13dfc22664e60fc2110d30e20.json",
+    "sha256": "f46e07f8d32699205b3f417a013c05ad29d49a5290aabde0fb0b953bc6c47180",
+    "nodes": 3717,
+    "edges": 2478,
+    "inferred_modules": 815,
+    "definition_counts": {
+      "def": 2842,
+      "class": 875
+    }
+  },
+  {
+    "file": "fastapi_972a967d5d3fa24d450637c36c6b7ad1f1d8c1b6.json",
+    "sha256": "d6e8d0e49d4b4a448bd852014c82cb2def2b36d0c17516eee0b27c8a3fe81607",
+    "nodes": 3677,
+    "edges": 2436,
+    "inferred_modules": 809,
+    "definition_counts": {
+      "def": 2806,
+      "class": 871
+    }
+  },
+  {
+    "file": "fastapi_425a4c5bb1d1a8e00007e82e5188fc4d30585767.json",
+    "sha256": "241ed2f144a753cfc7b565803bf883c3b7cd2b920382759f63951bd396b852e7",
+    "nodes": 3630,
+    "edges": 2390,
+    "inferred_modules": 803,
+    "definition_counts": {
+      "def": 2764,
+      "class": 866
+    }
+  },
+  {
+    "file": "fastapi_2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211.json",
+    "sha256": "4ced725ca06d6c7c7662fd4f7153e8860fd75faccee253b734396a0d15f98a20",
+    "nodes": 3627,
+    "edges": 2390,
+    "inferred_modules": 802,
+    "definition_counts": {
+      "def": 2761,
+      "class": 866
+    }
+  },
+  {
+    "file": "fastapi_7132a690461c2367f22556eb87c2b5eb7d9cfb45.json",
+    "sha256": "3ed615a87b515d838913cc05f730c003ae94fe5f3e46f4e1132acb8d32b32bf5",
+    "nodes": 3619,
+    "edges": 2392,
+    "inferred_modules": 800,
+    "definition_counts": {
+      "def": 2757,
+      "class": 862
+    }
+  },
+  {
+    "file": "fastapi_6e49dc029541aaa896fa63c47647ccd3f066df67.json",
+    "sha256": "915b95cc67307a7d6f7b83aec45c919cb7e30c806a3bb88ab857cde8d63cbccf",
+    "nodes": 3601,
+    "edges": 2384,
+    "inferred_modules": 799,
+    "definition_counts": {
+      "def": 2756,
+      "class": 845
+    }
+  },
+  {
+    "file": "fastapi_0bdc3ca3732e3742e094bea2b320e9774659ac38.json",
+    "sha256": "06cb8a58ac94e93bd30b55100bc80fc9d5bfd3ecef87d8923be4f59817bf0fd4",
+    "nodes": 3250,
+    "edges": 2012,
+    "inferred_modules": 761,
+    "definition_counts": {
+      "def": 2457,
+      "class": 793
+    }
+  },
+  {
+    "file": "fastapi_5c1f87c56387a96dbdddb2b1c4ec9ba48dcebc4e.json",
+    "sha256": "a4ac45c6c48ea042793e935f5c8e0e6eec2a7227cdd788c21540cf219ee89891",
+    "nodes": 3238,
+    "edges": 1988,
+    "inferred_modules": 761,
+    "definition_counts": {
+      "def": 2450,
+      "class": 788
+    }
+  },
+  {
+    "file": "fastapi_16d75d90eb96976a57b94cc24e4018859cd54c4d.json",
+    "sha256": "25ca348efbdd87d6b8401a1b07bf7cc21151b12d143c402a06c72594cf86a41f",
+    "nodes": 3238,
+    "edges": 1988,
+    "inferred_modules": 761,
+    "definition_counts": {
+      "def": 2450,
+      "class": 788
+    }
+  },
+  {
+    "file": "rich_7d36119f8378b36129502c3281a7faffef837e02.json",
+    "sha256": "175f3ea17d72c0aa69d0c29fbf5543d34b4c744a1af50940385b2840228e750c",
+    "nodes": 1984,
+    "edges": 5668,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 244,
+      "def": 1740
+    }
+  },
+  {
+    "file": "rich_6764b24739b580c0c32ff5ef0b971ed4cfcf4f75.json",
+    "sha256": "09bd5fa85c303c6020caf9efefd38fe1373fabf09d1b5bfb5a6135606ce4bf96",
+    "nodes": 1998,
+    "edges": 5720,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "class": 245,
+      "def": 1753
+    }
+  },
+  {
+    "file": "rich_1d402e0c59f8765e420a5a4440eb2fca7465d1ae.json",
+    "sha256": "6ef580e18c1b439699b3d081e465dc1b295f8493a793ed6845e711c969e6f80e",
+    "nodes": 2012,
+    "edges": 5756,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "class": 247,
+      "def": 1765
+    }
+  },
+  {
+    "file": "rich_36fe3f7ca9becca4777861d5e6e625f5a4a37545.json",
+    "sha256": "5a87bf2a499aa711e45d18718ef4edb2a19815c9422d11330cacadb76d6a187b",
+    "nodes": 2011,
+    "edges": 5754,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "def": 1764,
+      "class": 247
+    }
+  },
+  {
+    "file": "rich_c595fa95068dd2c5095d25446b2f0571bc0b3995.json",
+    "sha256": "4c721b4510392bdb202c455a84edff317db8c74da5fbe230252b994521a6d7c3",
+    "nodes": 2010,
+    "edges": 5756,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "class": 246,
+      "def": 1764
+    }
+  },
+  {
+    "file": "rich_05ff970926cbd0b5d0acb6fc18cdbd1fc971e582.json",
+    "sha256": "e3b612c1971d81c8df16bc3db8a097353ec6bce3c36fafdd00d7d68756f4962a",
+    "nodes": 2006,
+    "edges": 5742,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "def": 1760,
+      "class": 246
+    }
+  },
+  {
+    "file": "rich_4d6d631a3d2deddf8405522d4b8c976a6d35726c.json",
+    "sha256": "39819122ef92a1ffe9925d4ede30104e2acd86e70117ef9c0a6c8e2a45bf4735",
+    "nodes": 1986,
+    "edges": 5680,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 244,
+      "def": 1742
+    }
+  },
+  {
+    "file": "rich_fe55a131c2780fa856464ad04d7d6dc8a1079b72.json",
+    "sha256": "bf786f7653e18a303636a9480e9e4540137ffb773e696f50ce67bab0279eb22b",
+    "nodes": 2001,
+    "edges": 5730,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "class": 245,
+      "def": 1756
+    }
+  },
+  {
+    "file": "rich_96dd4b60e3a7c647c43a85ad375afa690b3bb85b.json",
+    "sha256": "fee5b3679a2bac2463ec919597068769c975323a7b94143c9a8b2183a10882e4",
+    "nodes": 2000,
+    "edges": 5726,
+    "inferred_modules": 158,
+    "definition_counts": {
+      "class": 245,
+      "def": 1755
+    }
+  },
+  {
+    "file": "rich_53757bc234cf18977cade41a5b64f3abaccb0b85.json",
+    "sha256": "1e327dd8a8cd50eb3471f49bc456216bb085593febcdbc6454de06fe4aa7ab13",
+    "nodes": 1986,
+    "edges": 5680,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 244,
+      "def": 1742
+    }
+  },
+  {
+    "file": "httpx_4acf5c2c37714cc63b5cf71b3e284fca83c90311.json",
+    "sha256": "85e7d53e72ea73db45bef4db2941e57a798219a68b4d2015be669c8863612c5c",
+    "nodes": 740,
+    "edges": 1618,
+    "inferred_modules": 39,
+    "definition_counts": {
+      "class": 78,
+      "def": 662
+    }
+  },
+  {
+    "file": "fastapi_08924400c2c75533685148b029defcf6913f1def.json",
+    "sha256": "cb942b2fe509e06222245d3165293139d462ed46378eed49937edc85a1290550",
+    "nodes": 4330,
+    "edges": 2448,
+    "inferred_modules": 845,
+    "definition_counts": {
+      "def": 3513,
+      "class": 817
+    }
+  },
+  {
+    "file": "fastapi_f1d750fddad90e2faad6c3cc5c85c7687b787e89.json",
+    "sha256": "21d2f5b0eb4f8c7e6cbc9ef6642b0787361fbeec8190f0624018da3a502e019a",
+    "nodes": 4401,
+    "edges": 2752,
+    "inferred_modules": 761,
+    "definition_counts": {
+      "class": 694,
+      "def": 3707
+    }
+  },
+  {
+    "file": "fastapi_202b2d2f5f331db9102b5dbcef071a9e09bed10e.json",
+    "sha256": "8b99329f9edf7a47df86df4789c4eb9ca75d5a11ddad975b7d7a390777348a3c",
+    "nodes": 4380,
+    "edges": 2708,
+    "inferred_modules": 761,
+    "definition_counts": {
+      "class": 692,
+      "def": 3688
+    }
+  },
+  {
+    "file": "fastapi_3fe6522aaed4d36d6a38175a4a8137ee0fc62451.json",
+    "sha256": "72f6ad5e0f9f4b91cbbdc8911c51181e26ed4ed2e797b7b8cf1f44b2c2e6035f",
+    "nodes": 4487,
+    "edges": 2780,
+    "inferred_modules": 888,
+    "definition_counts": {
+      "def": 3468,
+      "class": 1019
+    }
+  },
+  {
+    "file": "fastapi_6b53786f626db95a42fd0f66afd360bab161f4b1.json",
+    "sha256": "56213d7380c04694ca08aff97046f11b1253a663cad4aedeec23a50d64ae217b",
+    "nodes": 4597,
+    "edges": 2678,
+    "inferred_modules": 858,
+    "definition_counts": {
+      "def": 3726,
+      "class": 871
+    }
+  },
+  {
+    "file": "fastapi_9a9c4ad5d06f5fe8ee6775a5aeaa2f83c854f263.json",
+    "sha256": "f7d4d23682a0954ae0eff8c99678b6091b1b1884c4add5aaf93e0ea2600ace2e",
+    "nodes": 4377,
+    "edges": 2692,
+    "inferred_modules": 761,
+    "definition_counts": {
+      "class": 692,
+      "def": 3685
+    }
+  },
+  {
+    "file": "fastapi_6513d4daa16a536d17743de6a292f49bd06388a4.json",
+    "sha256": "abcc6f225434da18ff31d71993b1fa116173241862d4ca208393fed57bf1c744",
+    "nodes": 4264,
+    "edges": 2668,
+    "inferred_modules": 778,
+    "definition_counts": {
+      "def": 3397,
+      "class": 867
+    }
+  },
+  {
+    "file": "fastapi_016ab760faba1813ba235d5582a014a58bd2f417.json",
+    "sha256": "11e70be61b6b0815f307c414659526be08849e35f686d3ca3df845fc857f01ba",
+    "nodes": 4287,
+    "edges": 2490,
+    "inferred_modules": 760,
+    "definition_counts": {
+      "class": 682,
+      "def": 3605
+    }
+  },
+  {
+    "file": "fastapi_3c54a8f07b70cdd40e3d81ea319e9fcccd2481d2.json",
+    "sha256": "f22552e902bd9ede7f190052c7bb0b1bbd0a70b2c6c72a2e0d30a5d25946b6d4",
+    "nodes": 3757,
+    "edges": 2492,
+    "inferred_modules": 820,
+    "definition_counts": {
+      "def": 2875,
+      "class": 882
+    }
+  },
+  {
+    "file": "fastapi_740ec2787b25e59f7aa9e3df1db09d4489c22718.json",
+    "sha256": "d04a702fe296c8bf8576f6ebff3380e643ce276db75a7c7a446a98b46965267d",
+    "nodes": 3745,
+    "edges": 2492,
+    "inferred_modules": 819,
+    "definition_counts": {
+      "def": 2867,
+      "class": 878
+    }
+  },
+  {
+    "file": "fastapi_3b4b5ab8c819dce27fbaf0aa0a9c74b7f3255ec0.json",
+    "sha256": "5c44dfe7919d5ae6bf310924676ae3b6a99f5c632599f20f54e3b289cdfd73b7",
+    "nodes": 3743,
+    "edges": 2492,
+    "inferred_modules": 818,
+    "definition_counts": {
+      "def": 2865,
+      "class": 878
+    }
+  },
+  {
+    "file": "fastapi_d2c17b603d2f986d5f3800d3bf24acba8e1f485b.json",
+    "sha256": "269fc7ff7361d91a3d864af0d8c41838fe77951826e494b21c8635c83cbd53e8",
+    "nodes": 4094,
+    "edges": 2320,
+    "inferred_modules": 728,
+    "definition_counts": {
+      "def": 3435,
+      "class": 659
+    }
+  },
+  {
+    "file": "fastapi_e2354a0a063f2fcb890ec568f1a98e136a39fd25.json",
+    "sha256": "23d8b81db65c4ec34a06af3cef31abf8767d3529d6474f5a769b98d42b7c450e",
+    "nodes": 3698,
+    "edges": 2456,
+    "inferred_modules": 811,
+    "definition_counts": {
+      "def": 2825,
+      "class": 873
+    }
+  },
+  {
+    "file": "fastapi_54f8aeeb9a15e4d5a12401ec5549840966df0087.json",
+    "sha256": "d970091912f5c9c1de978d64d364405c2404c698fd1e572a00d7d79933e2e12a",
+    "nodes": 4354,
+    "edges": 2468,
+    "inferred_modules": 849,
+    "definition_counts": {
+      "def": 3534,
+      "class": 820
+    }
+  },
+  {
+    "file": "fastapi_a7f2dbe976bf72703376f0cd04487bfc4a849f83.json",
+    "sha256": "7ec16396393fadd398243098622c524f341778151c0455bdfec3ef7b0ff812df",
+    "nodes": 3255,
+    "edges": 2014,
+    "inferred_modules": 763,
+    "definition_counts": {
+      "def": 2461,
+      "class": 794
+    }
+  },
+  {
+    "file": "requests_0e322af87745eff34caffe4df68456ebc20d9068.json",
+    "sha256": "70a07114173c60bcbcad238fbbcb832931bdbaa95ca31f147e755ac1e240af55",
+    "nodes": 730,
+    "edges": 1812,
+    "inferred_modules": 30,
+    "definition_counts": {
+      "class": 82,
+      "def": 648
+    }
+  },
+  {
+    "file": "requests_7a13c041dbef42f9f3feb14110f02626f6892e9a.json",
+    "sha256": "f5c5c87dc6a732ff5977694b4d0a276bcf1f3e6076ff8e6956b09d387d7af937",
+    "nodes": 712,
+    "edges": 1750,
+    "inferred_modules": 28,
+    "definition_counts": {
+      "class": 81,
+      "def": 631
+    }
+  },
+  {
+    "file": "requests_382fc2c0c6c0ef0874bc65bc1175f97c073e5086.json",
+    "sha256": "267e2dc9668f05f5b59ffb13b687a9e850158c376228a00f3160a6106adcf38f",
+    "nodes": 714,
+    "edges": 1754,
+    "inferred_modules": 28,
+    "definition_counts": {
+      "class": 81,
+      "def": 633
+    }
+  },
+  {
+    "file": "requests_0b4d494192de489701d3a2e32acef8fb5d3f042e.json",
+    "sha256": "64908290d950c4eaa428d756ad951dfb2b6a29a89bad39dea4bdd3e9024cacd2",
+    "nodes": 711,
+    "edges": 1748,
+    "inferred_modules": 28,
+    "definition_counts": {
+      "class": 81,
+      "def": 630
+    }
+  },
+  {
+    "file": "rich_e76f3c3ea78481342e21a7b3328075462ab69c2b.json",
+    "sha256": "a6769b684111f3d92fd3fabcc81c21c9511874ceed74bb5c7e251aef5543e585",
+    "nodes": 1936,
+    "edges": 5516,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "class": 240,
+      "def": 1696
+    }
+  },
+  {
+    "file": "rich_d0de442c08df8793c5ff36d9ad322ca5c47fc38c.json",
+    "sha256": "b30dfaf7904effb480d5f837d28cd99c286a4bc4b857b89be5cba0ab9a695b9a",
+    "nodes": 1962,
+    "edges": 5594,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 241,
+      "def": 1721
+    }
+  },
+  {
+    "file": "rich_49117ced6648a432d85951f72dce777038f6ce09.json",
+    "sha256": "4542eee1089d7ff1056e88bf618e33fd93ddec5b68fb52522f5a2488a8e07f87",
+    "nodes": 1979,
+    "edges": 5658,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 243,
+      "def": 1736
+    }
+  },
+  {
+    "file": "rich_ae15db600976a7999d21653002f338d0761b180c.json",
+    "sha256": "60ac56f348c17a312b3ecf96419a9350220df99588cea59500c4292cf86126cc",
+    "nodes": 1954,
+    "edges": 5574,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 240,
+      "def": 1714
+    }
+  },
+  {
+    "file": "rich_3b70db5a2997de191f7db3e422dbe4da35ca1c95.json",
+    "sha256": "5af4c89a0e0feb0a7749e0c897b6fffcafb1028c85fe26cc838cfa1a26176dbb",
+    "nodes": 1980,
+    "edges": 5660,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "def": 1737,
+      "class": 243
+    }
+  },
+  {
+    "file": "rich_2809954800af15b4027364cebf82390fe23dc194.json",
+    "sha256": "dd419290dfda1823467ab86169247690c4d05e83bdbd8e8b2e13f347b8fefdb2",
+    "nodes": 1978,
+    "edges": 5654,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 243,
+      "def": 1735
+    }
+  },
+  {
+    "file": "rich_fde5d6eee3b0437eaecdcbf6f8b11aeab3a5d503.json",
+    "sha256": "93568a36ee11480abf8d8b69c96f0c59f3797c5ef5df17f8f42e73ae24f67e41",
+    "nodes": 1953,
+    "edges": 5568,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "def": 1713,
+      "class": 240
+    }
+  },
+  {
+    "file": "rich_edc6b0a39b6df1c0e26d409bb5c5eda7149b2de6.json",
+    "sha256": "9da9b8f5a126b4938f51334797bee1b68a2862e05236b74718de2130d6fd44ac",
+    "nodes": 1971,
+    "edges": 5630,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 241,
+      "def": 1730
+    }
+  },
+  {
+    "file": "rich_2b5d648b2c62960deb6439f4204ed8fa6eb3cf7b.json",
+    "sha256": "8fcdbfada1e3f1407f47c92075557b33c0290d3edeca4ec46f0f2eab3727f71f",
+    "nodes": 1970,
+    "edges": 5628,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "def": 1729,
+      "class": 241
+    }
+  },
+  {
+    "file": "rich_5ba9cb56e68dcdf2db50c214d8f1412c8a50761b.json",
+    "sha256": "0e5487cb3841f432433fb227f0f9bb3d51a82f5599310548ea9936e18facfae1",
+    "nodes": 1969,
+    "edges": 5624,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "def": 1728,
+      "class": 241
+    }
+  },
+  {
+    "file": "rich_0f2f51b872d14588de3a65968f5cdde6fb5694a3.json",
+    "sha256": "1003ba295eeceb2a21b20e29770a8422a95ce7c8d59fae13b2cc4ca30d0ea6f3",
+    "nodes": 1970,
+    "edges": 5628,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "def": 1729,
+      "class": 241
+    }
+  },
+  {
+    "file": "rich_66074922edabeac684434b4d87ee994fb97b0627.json",
+    "sha256": "09c5d9d6e135b38e44e527010e6c0a1b9ea23da1ccceff69f1a7c021e9e69df0",
+    "nodes": 1970,
+    "edges": 5628,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "def": 1729,
+      "class": 241
+    }
+  },
+  {
+    "file": "rich_4101991898ee7a09fe1706daca24af5e1e054862.json",
+    "sha256": "641ea77cc76c583630b93e33e0dc829280406191f94d5ae912b9befe53d33cc7",
+    "nodes": 1964,
+    "edges": 5598,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 241,
+      "def": 1723
+    }
+  },
+  {
+    "file": "rich_9ec419154102acce7363e3958bec6c261864d7fb.json",
+    "sha256": "12a9a63fb979c35b13725bdc488b251f9d62e381b2c9f56f10a80096fc68baa9",
+    "nodes": 1961,
+    "edges": 5592,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 241,
+      "def": 1720
+    }
+  },
+  {
+    "file": "rich_b6f2f7aa5b27f612f391cd28212aff51ad0d42d1.json",
+    "sha256": "2e5df798e1624978642f3e92aef422ed1e4dd0708c843b6c6be7333e34ee19bc",
+    "nodes": 1959,
+    "edges": 5588,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "def": 1719,
+      "class": 240
+    }
+  },
+  {
+    "file": "rich_e1e6d745f670ff3df6b8f47377c0a4006cb74066.json",
+    "sha256": "ade107b1d31ddd23d819f646dbeee78191ba4f9c37a2ba7fa513ca658dd795b8",
+    "nodes": 1953,
+    "edges": 5572,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 240,
+      "def": 1713
+    }
+  },
+  {
+    "file": "rich_e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf.json",
+    "sha256": "33208b8cfbe766e0f8af8c54167a90ef339c1d8fc939badd0b4fb56079aa25e4",
+    "nodes": 1958,
+    "edges": 5582,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "def": 1718,
+      "class": 240
+    }
+  },
+  {
+    "file": "rich_0ba607dc080c9f102b5ae5346bcdb70d6e9c969d.json",
+    "sha256": "e052e50c00b9ef4d56237f285b283800988010dedbceb2bbccc1008d131b08e0",
+    "nodes": 1958,
+    "edges": 5582,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 240,
+      "def": 1718
+    }
+  },
+  {
+    "file": "rich_c478588f3c228a4e86741a057c42b452d7bc6bce.json",
+    "sha256": "c99b90dba433a4108055d20ad3de9f93e19ed9725d9372db37c41df2300b8c6c",
+    "nodes": 1957,
+    "edges": 5578,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "def": 1717,
+      "class": 240
+    }
+  },
+  {
+    "file": "rich_7a168a27c5097805b3bafa495f35e3955004ff4a.json",
+    "sha256": "d2bec94b02605341cc182efbfd6ac64508d6392f0b572023429735086a54d888",
+    "nodes": 1936,
+    "edges": 5516,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "class": 240,
+      "def": 1696
+    }
+  },
+  {
+    "file": "rich_4c5d305bb902ce97011666ada19e48d0b27b49e1.json",
+    "sha256": "6b970bf7e348f37accab82ff77e859a70ea78d342997a1e052396f269c73e415",
+    "nodes": 1952,
+    "edges": 5564,
+    "inferred_modules": 157,
+    "definition_counts": {
+      "class": 240,
+      "def": 1712
+    }
+  },
+  {
+    "file": "rich_610fd75c433c3dfcd9c296e8b91363979127b9fa.json",
+    "sha256": "976d0562cd1245357e98e16cf2e81beddb2e277a065daed248752616e395ecf1",
+    "nodes": 1949,
+    "edges": 5556,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "class": 240,
+      "def": 1709
+    }
+  },
+  {
+    "file": "rich_577def22dd83b999c5937cb2bf2ed49600943325.json",
+    "sha256": "3132cdd314235f753f895614ebf7abb7c25a15ada49c17a45a62a9d308bb1444",
+    "nodes": 1944,
+    "edges": 5542,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "class": 240,
+      "def": 1704
+    }
+  },
+  {
+    "file": "rich_9f620dc50c0008c35e9f8493f198e6e593574a70.json",
+    "sha256": "cf144b018dd42d1cf1a732c43f6b179d0d023b37de7c8aecdb505a4002dca04a",
+    "nodes": 1936,
+    "edges": 5516,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "def": 1696,
+      "class": 240
+    }
+  },
+  {
+    "file": "rich_720800e6930d85ad027b1e9bd0cbb96b5e994ce3.json",
+    "sha256": "4df87ec244a8b2ca4d1143115e880e628d9a92b100346679abc353ab01bfe274",
+    "nodes": 1933,
+    "edges": 5504,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "def": 1693,
+      "class": 240
+    }
+  },
+  {
+    "file": "rich_8a616de8e25db3c93abaaa220c493d80878de69d.json",
+    "sha256": "5969d69f63b102ab71abc975a67ee2e796351c1830ee4f85e00de106aea85f50",
+    "nodes": 1926,
+    "edges": 5486,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "def": 1689,
+      "class": 237
+    }
+  },
+  {
+    "file": "rich_1ad6f73a4d1d3b40ac3f879feccfaad66412bd1d.json",
+    "sha256": "3439f50f78c9e3b576a0f6097425eb9ec69f2a42d18fc7724cdc3977e9561393",
+    "nodes": 1933,
+    "edges": 5504,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "def": 1693,
+      "class": 240
+    }
+  },
+  {
+    "file": "rich_0c8bb032ad3b54a32fdb8a43f5ab457c8cd6dcb1.json",
+    "sha256": "d8c9bd3d375c7b9aaeb1ceabc5369325f10a734c4876895b3d8c0c162bda9cc0",
+    "nodes": 1926,
+    "edges": 5486,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "def": 1689,
+      "class": 237
+    }
+  },
+  {
+    "file": "rich_01b85ac116c4635b6ddb8b488be8254be6df2a84.json",
+    "sha256": "afc9513274a7fb4fdfac1cbe3f73ff7d5db069a67a8178665aa84fb897832a87",
+    "nodes": 1925,
+    "edges": 5482,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "class": 237,
+      "def": 1688
+    }
+  },
+  {
+    "file": "rich_368e8ad77c95a6bef8f9d332039091d1417296bc.json",
+    "sha256": "acd0e370d725b1bde53a533a2ef62a7750142968e143e8a7f1e89fb86ff5da2e",
+    "nodes": 1924,
+    "edges": 5476,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "def": 1687,
+      "class": 237
+    }
+  },
+  {
+    "file": "rich_aca9467ec6a482b3bed1ba7d2e3de72271c5f817.json",
+    "sha256": "e37e41852b84207ef92ab4a17598244c07ecee032dd588d641125ff3aa5dd7bf",
+    "nodes": 1920,
+    "edges": 5464,
+    "inferred_modules": 156,
+    "definition_counts": {
+      "class": 237,
+      "def": 1683
+    }
+  }
+]

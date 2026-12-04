@@ -1,0 +1,10 @@
+{
+  "scope": "Environment qualification supplement, before any repair trial completed",
+  "eligibility": "The empty patch must fail behavioral assertions, the imported target package must originate within the task workspace, and pilot/qualification environment fingerprints must match.",
+  "baseline_already_passes": "Exclude from repair comparison; never credit the agent for a pre-existing PASS.",
+  "collection_failure": "Treat as unavailable verification, fix dependencies consistently for both policies and repeat qualification.",
+  "reference_positive_control": "The public reference patch must pass the same tests on workspace source. It is supplied to the evaluation-only control and never to an inference agent.",
+  "empty_agent_patch": "An empty patch is not a repair success even if the harness marks the task resolved.",
+  "environment_changes": "Preserve prior diagnostics and rerun both policies; do not tune frozen priorities, prompts, or task selection on outcomes.",
+  "backend_scope": "Subprocess development backend only; no claim of a competition scorer defect."
+}

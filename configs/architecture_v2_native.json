@@ -1,0 +1,54 @@
+{
+  "model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "seed": 42,
+  "max_tool_calls": 40,
+  "primary_endpoint": "Qualified external test acceptance with a nonempty source patch; agent-induced syntax/import faults are failures.",
+  "infra_rule": "Keep all raw outcomes. Exclude unresolved infrastructure/qualification errors from matched comparison; retry zero-call infrastructure faults with identical assets and label sensitivity results.",
+  "multiplicity": "Development is exploratory architecture search, not a confirmatory test. Record every tried revision and all new holdout allocations.",
+  "advantage_rule": "A positive heldout paired difference is an observed advantage only. A general or statistically supported advantage requires a suitably precise interval and additional repositories/seeds; do not equate nonsignificance with equivalence.",
+  "created_utc": "2026-11-12T08:30:57.980824+00:00",
+  "stage": "development_native_v2",
+  "policies": [
+    "fixed",
+    "official_prompt",
+    "command"
+  ],
+  "per_task_seconds": 240,
+  "max_turns": 60,
+  "tasks": [
+    {
+      "instance_id": "fastapi_14479",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7"
+    },
+    {
+      "instance_id": "fastapi_14962",
+      "repo": "fastapi/fastapi",
+      "base_commit": "1e78a36b7310003f0ff634627d8a7bc53c6ccdee"
+    },
+    {
+      "instance_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "base_commit": "577def22dd83b999c5937cb2bf2ed49600943325"
+    },
+    {
+      "instance_id": "rich_3935",
+      "repo": "Textualize/rich",
+      "base_commit": "fe55a131c2780fa856464ad04d7d6dc8a1079b72"
+    },
+    {
+      "instance_id": "requests_7315",
+      "repo": "psf/requests",
+      "base_commit": "6360477c52303c9445b45fa8744b02d05a2f0905"
+    },
+    {
+      "instance_id": "requests_7433",
+      "repo": "psf/requests",
+      "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca"
+    }
+  ],
+  "motivation": "Independent native-interface direction: command-only transactional Python edit instructions compared with original fixed and official starter prompt adapted to same model/sampling. Native API needs no new Skill protocol gate. This can run while Skill protocol smoke is queued.",
+  "selection": "All six previously used development issues, unchanged equal task budget. No outcome-based subsets. Require more accepted source patches than both controls before freezing this candidate for new-task evaluation.",
+  "limitations": "Development selection after several attempted directions; report every attempted revision. Native command policy is an interface/workflow comparison, not proof of calibrated EVI or semantic repairability.",
+  "source_assets_frozen": true
+}

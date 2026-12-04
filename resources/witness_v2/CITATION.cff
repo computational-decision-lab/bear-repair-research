@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this software version and its documented limits when reusing the diagnostic resource."
+type: software
+title: "BEAR source-bound check diagnostics"
+version: "0.2.0"
+authors:
+  - family-names: "colinwangasia"
+license: Apache-2.0
+abstract: "A Python and Git diagnostic helper with generic fixtures for check identity, repository source execution, freshness, and original-versus-current behavior. Prepared as a local research artifact; no repair superiority is claimed."

@@ -1,0 +1,8 @@
+{
+  "sources": {
+    "results/architecture_v1/sequential_e4b_phase_budget_v1.json": "d56bd9fdb4b7304a6c808876d24be33bb63d95a706d6497c32314f096e4d873e",
+    "results/architecture_v1/sequential_12b_phase_budget_v1.json": "3e7eed9410368efbc35080e07ac697f572662b9adb40fe582b627c28bd712345"
+  },
+  "caption": "All six assigned tasks per policy and model. Remaining time is conditional on an observed verifier event, recorded after its first completed model response; it is not the exact phase start. This is descriptive and does not identify a causal model or architecture effect.",
+  "interpretation": "Descriptive registered fixture counts or observed phase timing; no repair or causal benefit inferred."
+}

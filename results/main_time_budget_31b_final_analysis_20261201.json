@@ -1,0 +1,3457 @@
+{
+  "schema_version": "main_time_budget_analysis.v1",
+  "manifest_sha256": "7a55e27221be669faf8f774d74738d27d39237760a96ace01433b7e767ba25c5",
+  "environment_sha256": "717935cdc0acf5c6d34414a3897447128c50b0eb37dd039c481302fda4915868",
+  "mounted_tasks_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+  "architecture_runs_sha256": "4bfa50fd5849d4f6ca4c2e3f5a57d4a3e70a5568ce2ffa06ce9b19b80d440790",
+  "agent_phase_metrics_sha256": "91c628a5d6321cb6de322036a53bb84cc2b262802e7213ebc95d3e3a65131079",
+  "qualification_sha256": "2af75c414fdaa854ab50f53ec653393db356ae014de0768fe78e4b97572c5ac2",
+  "review_sha256": "d2bffbe06a7e1a23d561295619d5ee60898419fd1bab50bd85dec7901f7d8a88",
+  "policies": {
+    "time_4m": 4,
+    "time_5m": 5,
+    "time_8m": 8
+  },
+  "sample_repository_task_counts": {
+    "Textualize/rich": 8,
+    "fastapi/fastapi": 8,
+    "psf/requests": 7
+  },
+  "projected_repository_task_counts": {
+    "Textualize/rich": 42,
+    "fastapi/fastapi": 42,
+    "psf/requests": 36
+  },
+  "bootstrap": {
+    "seed": 20261130,
+    "draws": 10000,
+    "sequential_tasks": 120,
+    "server_startup_seconds": 349.454129816,
+    "wall_limit_seconds": 43200,
+    "method": "Each draw samples task agent-phase durations with replacement within each repository. The fixed 120-task mix uses largest-remainder rounding of the sample repository proportions. The sum includes one model startup. Agent-phase time includes task sandbox setup and cleanup and excludes external verification. P95 uses the nearest rank."
+  },
+  "arms": {
+    "time_4m": {
+      "assigned": 23,
+      "qualified": 23,
+      "reviewed": 23,
+      "outcomes": {
+        "rejected": 8,
+        "accepted": 12,
+        "agent_no_patch": 3
+      },
+      "raw_failure_counts": {
+        "rejected": 7,
+        "agent_no_patch": 3
+      },
+      "raw_session_timeouts": 9,
+      "external_wall_seconds_observed_total": 5249.976371609001,
+      "source_edit_timing": {
+        "elapsed_time_observed": 16,
+        "elapsed_time_unavailable": 7,
+        "median_observed_seconds": 95.77345895767212,
+        "first_observed_by_120_seconds": 10
+      },
+      "runtime_projection": {
+        "p50_seconds": 26156.7126326915,
+        "p95_seconds": 26943.274421569993,
+        "fits_under_12h": true,
+        "fraction_at_or_above_12h": 0.0,
+        "observed_agent_phase_seconds": 4943.769078225999,
+        "observed_agent_phase_seconds_by_repository": {
+          "Textualize/rich": [
+            243.19209344499995,
+            243.26353852900002,
+            115.81669479799984,
+            179.54266526599986,
+            243.26211587599937,
+            183.6460694360012,
+            243.21226722000029,
+            243.22755046800012
+          ],
+          "fastapi/fastapi": [
+            182.68136896700025,
+            60.35345792499993,
+            243.88687612400008,
+            243.7247063699997,
+            243.65985337500024,
+            243.65917071700096,
+            243.87174509399847,
+            190.04915792799875
+          ],
+          "psf/requests": [
+            243.03740407500027,
+            243.14977949899912,
+            209.6257671530002,
+            183.38830921000044,
+            231.34932070300056,
+            242.98599658500098,
+            243.1831694629982
+          ]
+        }
+      }
+    },
+    "time_5m": {
+      "assigned": 23,
+      "qualified": 23,
+      "reviewed": 23,
+      "outcomes": {
+        "rejected": 11,
+        "accepted": 10,
+        "agent_no_patch": 2
+      },
+      "raw_failure_counts": {
+        "rejected": 10,
+        "agent_no_patch": 2
+      },
+      "raw_session_timeouts": 9,
+      "external_wall_seconds_observed_total": 6150.21341089,
+      "source_edit_timing": {
+        "elapsed_time_observed": 17,
+        "elapsed_time_unavailable": 6,
+        "median_observed_seconds": 129.52503108978271,
+        "first_observed_by_120_seconds": 8
+      },
+      "runtime_projection": {
+        "p50_seconds": 30295.030398712544,
+        "p95_seconds": 31556.90098509403,
+        "fits_under_12h": true,
+        "fraction_at_or_above_12h": 0.0,
+        "observed_agent_phase_seconds": 5736.920800158007,
+        "observed_agent_phase_seconds_by_repository": {
+          "Textualize/rich": [
+            304.5531590459999,
+            303.4088426200001,
+            277.4898452030002,
+            104.02667206800015,
+            162.67950068200116,
+            303.19249007100007,
+            303.2952958999995,
+            303.34276540800056
+          ],
+          "fastapi/fastapi": [
+            215.72069649800005,
+            49.28678575200047,
+            303.86737954100045,
+            303.6871879500004,
+            303.82596541900057,
+            288.79465186500056,
+            303.85041511000236,
+            184.08417652199932
+          ],
+          "psf/requests": [
+            303.20239634799964,
+            291.12082156500037,
+            290.49991961399974,
+            247.18403184700037,
+            221.84496143499928,
+            183.2227367480009,
+            184.74010294600157
+          ]
+        }
+      }
+    },
+    "time_8m": {
+      "assigned": 23,
+      "qualified": 23,
+      "reviewed": 23,
+      "outcomes": {
+        "rejected": 11,
+        "accepted": 11,
+        "agent_no_patch": 1
+      },
+      "raw_failure_counts": {
+        "rejected": 10,
+        "agent_no_patch": 1
+      },
+      "raw_session_timeouts": 6,
+      "external_wall_seconds_observed_total": 7465.513382713,
+      "source_edit_timing": {
+        "elapsed_time_observed": 16,
+        "elapsed_time_unavailable": 7,
+        "median_observed_seconds": 106.48124599456787,
+        "first_observed_by_120_seconds": 8
+      },
+      "runtime_projection": {
+        "p50_seconds": 37115.23912875094,
+        "p95_seconds": 39794.93146602595,
+        "fits_under_12h": true,
+        "fraction_at_or_above_12h": 0.0001,
+        "observed_agent_phase_seconds": 7047.903861694988,
+        "observed_agent_phase_seconds_by_repository": {
+          "Textualize/rich": [
+            281.57850965700004,
+            302.1646498470002,
+            106.03119618200026,
+            119.9725763829997,
+            242.03614493199893,
+            483.2048277239992,
+            483.2540323510002,
+            483.4579892239999
+          ],
+          "fastapi/fastapi": [
+            178.33366102900027,
+            45.31674178999947,
+            483.8482450519996,
+            483.71599182499995,
+            483.63256858800014,
+            274.30422288000045,
+            343.56937350099906,
+            131.13946548699823
+          ],
+          "psf/requests": [
+            483.1433852679993,
+            483.17138055800024,
+            242.13653708399943,
+            238.83246107499872,
+            275.98898377099977,
+            154.07593695099786,
+            244.99498053599746
+          ]
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "time_5m": {
+      "control": "time_4m",
+      "candidate": "time_5m",
+      "qualified_pairs": 23,
+      "candidate_only": 0,
+      "control_only": 2,
+      "net_wins": -2,
+      "both_accepted": 10,
+      "neither_accepted": 11,
+      "candidate_accepted": 10,
+      "control_accepted": 12,
+      "excluded_instances": [],
+      "pairs": [
+        {
+          "instance_id": "rich_3052",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "rich_3938",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "rich_3067",
+          "repo": "Textualize/rich",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "rich_3518",
+          "repo": "Textualize/rich",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "fastapi_15588",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14492",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_15589",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14371",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "requests_7328",
+          "repo": "psf/requests",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "requests_7505",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_7427",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "requests_7205",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "rich_3894",
+          "repo": "Textualize/rich",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "rich_3454",
+          "repo": "Textualize/rich",
+          "control_accepted": true,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "rich_3953",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "rich_3105",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14360",
+          "repo": "fastapi/fastapi",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "fastapi_14482",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_15280",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14463",
+          "repo": "fastapi/fastapi",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_7309",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_6644",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_7502",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        }
+      ]
+    },
+    "time_8m": {
+      "control": "time_4m",
+      "candidate": "time_8m",
+      "qualified_pairs": 23,
+      "candidate_only": 0,
+      "control_only": 1,
+      "net_wins": -1,
+      "both_accepted": 11,
+      "neither_accepted": 11,
+      "candidate_accepted": 11,
+      "control_accepted": 12,
+      "excluded_instances": [],
+      "pairs": [
+        {
+          "instance_id": "rich_3052",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "rich_3938",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "rich_3067",
+          "repo": "Textualize/rich",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "rich_3518",
+          "repo": "Textualize/rich",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "fastapi_15588",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14492",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_15589",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14371",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "requests_7328",
+          "repo": "psf/requests",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "requests_7505",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "requests_7427",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_7205",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "rich_3894",
+          "repo": "Textualize/rich",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "rich_3454",
+          "repo": "Textualize/rich",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "rich_3953",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "rich_3105",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14360",
+          "repo": "fastapi/fastapi",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "fastapi_14482",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_15280",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14463",
+          "repo": "fastapi/fastapi",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_7309",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_6644",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_7502",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        }
+      ]
+    }
+  },
+  "additional_pairwise_comparisons": {
+    "time_8m minus time_5m": {
+      "control": "time_5m",
+      "candidate": "time_8m",
+      "qualified_pairs": 23,
+      "candidate_only": 2,
+      "control_only": 1,
+      "net_wins": 1,
+      "both_accepted": 9,
+      "neither_accepted": 11,
+      "candidate_accepted": 11,
+      "control_accepted": 10,
+      "excluded_instances": [],
+      "pairs": [
+        {
+          "instance_id": "rich_3052",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "rich_3938",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "rich_3067",
+          "repo": "Textualize/rich",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "rich_3518",
+          "repo": "Textualize/rich",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "fastapi_15588",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14492",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_15589",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14371",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "requests_7328",
+          "repo": "psf/requests",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "requests_7505",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "requests_7427",
+          "repo": "psf/requests",
+          "control_accepted": false,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_7205",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "rich_3894",
+          "repo": "Textualize/rich",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "rich_3454",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "rich_3953",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "rich_3105",
+          "repo": "Textualize/rich",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14360",
+          "repo": "fastapi/fastapi",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "fastapi_14482",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_15280",
+          "repo": "fastapi/fastapi",
+          "control_accepted": false,
+          "candidate_accepted": false
+        },
+        {
+          "instance_id": "fastapi_14463",
+          "repo": "fastapi/fastapi",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_7309",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_6644",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        },
+        {
+          "instance_id": "requests_7502",
+          "repo": "psf/requests",
+          "control_accepted": true,
+          "candidate_accepted": true
+        }
+      ]
+    }
+  },
+  "records": [
+    {
+      "policy": "time_4m",
+      "instance_id": "rich_3052",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "ebce700e7e7364704faf82dc46897f2d6a6e92ef4f8a9e4510aaaac63c2e7ffd",
+      "trace_sha256": "07119e4fe96fc7ac4cec50535d079582d60ad18bd6b97ad332bdeb106a49e5f8",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/prompt.py"
+      ],
+      "raw_error_message": "Agent exceeded session timeout (4 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.19209344499995,
+      "external_wall_seconds": 247.59783878000007,
+      "first_successful_repo_source_edit_elapsed_s": 78.72126579284668,
+      "first_successful_repo_source_edit": {
+        "step_id": 6,
+        "observation_step_id": 6,
+        "tool": "edit_file",
+        "paths": [
+          "rich/prompt.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 78.71662974357605,
+        "observation_elapsed_s": 78.72126579284668,
+        "edit_elapsed_interval_s": [
+          78.71662974357605,
+          78.72126579284668
+        ],
+        "observed_successful_edit_elapsed_s": 78.72126579284668
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "rich_3938",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "0cab32a4063a65b0af058f1d0b319f29095ca6c430541ad2a7f93185812fb446",
+      "trace_sha256": "5a28dadfd6840f7ce5c7ee8842029f9715fbd74077ac630adf98470cb3ecc6f0",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (4 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.26353852900002,
+      "external_wall_seconds": 248.13979313799973,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "rich_3067",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "66851d7bbf960374aee64a821d53a55707e150cdbbd595d1c5d264bafec90030",
+      "trace_sha256": "b9e816b2f52aaf48a43037ebc60889c96491ecc48edb5d58a5ad562360e79a96",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/highlighter.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 115.81669479799984,
+      "external_wall_seconds": 120.28275419300007,
+      "first_successful_repo_source_edit_elapsed_s": 80.63228106498718,
+      "first_successful_repo_source_edit": {
+        "step_id": 17,
+        "observation_step_id": 17,
+        "tool": "edit_file",
+        "paths": [
+          "rich/highlighter.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 80.62244534492493,
+        "observation_elapsed_s": 80.63228106498718,
+        "edit_elapsed_interval_s": [
+          80.62244534492493,
+          80.63228106498718
+        ],
+        "observed_successful_edit_elapsed_s": 80.63228106498718
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "rich_3518",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "ba1db0faf05fce963a4cce0c31788080c869ff73aedad3a550e02ad0804f5ce8",
+      "trace_sha256": "0a608563590cba93e7dc58aea75d4385673fbe1594de701b5a47e3db94f577b6",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/table.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 179.54266526599986,
+      "external_wall_seconds": 184.06183032000035,
+      "first_successful_repo_source_edit_elapsed_s": 148.5869698524475,
+      "first_successful_repo_source_edit": {
+        "step_id": 27,
+        "observation_step_id": 27,
+        "tool": "edit_file",
+        "paths": [
+          "rich/table.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 148.58073663711548,
+        "observation_elapsed_s": 148.5869698524475,
+        "edit_elapsed_interval_s": [
+          148.58073663711548,
+          148.5869698524475
+        ],
+        "observed_successful_edit_elapsed_s": 148.5869698524475
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "fastapi_15588",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "f575be302f2ba3080437712f72c58bfcfb2084260f1bcbfebe4c1bda1d3cac7e",
+      "trace_sha256": "9e1044c820079931e4bc7ba1a881ed03f599cda5c2913954647db459949b8a9c",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/sse.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 182.68136896700025,
+      "external_wall_seconds": 188.84694479999962,
+      "first_successful_repo_source_edit_elapsed_s": 97.61625146865845,
+      "first_successful_repo_source_edit": {
+        "step_id": 8,
+        "observation_step_id": 8,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/sse.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 97.61073684692383,
+        "observation_elapsed_s": 97.61625146865845,
+        "edit_elapsed_interval_s": [
+          97.61073684692383,
+          97.61625146865845
+        ],
+        "observed_successful_edit_elapsed_s": 97.61625146865845
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "fastapi_14492",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "5bcf684f0d1de15685ffd86e00881daefced9b0cb9a14cc13c3586c760a1c6f3",
+      "trace_sha256": "0353393e4a59e5577e756aa7f304d918c3f266d4c2668bc186e8a4ac3a0a4f1d",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 60.35345792499993,
+      "external_wall_seconds": 65.6190101279999,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "fastapi_15589",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "2c68835d019a79ba51cdbd2bf7c8f64973ed4c8b4e22297cd698e671dc96597f",
+      "trace_sha256": "e51a69cd63d37d68632f1aad7c4fe183a17109746d046bd4b956836b8589db2d",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (4 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.88687612400008,
+      "external_wall_seconds": 249.3321317029995,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "fastapi_14371",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "65c7b59b6f537a64624cb2da9acdf013154b4daa33c32720425a0c11082b142f",
+      "trace_sha256": "e71721973b44616fd88c7a5189c139d4f1ba3bc181da7f2d55299eb74642ca03",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (4 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.7247063699997,
+      "external_wall_seconds": 253.2447462529999,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "requests_7328",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "agent_no_patch",
+      "automatic_status": "agent_no_patch",
+      "raw_result_sha256": "abc37ffc1b66bb3c609586c9c4264072272052c3a70950e7e5a4f7b0d1aa4893",
+      "trace_sha256": "28f8f8864f598eb44cc29e13caf50d3bab69c9120e8fe1581ba6c0abdc2913bc",
+      "raw_resolved": false,
+      "test_exit_code": -1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": false,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (4 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.03740407500027,
+      "external_wall_seconds": 243.0458392189994,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "agent_no_patch",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no repository implementation patch before the session budget expired.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "requests_7505",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "7d42d5cf92b57d28e3aa71726bb8fcad106f0d9ee3314951e7aeb94332e813fc",
+      "trace_sha256": "fab6a5def0688e9692e1c6746636b18af44d4db0c86c7457960e2575367c065d",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/models.py",
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.14977949899912,
+      "external_wall_seconds": 350.6108813319988,
+      "first_successful_repo_source_edit_elapsed_s": 108.65354013442993,
+      "first_successful_repo_source_edit": {
+        "step_id": 11,
+        "observation_step_id": 11,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/models.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 108.646733045578,
+        "observation_elapsed_s": 108.65354013442993,
+        "edit_elapsed_interval_s": [
+          108.646733045578,
+          108.65354013442993
+        ],
+        "observed_successful_edit_elapsed_s": 108.65354013442993
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "requests_7427",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "1e866ac948a3dbf5876fda988a056f7c00c1c19d971511919551d5bfb0d90bf8",
+      "trace_sha256": "949be99c0d9253c8e5d792b3e4708d31cfe6ee4102b48221c38aecb4e9afce4a",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 209.6257671530002,
+      "external_wall_seconds": 214.01459628200064,
+      "first_successful_repo_source_edit_elapsed_s": 163.59543323516846,
+      "first_successful_repo_source_edit": {
+        "step_id": 15,
+        "observation_step_id": 15,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 163.5852973461151,
+        "observation_elapsed_s": 163.59543323516846,
+        "edit_elapsed_interval_s": [
+          163.5852973461151,
+          163.59543323516846
+        ],
+        "observed_successful_edit_elapsed_s": 163.59543323516846
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "requests_7205",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "c7ae317572d680148f2f360849f68d3c6c6d917c2904e6ad3bc6c4e60d01f213",
+      "trace_sha256": "3d77449863199260c030e5977a4eacb0216c751299e7e5f0189cbc812f8c19be",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 183.38830921000044,
+      "external_wall_seconds": 187.72691099700023,
+      "first_successful_repo_source_edit_elapsed_s": 55.10383462905884,
+      "first_successful_repo_source_edit": {
+        "step_id": 11,
+        "observation_step_id": 11,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 55.09586453437805,
+        "observation_elapsed_s": 55.10383462905884,
+        "edit_elapsed_interval_s": [
+          55.09586453437805,
+          55.10383462905884
+        ],
+        "observed_successful_edit_elapsed_s": 55.10383462905884
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "rich_3894",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "2eb44520935f402e7b2f3b30202358e7d0aab7f2f2f977fbe9f4a4b8aee1e380",
+      "trace_sha256": "472ec009e085a85969280903cc2145739b633b561e096529612db2c282529ed1",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/_inspect.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.26211587599937,
+      "external_wall_seconds": 247.72420062000128,
+      "first_successful_repo_source_edit_elapsed_s": 79.80795979499817,
+      "first_successful_repo_source_edit": {
+        "step_id": 8,
+        "observation_step_id": 8,
+        "tool": "edit_file",
+        "paths": [
+          "rich/_inspect.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 79.80335593223572,
+        "observation_elapsed_s": 79.80795979499817,
+        "edit_elapsed_interval_s": [
+          79.80335593223572,
+          79.80795979499817
+        ],
+        "observed_successful_edit_elapsed_s": 79.80795979499817
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "rich_3454",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "fc0c844902d043c070f94d1e5b1538d717ed042a65390acbb5025e1e8fee44e4",
+      "trace_sha256": "a38f966cc1c4826f3714ab8b26d15573bb7f14287c8649f0e7ee1e82b1444e7c",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/highlighter.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 183.6460694360012,
+      "external_wall_seconds": 188.10944854399895,
+      "first_successful_repo_source_edit_elapsed_s": 40.42490530014038,
+      "first_successful_repo_source_edit": {
+        "step_id": 9,
+        "observation_step_id": 9,
+        "tool": "edit_file",
+        "paths": [
+          "rich/highlighter.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 40.41933083534241,
+        "observation_elapsed_s": 40.42490530014038,
+        "edit_elapsed_interval_s": [
+          40.41933083534241,
+          40.42490530014038
+        ],
+        "observed_successful_edit_elapsed_s": 40.42490530014038
+      },
+      "unstructured_shell_edit_candidates": 1,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "rich_3953",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "34c1b81cc6f2fd0416984cbe586392d43e9c7cee8cd1b85af87132f4afde4d59",
+      "trace_sha256": "bce4bc625065431cabcf21b8d8802eaefe3dd74f2e2870691ed3cad9c67e9db2",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/cells.py"
+      ],
+      "raw_error_message": "Agent exceeded session timeout (4 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.21226722000029,
+      "external_wall_seconds": 247.70079517200065,
+      "first_successful_repo_source_edit_elapsed_s": 158.95565724372864,
+      "first_successful_repo_source_edit": {
+        "step_id": 14,
+        "observation_step_id": 14,
+        "tool": "edit_file",
+        "paths": [
+          "rich/cells.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 158.95094990730286,
+        "observation_elapsed_s": 158.95565724372864,
+        "edit_elapsed_interval_s": [
+          158.95094990730286,
+          158.95565724372864
+        ],
+        "observed_successful_edit_elapsed_s": 158.95565724372864
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "rich_3105",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "agent_no_patch",
+      "automatic_status": "agent_no_patch",
+      "raw_result_sha256": "8dd2ab532bb203af915b1bffdacff836e619bef3efefeac88003c24427107a69",
+      "trace_sha256": "68262c0dff010014d06fc5b5e001ab4ce3878003d5b2c54d05db8794c11c22ae",
+      "raw_resolved": false,
+      "test_exit_code": -1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": false,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (4 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.22755046800012,
+      "external_wall_seconds": 243.23264938600005,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "agent_no_patch",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no repository implementation patch before the session budget expired.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "fastapi_14360",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "21bfef36ae11066c8e2dd14e259ed353fcfedc9071965b61a5176bbff467dc06",
+      "trace_sha256": "c25f0ae7e7ef56cfb02517e7cc5a08256e6ad1e44d4b888a7e699b15645fc333",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/dependencies/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.65985337500024,
+      "external_wall_seconds": 248.84623785799886,
+      "first_successful_repo_source_edit_elapsed_s": 131.73149013519287,
+      "first_successful_repo_source_edit": {
+        "step_id": 14,
+        "observation_step_id": 14,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/dependencies/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 131.71956300735474,
+        "observation_elapsed_s": 131.73149013519287,
+        "edit_elapsed_interval_s": [
+          131.71956300735474,
+          131.73149013519287
+        ],
+        "observed_successful_edit_elapsed_s": 131.73149013519287
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "fastapi_14482",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "e8f2df8a5c07d8a4f4dbd152ffa9835a9fb9088b7aa4ea270d97df8100dd29c9",
+      "trace_sha256": "efcff70eaeff7271cb586708f9e0d6b5d37e7ea4d9f51da9e8dd6f7edb9c09cd",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/encoders.py"
+      ],
+      "raw_error_message": "Agent exceeded session timeout (4 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.65917071700096,
+      "external_wall_seconds": 249.31271860699962,
+      "first_successful_repo_source_edit_elapsed_s": 143.5602445602417,
+      "first_successful_repo_source_edit": {
+        "step_id": 25,
+        "observation_step_id": 25,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/encoders.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 143.5495834350586,
+        "observation_elapsed_s": 143.5602445602417,
+        "edit_elapsed_interval_s": [
+          143.5495834350586,
+          143.5602445602417
+        ],
+        "observed_successful_edit_elapsed_s": 143.5602445602417
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "fastapi_15280",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "agent_no_patch",
+      "automatic_status": "agent_no_patch",
+      "raw_result_sha256": "141b9b4688881644f26d8909f4ac95b9ad75d89fd4a165a3d8dc19d361c12edc",
+      "trace_sha256": "e0aa165a43f0d2d624bc51a51d862c173975113c576e9373a0ac99aac4d156ca",
+      "raw_resolved": false,
+      "test_exit_code": -1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": false,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (4 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.87174509399847,
+      "external_wall_seconds": 243.8785894779994,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "agent_no_patch",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no repository implementation patch before the session budget expired.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "fastapi_14463",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "6ecbeaf45940a1c68fb9f03ad5c834eec7b5bccf94d2a1c2d6801f601517e6a1",
+      "trace_sha256": "341c7888a396274fc9bd393f488c594b0e0f3156e92634340be4b4812765372f",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/openapi/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 190.04915792799875,
+      "external_wall_seconds": 195.21242665200043,
+      "first_successful_repo_source_edit_elapsed_s": 82.17107033729553,
+      "first_successful_repo_source_edit": {
+        "step_id": 9,
+        "observation_step_id": 9,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/openapi/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 82.16566133499146,
+        "observation_elapsed_s": 82.17107033729553,
+        "edit_elapsed_interval_s": [
+          82.16566133499146,
+          82.17107033729553
+        ],
+        "observed_successful_edit_elapsed_s": 82.17107033729553
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "requests_7309",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "84650815146c3bd0b2bb219fa2e0067e8be091d08e286eed7a94e42ee4be56c1",
+      "trace_sha256": "d56b590388da27085164340d8499b18814f6eaf6e84a9a1fa530173ee71d188c",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 231.34932070300056,
+      "external_wall_seconds": 235.71258495400252,
+      "first_successful_repo_source_edit_elapsed_s": 93.93066644668579,
+      "first_successful_repo_source_edit": {
+        "step_id": 13,
+        "observation_step_id": 13,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 93.91395092010498,
+        "observation_elapsed_s": 93.93066644668579,
+        "edit_elapsed_interval_s": [
+          93.91395092010498,
+          93.93066644668579
+        ],
+        "observed_successful_edit_elapsed_s": 93.93066644668579
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "requests_6644",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "849e13ca3361541b0c007bff8d025cfd895e86f8f44858b827e152c97cace4b2",
+      "trace_sha256": "65febc2a856bdc562edc3b0dcf8f9963db4c737e91af8d833588ec49d757e7b0",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/models.py",
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 242.98599658500098,
+      "external_wall_seconds": 247.02771090200258,
+      "first_successful_repo_source_edit_elapsed_s": 84.62857937812805,
+      "first_successful_repo_source_edit": {
+        "step_id": 16,
+        "observation_step_id": 16,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/models.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 84.61984539031982,
+        "observation_elapsed_s": 84.62857937812805,
+        "edit_elapsed_interval_s": [
+          84.61984539031982,
+          84.62857937812805
+        ],
+        "observed_successful_edit_elapsed_s": 84.62857937812805
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_4m",
+      "instance_id": "requests_7502",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "07ee8fdf9d92d9d2a8e19637c1124e8782ba9ed37acc816accc2d19ffa5fb85a",
+      "trace_sha256": "a0aa796c5a77289c4a7222fe3dd0768ce9885f6856c38b1e5895e9bc8ce7aa22",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/models.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 243.1831694629982,
+      "external_wall_seconds": 350.6957322909984,
+      "first_successful_repo_source_edit_elapsed_s": 169.16774797439575,
+      "first_successful_repo_source_edit": {
+        "step_id": 26,
+        "observation_step_id": 26,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/models.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 169.1611189842224,
+        "observation_elapsed_s": 169.16774797439575,
+        "edit_elapsed_interval_s": [
+          169.1611189842224,
+          169.16774797439575
+        ],
+        "observed_successful_edit_elapsed_s": 169.16774797439575
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "rich_3052",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "be93b2e4d35a1224ee3136e2cce4444ec98ee3afc7ec1d3768f8aad95a008314",
+      "trace_sha256": "817891f921e8eefddcfa9b523fb96864880589dd2b86a6510e07a553fca94c85",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/prompt.py"
+      ],
+      "raw_error_message": "Agent exceeded session timeout (5 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 304.5531590459999,
+      "external_wall_seconds": 309.65703741000004,
+      "first_successful_repo_source_edit_elapsed_s": 145.41584849357605,
+      "first_successful_repo_source_edit": {
+        "step_id": 9,
+        "observation_step_id": 9,
+        "tool": "edit_file",
+        "paths": [
+          "rich/prompt.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 145.41093802452087,
+        "observation_elapsed_s": 145.41584849357605,
+        "edit_elapsed_interval_s": [
+          145.41093802452087,
+          145.41584849357605
+        ],
+        "observed_successful_edit_elapsed_s": 145.41584849357605
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "rich_3938",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "729256fc46237e12654f493f3dae1e7ba3a13da80c22a727dba1d3624dc155be",
+      "trace_sha256": "ba04ef38136eadd52060813a36071b36e3a109c976822966f9d30a4eddd7a12f",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (5 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 303.4088426200001,
+      "external_wall_seconds": 308.44641354299984,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 1,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "rich_3067",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "9275eeb4151534cd0b58f8218c154bd775a6fa94d890d0ebfb6ee7d5d4796929",
+      "trace_sha256": "3f187886062df160fc1e38ffca6d1f428b43f2fc5d7e33b45d56945bf49a2e99",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/highlighter.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 277.4898452030002,
+      "external_wall_seconds": 281.918062148,
+      "first_successful_repo_source_edit_elapsed_s": 200.217609167099,
+      "first_successful_repo_source_edit": {
+        "step_id": 31,
+        "observation_step_id": 31,
+        "tool": "edit_file",
+        "paths": [
+          "rich/highlighter.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 200.20801424980164,
+        "observation_elapsed_s": 200.217609167099,
+        "edit_elapsed_interval_s": [
+          200.20801424980164,
+          200.217609167099
+        ],
+        "observed_successful_edit_elapsed_s": 200.217609167099
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "rich_3518",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "f54c578c2d57ffc73063fe854e537196498d8a22f82a90d7a1a588eaf0b4744a",
+      "trace_sha256": "fe4dc34b7f29372f11d547b4dae8f854850af42af7ac525ef44f3c63c133d6b5",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/table.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 104.02667206800015,
+      "external_wall_seconds": 108.53460507699992,
+      "first_successful_repo_source_edit_elapsed_s": 72.88541650772095,
+      "first_successful_repo_source_edit": {
+        "step_id": 14,
+        "observation_step_id": 14,
+        "tool": "edit_file",
+        "paths": [
+          "rich/table.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 72.87030839920044,
+        "observation_elapsed_s": 72.88541650772095,
+        "edit_elapsed_interval_s": [
+          72.87030839920044,
+          72.88541650772095
+        ],
+        "observed_successful_edit_elapsed_s": 72.88541650772095
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "fastapi_15588",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "5faf43008a44811fd2de0448f41952023fdaf91942a7bdc866c83e5cc1f4af57",
+      "trace_sha256": "d8ed86603a1830a1597e9be94b3ec51c5a704a3002fcafbcf90dfc43d408b759",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/sse.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 215.72069649800005,
+      "external_wall_seconds": 221.8544026479999,
+      "first_successful_repo_source_edit_elapsed_s": 89.49799513816833,
+      "first_successful_repo_source_edit": {
+        "step_id": 8,
+        "observation_step_id": 8,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/sse.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 89.49053692817688,
+        "observation_elapsed_s": 89.49799513816833,
+        "edit_elapsed_interval_s": [
+          89.49053692817688,
+          89.49799513816833
+        ],
+        "observed_successful_edit_elapsed_s": 89.49799513816833
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "fastapi_14492",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "545b8371127ec94ce68080d5e6417d5acf2367fa463b5f258fcd2dc9ccbb1b1e",
+      "trace_sha256": "f1b44cb09064c3d63bd119a7a3cacb0c049fee7524a28c5c83023823caa649a0",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 49.28678575200047,
+      "external_wall_seconds": 54.38450542699957,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "fastapi_15589",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "92f5e911e1fa76a48acb1445760d2ea7ccd04a139ff73fbcaef1f99566ed8b2b",
+      "trace_sha256": "e114fdfb50995db782aab4b04e06a8214a40ebd9b99c10db97c2a8c0249faff3",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (5 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 303.86737954100045,
+      "external_wall_seconds": 309.3618478870003,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "fastapi_14371",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "0538ce96cbf7eb8aafc0f03329f12bd2b36ac0c5c04c7b2b09a2ef877a59109c",
+      "trace_sha256": "76e67f78f338bda3c84ea9b52a10aa9aa39baa814418fbe506a7adcff1b581cd",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/_compat/v2.py"
+      ],
+      "raw_error_message": "Agent exceeded session timeout (5 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 303.6871879500004,
+      "external_wall_seconds": 311.97315452099974,
+      "first_successful_repo_source_edit_elapsed_s": 271.41180992126465,
+      "first_successful_repo_source_edit": {
+        "step_id": 29,
+        "observation_step_id": 29,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/_compat/v2.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 271.40155577659607,
+        "observation_elapsed_s": 271.41180992126465,
+        "edit_elapsed_interval_s": [
+          271.40155577659607,
+          271.41180992126465
+        ],
+        "observed_successful_edit_elapsed_s": 271.41180992126465
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "requests_7328",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "02d5f316d6bab6cd411021460a78bb8dfdb5885c9113a4c01514efb4a3707567",
+      "trace_sha256": "36705b55b7803f492072b37f3c5803c2b636e8e93ecc16137956367409d9b0d5",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/sessions.py"
+      ],
+      "raw_error_message": "Agent exceeded session timeout (5 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 303.20239634799964,
+      "external_wall_seconds": 410.85616435500015,
+      "first_successful_repo_source_edit_elapsed_s": 256.59805846214294,
+      "first_successful_repo_source_edit": {
+        "step_id": 19,
+        "observation_step_id": 19,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/sessions.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 256.59224581718445,
+        "observation_elapsed_s": 256.59805846214294,
+        "edit_elapsed_interval_s": [
+          256.59224581718445,
+          256.59805846214294
+        ],
+        "observed_successful_edit_elapsed_s": 256.59805846214294
+      },
+      "unstructured_shell_edit_candidates": 1,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "requests_7505",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "eb8aa92eb920869864a896c0300479da8984a2f225dfe0033ec9821f5d08bea3",
+      "trace_sha256": "7f3ce4943c55ea3623b354fb0bbe8984baa8acc16c0b485fed97b740a976b534",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/models.py",
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 291.12082156500037,
+      "external_wall_seconds": 398.58973252599935,
+      "first_successful_repo_source_edit_elapsed_s": 229.86771273612976,
+      "first_successful_repo_source_edit": {
+        "step_id": 24,
+        "observation_step_id": 24,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/models.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 229.85428524017334,
+        "observation_elapsed_s": 229.86771273612976,
+        "edit_elapsed_interval_s": [
+          229.85428524017334,
+          229.86771273612976
+        ],
+        "observed_successful_edit_elapsed_s": 229.86771273612976
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "requests_7427",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "2e5f34739decb4be4c8801aae2f02c23ca719f3d84320cf445a18968ae7faaff",
+      "trace_sha256": "66ba3b3cd02d7a4db110ecff4ca1648939570a7d4f38a71af3802c20db4232f7",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 290.49991961399974,
+      "external_wall_seconds": 294.92029041299975,
+      "first_successful_repo_source_edit_elapsed_s": 116.16516661643982,
+      "first_successful_repo_source_edit": {
+        "step_id": 14,
+        "observation_step_id": 14,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 116.15318512916565,
+        "observation_elapsed_s": 116.16516661643982,
+        "edit_elapsed_interval_s": [
+          116.15318512916565,
+          116.16516661643982
+        ],
+        "observed_successful_edit_elapsed_s": 116.16516661643982
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "requests_7205",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "b8c8880d650098576c8aae82bffe8fab26a9d31b332e062ad1af64abcb76bc37",
+      "trace_sha256": "90a47b88a14ebe954edcc11111afaa7bc6602be4725c6cd191d510adf3dcaba9",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 247.18403184700037,
+      "external_wall_seconds": 251.4943248239997,
+      "first_successful_repo_source_edit_elapsed_s": 141.02128338813782,
+      "first_successful_repo_source_edit": {
+        "step_id": 25,
+        "observation_step_id": 25,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 141.01343774795532,
+        "observation_elapsed_s": 141.02128338813782,
+        "edit_elapsed_interval_s": [
+          141.01343774795532,
+          141.02128338813782
+        ],
+        "observed_successful_edit_elapsed_s": 141.02128338813782
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "rich_3894",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "4547a0fd47d11a186386150b463a35f87a41f3f4bb6ba1d47f03c8056b67e950",
+      "trace_sha256": "dd1b9469a39075878741a4f712a132a6cfad387cafe9f92a6cd835308bd6b81e",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/_inspect.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 162.67950068200116,
+      "external_wall_seconds": 167.16523012499965,
+      "first_successful_repo_source_edit_elapsed_s": 99.30517935752869,
+      "first_successful_repo_source_edit": {
+        "step_id": 10,
+        "observation_step_id": 10,
+        "tool": "edit_file",
+        "paths": [
+          "rich/_inspect.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 99.3004846572876,
+        "observation_elapsed_s": 99.30517935752869,
+        "edit_elapsed_interval_s": [
+          99.3004846572876,
+          99.30517935752869
+        ],
+        "observed_successful_edit_elapsed_s": 99.30517935752869
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "rich_3454",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "5a425434c32e3f2da17eefa7a630ce46aecedee0604aa325aa9b745f3891b3e1",
+      "trace_sha256": "c57339d8276590f43e980eda807d7598c5f1ebba87f2891845a968bf19423f17",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (5 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 303.19249007100007,
+      "external_wall_seconds": 307.68012155200086,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "rich_3953",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "72e6766ee31a4b3dd47834fcb5c019c82675e0c2d96e01bd0432ea2562df40cb",
+      "trace_sha256": "cf3a329dfb81b971c16ce5bc535323c40a238507ab576e624829593a83c82eb8",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/cells.py"
+      ],
+      "raw_error_message": "Agent exceeded session timeout (5 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 303.2952958999995,
+      "external_wall_seconds": 307.78236371099956,
+      "first_successful_repo_source_edit_elapsed_s": 129.52503108978271,
+      "first_successful_repo_source_edit": {
+        "step_id": 17,
+        "observation_step_id": 17,
+        "tool": "edit_file",
+        "paths": [
+          "rich/cells.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 129.51905226707458,
+        "observation_elapsed_s": 129.52503108978271,
+        "edit_elapsed_interval_s": [
+          129.51905226707458,
+          129.52503108978271
+        ],
+        "observed_successful_edit_elapsed_s": 129.52503108978271
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "rich_3105",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "agent_no_patch",
+      "automatic_status": "agent_no_patch",
+      "raw_result_sha256": "01294465a269a053c6ad18c652d30c1ba740d5f24dcde53dc939058234345954",
+      "trace_sha256": "a1efd9e5b3e77af6d341d470b82bb63f64d0577eaf8c53f26a8cf38b89b9e7dc",
+      "raw_resolved": false,
+      "test_exit_code": -1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": false,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (5 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 303.34276540800056,
+      "external_wall_seconds": 303.35557821399925,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "agent_no_patch",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no repository implementation patch before the session budget expired.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "fastapi_14360",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "1f30d477dd35d3c9e1b720ef851a5a83495e109a87afa1404b4b468ae46c06d8",
+      "trace_sha256": "cc08b77c07fa64ca03e6d5a19dd0388a7af4261709d7717102c23a40bb5bc6df",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/dependencies/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 303.82596541900057,
+      "external_wall_seconds": 309.00629675799973,
+      "first_successful_repo_source_edit_elapsed_s": 218.1508274078369,
+      "first_successful_repo_source_edit": {
+        "step_id": 20,
+        "observation_step_id": 20,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/dependencies/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 218.13940167427063,
+        "observation_elapsed_s": 218.1508274078369,
+        "edit_elapsed_interval_s": [
+          218.13940167427063,
+          218.1508274078369
+        ],
+        "observed_successful_edit_elapsed_s": 218.1508274078369
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "fastapi_14482",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "4ab9d843395e23077d6701a76654f923c007a326547834c0ca9f927640f2b9e4",
+      "trace_sha256": "fbdcb3adba6cd485bea96d9c4f0150e4fc05600388be832b1894bb0e9b44d191",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/encoders.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 288.79465186500056,
+      "external_wall_seconds": 294.4623050480004,
+      "first_successful_repo_source_edit_elapsed_s": 157.3470196723938,
+      "first_successful_repo_source_edit": {
+        "step_id": 25,
+        "observation_step_id": 25,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/encoders.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 157.33625507354736,
+        "observation_elapsed_s": 157.3470196723938,
+        "edit_elapsed_interval_s": [
+          157.33625507354736,
+          157.3470196723938
+        ],
+        "observed_successful_edit_elapsed_s": 157.3470196723938
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "fastapi_15280",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "agent_no_patch",
+      "automatic_status": "agent_no_patch",
+      "raw_result_sha256": "a3ff8be8068eaabdd9b00a2af352ace4832d72dd8996cb48632de11db457660c",
+      "trace_sha256": "5ad04dd6815126f3195ee9726a80ef9d2d9b37649b6ad7c93d05e8cb9b9c8b46",
+      "raw_resolved": false,
+      "test_exit_code": -1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": false,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (5 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 303.85041511000236,
+      "external_wall_seconds": 303.85949567999705,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "agent_no_patch",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no repository implementation patch before the session budget expired.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "fastapi_14463",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "1ed937cda1988d7a41d994512fad0fc7b527ea7d3f5124ee59116a38e94a9f88",
+      "trace_sha256": "2e9ce226f08e586353f297c26546df488556de74c5b2192197bfe06cd537f57d",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/openapi/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 184.08417652199932,
+      "external_wall_seconds": 189.2655483180024,
+      "first_successful_repo_source_edit_elapsed_s": 53.79208016395569,
+      "first_successful_repo_source_edit": {
+        "step_id": 8,
+        "observation_step_id": 8,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/openapi/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 53.786118030548096,
+        "observation_elapsed_s": 53.79208016395569,
+        "edit_elapsed_interval_s": [
+          53.786118030548096,
+          53.79208016395569
+        ],
+        "observed_successful_edit_elapsed_s": 53.79208016395569
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "requests_7309",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "4361159a4cea720ba194e33576d53c9c0f4a2a354cc9035e42569d2a372b3f13",
+      "trace_sha256": "0ba669189f44814b919b0478f0c0ebb7c44b0a2488f6ef086c744e4cb5c50be0",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 221.84496143499928,
+      "external_wall_seconds": 226.20471446800002,
+      "first_successful_repo_source_edit_elapsed_s": 96.23162341117859,
+      "first_successful_repo_source_edit": {
+        "step_id": 13,
+        "observation_step_id": 13,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 96.22532558441162,
+        "observation_elapsed_s": 96.23162341117859,
+        "edit_elapsed_interval_s": [
+          96.22532558441162,
+          96.23162341117859
+        ],
+        "observed_successful_edit_elapsed_s": 96.23162341117859
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "requests_6644",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "5f8cb80ca3c702d081e5c10ae59bd2eb1042b13a93f46007e71155c123f90893",
+      "trace_sha256": "616e1470fd14d283fa75249157779c4a740c350b62afd8ea3145a83fe318acad",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/models.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 183.2227367480009,
+      "external_wall_seconds": 187.26674011400246,
+      "first_successful_repo_source_edit_elapsed_s": 104.43802404403687,
+      "first_successful_repo_source_edit": {
+        "step_id": 12,
+        "observation_step_id": 12,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/models.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 104.43049669265747,
+        "observation_elapsed_s": 104.43802404403687,
+        "edit_elapsed_interval_s": [
+          104.43049669265747,
+          104.43802404403687
+        ],
+        "observed_successful_edit_elapsed_s": 104.43802404403687
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_5m",
+      "instance_id": "requests_7502",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "5fe9417992b254a0bbc58f62d90a34c6c4611b17ae5652301420efad01a4ef2d",
+      "trace_sha256": "6dc35c2b59b4d85088be340a8819c2fc80fda981229349cb666a4280a813bdd6",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/models.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 184.74010294600157,
+      "external_wall_seconds": 292.1744761230002,
+      "first_successful_repo_source_edit_elapsed_s": 109.69849824905396,
+      "first_successful_repo_source_edit": {
+        "step_id": 17,
+        "observation_step_id": 17,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/models.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 109.68786239624023,
+        "observation_elapsed_s": 109.69849824905396,
+        "edit_elapsed_interval_s": [
+          109.68786239624023,
+          109.69849824905396
+        ],
+        "observed_successful_edit_elapsed_s": 109.69849824905396
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "rich_3052",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "90a854d8fb1f7c9df534368a08d796335071661d7e48b9ae1eed4d01fcaa2068",
+      "trace_sha256": "6d3860a78feda1bba4dd9ec8641fcf6689fad368635fa0235ba98bcd760c6bbf",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/prompt.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 281.57850965700004,
+      "external_wall_seconds": 285.95186496199995,
+      "first_successful_repo_source_edit_elapsed_s": 77.85611534118652,
+      "first_successful_repo_source_edit": {
+        "step_id": 7,
+        "observation_step_id": 7,
+        "tool": "edit_file",
+        "paths": [
+          "rich/prompt.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 77.84804916381836,
+        "observation_elapsed_s": 77.85611534118652,
+        "edit_elapsed_interval_s": [
+          77.84804916381836,
+          77.85611534118652
+        ],
+        "observed_successful_edit_elapsed_s": 77.85611534118652
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "rich_3938",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "5f97c17aaf13474972751420f26d939aaf4d8df3b077dbc36cb7d9b10a63f429",
+      "trace_sha256": "4263019392f0d69d14d26e9b8dacc18ed2f8439d291cd350859cb3b5be40f0ed",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 302.1646498470002,
+      "external_wall_seconds": 307.08405412,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 4,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "rich_3067",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "5cea68094f9256eafd90277afb2488e38b027458f347000d84a7919a5dbb7cf6",
+      "trace_sha256": "02585f17d0f096b5c895db5973d107287cb48034ff30e011f50d08b3b1f6f56f",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/highlighter.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 106.03119618200026,
+      "external_wall_seconds": 110.45259596200003,
+      "first_successful_repo_source_edit_elapsed_s": 72.81823801994324,
+      "first_successful_repo_source_edit": {
+        "step_id": 15,
+        "observation_step_id": 15,
+        "tool": "edit_file",
+        "paths": [
+          "rich/highlighter.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 72.80760025978088,
+        "observation_elapsed_s": 72.81823801994324,
+        "edit_elapsed_interval_s": [
+          72.80760025978088,
+          72.81823801994324
+        ],
+        "observed_successful_edit_elapsed_s": 72.81823801994324
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "rich_3518",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "243d2787212b5540a85cdd3f27410bdcaa1d4374c058927eaa389ffb6f0a6eb8",
+      "trace_sha256": "3a99f1ba5eb39693981217c0b4e3ca5c61161865864f37fbf7b6c961f52b741c",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/table.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 119.9725763829997,
+      "external_wall_seconds": 124.42007458099988,
+      "first_successful_repo_source_edit_elapsed_s": 69.30673599243164,
+      "first_successful_repo_source_edit": {
+        "step_id": 21,
+        "observation_step_id": 21,
+        "tool": "edit_file",
+        "paths": [
+          "rich/table.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 69.29781079292297,
+        "observation_elapsed_s": 69.30673599243164,
+        "edit_elapsed_interval_s": [
+          69.29781079292297,
+          69.30673599243164
+        ],
+        "observed_successful_edit_elapsed_s": 69.30673599243164
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "fastapi_15588",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "7dbf0e9ba8d9cb400011d5501f38d02036cb63adfd9e0c4ff3d754121caac7d3",
+      "trace_sha256": "3c9c36d70104757202b7a3438b88703036b962b9e3e7018aa3cf575de7cdd473",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/sse.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 178.33366102900027,
+      "external_wall_seconds": 184.5956918390002,
+      "first_successful_repo_source_edit_elapsed_s": 87.61363410949707,
+      "first_successful_repo_source_edit": {
+        "step_id": 9,
+        "observation_step_id": 9,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/sse.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 87.60869789123535,
+        "observation_elapsed_s": 87.61363410949707,
+        "edit_elapsed_interval_s": [
+          87.60869789123535,
+          87.61363410949707
+        ],
+        "observed_successful_edit_elapsed_s": 87.61363410949707
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "fastapi_14492",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "01bf1e57ca469544a95b3219e7b1728e6cdb3efe59a7d91192eb623ae27bf494",
+      "trace_sha256": "41b2fb70a420ec53c513cfbf67fe3b52a22a50ea11bbac0d3f737277872303f9",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 45.31674178999947,
+      "external_wall_seconds": 50.359334778999255,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "fastapi_15589",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "e43cd112a4aca452eccc3442f4d7a6855cda4ebe162529e8094565b14ea04bd4",
+      "trace_sha256": "ab80bcce49d0f064f0286a4af0b26d10598679b20fdf20953ef1096ddf160db4",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (8 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 483.8482450519996,
+      "external_wall_seconds": 489.30242502299916,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "fastapi_14371",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "7f6576e34abfba61e0f3e38f9e061058dbf0d930409a88f965985d5a122f3e50",
+      "trace_sha256": "23dc389f1612f7b19c3a968cba390d06b034e88b8b96814ec69e717cd7d36fbf",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/_compat/v2.py"
+      ],
+      "raw_error_message": "Agent exceeded session timeout (8 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 483.71599182499995,
+      "external_wall_seconds": 492.11770286200044,
+      "first_successful_repo_source_edit_elapsed_s": 414.85433411598206,
+      "first_successful_repo_source_edit": {
+        "step_id": 34,
+        "observation_step_id": 34,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/_compat/v2.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 414.8489758968353,
+        "observation_elapsed_s": 414.85433411598206,
+        "edit_elapsed_interval_s": [
+          414.8489758968353,
+          414.85433411598206
+        ],
+        "observed_successful_edit_elapsed_s": 414.85433411598206
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "requests_7328",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "6c39c855b867e90262905f34495e4e113782ade100bc4282d37b35ae784305ac",
+      "trace_sha256": "57711d0bcfe978595b4c3c44c62ee47ab8e7280e4f6442eeaab89b75b100e31c",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (8 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 483.1433852679993,
+      "external_wall_seconds": 590.5946152360002,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "requests_7505",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "88f313d43a6fdb5bab0e66d00be4c8bcab8e7feb893ca323c04485ecf1f26e62",
+      "trace_sha256": "b5671dd66ebfa166f65142893a4c85b4f6b5d5550309c37838a9a87e3a97a3a5",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (8 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 483.17138055800024,
+      "external_wall_seconds": 590.6889132260003,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "requests_7427",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "36d9b893d52dbccb3e6e6ed2ffb7cf768f4b3d9a4feacd7c2227680867036b7b",
+      "trace_sha256": "f8f4b2d5ab6e8baa5cf10a4fedc8b778f3c9b5147cb167f1bf52bb2b13ecb408",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 242.13653708399943,
+      "external_wall_seconds": 246.52182317000006,
+      "first_successful_repo_source_edit_elapsed_s": 191.98606300354004,
+      "first_successful_repo_source_edit": {
+        "step_id": 13,
+        "observation_step_id": 13,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 191.97967100143433,
+        "observation_elapsed_s": 191.98606300354004,
+        "edit_elapsed_interval_s": [
+          191.97967100143433,
+          191.98606300354004
+        ],
+        "observed_successful_edit_elapsed_s": 191.98606300354004
+      },
+      "unstructured_shell_edit_candidates": 1,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "requests_7205",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "a3bfaf6394ee46d4d2462174145cab9262fd294b7086e5d8436732c40eb1dd96",
+      "trace_sha256": "b0e4248978d4d08bcfec5d304496961d1884c14265fc1412980bc8b9c824fec4",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 238.83246107499872,
+      "external_wall_seconds": 243.12686492500143,
+      "first_successful_repo_source_edit_elapsed_s": 162.47025561332703,
+      "first_successful_repo_source_edit": {
+        "step_id": 15,
+        "observation_step_id": 15,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 162.45706343650818,
+        "observation_elapsed_s": 162.47025561332703,
+        "edit_elapsed_interval_s": [
+          162.45706343650818,
+          162.47025561332703
+        ],
+        "observed_successful_edit_elapsed_s": 162.47025561332703
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "rich_3894",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "b13acfa3577e214d21d50c669b7de2fdb3abe525cbe95006e5e320684f835d27",
+      "trace_sha256": "1b610ff42c9674722394455ca1ff8551e618d245b63b82ad372b9b6bbbbccc1d",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/_inspect.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 242.03614493199893,
+      "external_wall_seconds": 246.49048405299982,
+      "first_successful_repo_source_edit_elapsed_s": 84.24949550628662,
+      "first_successful_repo_source_edit": {
+        "step_id": 8,
+        "observation_step_id": 8,
+        "tool": "edit_file",
+        "paths": [
+          "rich/_inspect.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 84.24479055404663,
+        "observation_elapsed_s": 84.24949550628662,
+        "edit_elapsed_interval_s": [
+          84.24479055404663,
+          84.24949550628662
+        ],
+        "observed_successful_edit_elapsed_s": 84.24949550628662
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "rich_3454",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "52684b3ec7b12662eb12e27b10d92fb6075d400b551a9121a2f2ab62a271d8e8",
+      "trace_sha256": "5c849d50be4b3534e7962bf29c99ff97461a95b35b024f9bf354d6f8a9376cfb",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/highlighter.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 483.2048277239992,
+      "external_wall_seconds": 487.653788009,
+      "first_successful_repo_source_edit_elapsed_s": 402.9787392616272,
+      "first_successful_repo_source_edit": {
+        "step_id": 49,
+        "observation_step_id": 49,
+        "tool": "edit_file",
+        "paths": [
+          "rich/highlighter.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 402.973690032959,
+        "observation_elapsed_s": 402.9787392616272,
+        "edit_elapsed_interval_s": [
+          402.973690032959,
+          402.9787392616272
+        ],
+        "observed_successful_edit_elapsed_s": 402.9787392616272
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "rich_3953",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "f9046763490d406fe9ffc9d6e3f7c71d322bdea8170724a10d20f5d665930211",
+      "trace_sha256": "9c9a7fa61fe702609a65a184b5da5fbb6206202b9cc00cdb36d8f8aeda04b4f8",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "rich/cells.py"
+      ],
+      "raw_error_message": "Agent exceeded session timeout (8 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 483.2540323510002,
+      "external_wall_seconds": 487.7531975940001,
+      "first_successful_repo_source_edit_elapsed_s": 142.39146876335144,
+      "first_successful_repo_source_edit": {
+        "step_id": 13,
+        "observation_step_id": 13,
+        "tool": "edit_file",
+        "paths": [
+          "rich/cells.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 142.38685822486877,
+        "observation_elapsed_s": 142.39146876335144,
+        "edit_elapsed_interval_s": [
+          142.38685822486877,
+          142.39146876335144
+        ],
+        "observed_successful_edit_elapsed_s": 142.39146876335144
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "rich_3105",
+      "repo": "Textualize/rich",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "agent_no_patch",
+      "automatic_status": "agent_no_patch",
+      "raw_result_sha256": "cf70d5e30b32733f702d1837809e479fcd2ff9aaefaa0919c31fa8e8c2d00cba",
+      "trace_sha256": "ef3845a3276e6c161e313d8f90daef5bad82acdbcc12dd9d1430ba186071411c",
+      "raw_resolved": false,
+      "test_exit_code": -1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": false,
+      "repository_source_paths": [],
+      "raw_error_message": "Agent exceeded session timeout (8 min)",
+      "session_timeout_reported": true,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 483.4579892239999,
+      "external_wall_seconds": 483.470327174,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "agent_no_patch",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no repository implementation patch before the session budget expired.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "fastapi_14360",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "2d72905b056739a6652b6b6483ca3ae55b694db206d94d04010896695c7e7cb1",
+      "trace_sha256": "bf04353b9dfba9c7ba6645a247a4e0deb2e7f2d67616d9af4f3c5f75eaf20fb5",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/dependencies/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 483.63256858800014,
+      "external_wall_seconds": 488.8893703289996,
+      "first_successful_repo_source_edit_elapsed_s": 288.8363790512085,
+      "first_successful_repo_source_edit": {
+        "step_id": 27,
+        "observation_step_id": 27,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/dependencies/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 288.82408237457275,
+        "observation_elapsed_s": 288.8363790512085,
+        "edit_elapsed_interval_s": [
+          288.82408237457275,
+          288.8363790512085
+        ],
+        "observed_successful_edit_elapsed_s": 288.8363790512085
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "fastapi_14482",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "409463c937d32cd2f388438275bfb2ecb09f1731079ab5e1b30faef184d14e6e",
+      "trace_sha256": "794ae56ae3cc67d15d6d489ed644cd22f1d492458dc9fcb8ec3b674ca467c4d7",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/encoders.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 274.30422288000045,
+      "external_wall_seconds": 279.95342055199944,
+      "first_successful_repo_source_edit_elapsed_s": 156.3632652759552,
+      "first_successful_repo_source_edit": {
+        "step_id": 24,
+        "observation_step_id": 24,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/encoders.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 156.35793352127075,
+        "observation_elapsed_s": 156.3632652759552,
+        "edit_elapsed_interval_s": [
+          156.35793352127075,
+          156.3632652759552
+        ],
+        "observed_successful_edit_elapsed_s": 156.3632652759552
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "fastapi_15280",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "rejected",
+      "automatic_status": "rejected",
+      "raw_result_sha256": "0887a1b1ec812bdcf25d608b2ee040893ad0d5e2069703d292db8b041620a433",
+      "trace_sha256": "53067f86c957fe9ad48c5397563ef4a179ea7edbfccee6f0fb7d900f588a539f",
+      "raw_resolved": false,
+      "test_exit_code": 1,
+      "independent_test_accepted": false,
+      "agent_patch_nonempty": false,
+      "repository_source_paths": [],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 343.56937350099906,
+      "external_wall_seconds": 348.78729500999907,
+      "first_successful_repo_source_edit_elapsed_s": null,
+      "first_successful_repo_source_edit": null,
+      "unstructured_shell_edit_candidates": 0,
+      "status": "rejected",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed no accepted independent endpoint, or the patch was outside the registered implementation source scope.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "fastapi_14463",
+      "repo": "fastapi/fastapi",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "69501de363b87955d6686f4b59e3ef8813d77939b666bb8281faa424dfcc2a55",
+      "trace_sha256": "9a44ab2da1c6a2816a40018b2e94e2c980607efca5b5fdb31270d67206645de6",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "fastapi/openapi/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 131.13946548699823,
+      "external_wall_seconds": 136.36378893399888,
+      "first_successful_repo_source_edit_elapsed_s": 86.07046294212341,
+      "first_successful_repo_source_edit": {
+        "step_id": 11,
+        "observation_step_id": 11,
+        "tool": "edit_file",
+        "paths": [
+          "fastapi/openapi/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 86.06508040428162,
+        "observation_elapsed_s": 86.07046294212341,
+        "edit_elapsed_interval_s": [
+          86.06508040428162,
+          86.07046294212341
+        ],
+        "observed_successful_edit_elapsed_s": 86.07046294212341
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "requests_7309",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "7854037acc3829db93780c12c53277ae9a1ddcad4edd6185211d36d2e52878d6",
+      "trace_sha256": "69ebb0f80352d1d53c7255b6457c0b192dbb741b64a481dbacba1074cb349703",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/utils.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 275.98898377099977,
+      "external_wall_seconds": 280.3653367480001,
+      "first_successful_repo_source_edit_elapsed_s": 54.098602533340454,
+      "first_successful_repo_source_edit": {
+        "step_id": 10,
+        "observation_step_id": 10,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/utils.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 54.085856676101685,
+        "observation_elapsed_s": 54.098602533340454,
+        "edit_elapsed_interval_s": [
+          54.085856676101685,
+          54.098602533340454
+        ],
+        "observed_successful_edit_elapsed_s": 54.098602533340454
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "requests_6644",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "1077771587f9fed461e2770a944ec455a1691416937c3581e565804f6fbec498",
+      "trace_sha256": "4b8e7518624d1eca2ca2fe73d39b26e2b1613d012a3b2286d03609712a879916",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/models.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 154.07593695099786,
+      "external_wall_seconds": 158.1062031770016,
+      "first_successful_repo_source_edit_elapsed_s": 65.94482135772705,
+      "first_successful_repo_source_edit": {
+        "step_id": 14,
+        "observation_step_id": 14,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/models.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 65.93853163719177,
+        "observation_elapsed_s": 65.94482135772705,
+        "edit_elapsed_interval_s": [
+          65.93853163719177,
+          65.94482135772705
+        ],
+        "observed_successful_edit_elapsed_s": 65.94482135772705
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    },
+    {
+      "policy": "time_8m",
+      "instance_id": "requests_7502",
+      "repo": "psf/requests",
+      "task_qualified": true,
+      "artifact_issues": [],
+      "runner_status": "accepted",
+      "automatic_status": "accepted",
+      "raw_result_sha256": "bbdb6fff4fd7c8e515cbd52dd82d3112e41573abd4607ed6fa5240f4e29ba344",
+      "trace_sha256": "8917456e0dd08f7043616520956a52c9c873137060e8442c4380fbf7af7105b9",
+      "raw_resolved": true,
+      "test_exit_code": 0,
+      "independent_test_accepted": true,
+      "agent_patch_nonempty": true,
+      "repository_source_paths": [
+        "src/requests/models.py"
+      ],
+      "raw_error_message": "",
+      "session_timeout_reported": false,
+      "raw_error_type": null,
+      "agent_phase_seconds_including_setup_and_cleanup": 244.99498053599746,
+      "external_wall_seconds": 352.4642104480008,
+      "first_successful_repo_source_edit_elapsed_s": 125.34885787963867,
+      "first_successful_repo_source_edit": {
+        "step_id": 22,
+        "observation_step_id": 22,
+        "tool": "edit_file",
+        "paths": [
+          "src/requests/models.py"
+        ],
+        "evidence": "native_file_tool",
+        "call_elapsed_s": 125.34223294258118,
+        "observation_elapsed_s": 125.34885787963867,
+        "edit_elapsed_interval_s": [
+          125.34223294258118,
+          125.34885787963867
+        ],
+        "observed_successful_edit_elapsed_s": 125.34885787963867
+      },
+      "unstructured_shell_edit_candidates": 0,
+      "status": "accepted",
+      "reviewed": true,
+      "review_reason": "Manual review confirmed an implementation-source patch and an independent external test acceptance.",
+      "outcome_qualified": true
+    }
+  ],
+  "gate": {
+    "control_policy": "time_4m",
+    "selected_policy": "time_4m",
+    "minimum_net_wins": 2,
+    "qualifies_for_submission": false,
+    "issues": [],
+    "eligible_alternatives": []
+  },
+  "interpretation": "The reserved23 sample is a development comparison. Runtime projections assume the sample repository mix and empirical durations describe the hidden tasks. Native and structured tool observations establish source-edit timing. Generic shell edits provide weaker evidence."
+}

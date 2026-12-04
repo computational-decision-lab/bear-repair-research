@@ -1,0 +1,7 @@
+{
+  "sources": {
+    "results/evidence_contract_v1/conformance_v1.json": "366d13dd9f21d4ecd4bedaaad0cc0c1726be49781c3af4d3ae4ac6e72760eaf6"
+  },
+  "caption": "All sixteen designed templates, each instantiated in four related typed-return families. Dark cells mean a comparator accepts the check, not that the acceptance is correct. Wrong requirements and cancellation still pass; helper checks abstain. Counts are not independent repair trials or general accuracy.",
+  "interpretation": "Descriptive registered fixture counts or observed phase timing; no repair or causal benefit inferred."
+}

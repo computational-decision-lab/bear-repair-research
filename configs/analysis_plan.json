@@ -1,0 +1,11 @@
+{
+  "scope": "Six-task single-seed exploratory pilot; recorded before observing repair outcomes",
+  "primary_endpoint": "Official harness patch acceptance, with verification failures reviewed separately",
+  "paired_unit": "Same issue under fixed and BEAR policies",
+  "infrastructure_handling": "Report all errors; exclude a pair from repair-rate comparison if either trial has an unresolved infrastructure or verification error",
+  "bootstrap": {"replicates": 10000, "seed": 20261112, "interval": "95% paired percentile"},
+  "paired_test": "Two-sided exact McNemar test over discordant complete pairs",
+  "interpretation": "Descriptive pilot evidence only. Six selected issues and shared repository histories do not justify population-level or cross-repository claims. A zero-width bootstrap interval is not evidence of equivalence.",
+  "timing": "End-to-end harness duration includes verification and must not be presented as competition agent time",
+  "tuning": "Do not tune the frozen policy on these outcomes and present a rerun as confirmatory evidence"
+}

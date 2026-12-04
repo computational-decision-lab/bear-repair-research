@@ -1,0 +1,117 @@
+{
+  "created_utc": "2026-11-12T07:06:23Z",
+  "model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "seed": 42,
+  "per_task_seconds": 240,
+  "max_tool_calls": 40,
+  "development_tasks": [
+    {
+      "instance_id": "fastapi_14479",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7"
+    },
+    {
+      "instance_id": "fastapi_14962",
+      "repo": "fastapi/fastapi",
+      "base_commit": "1e78a36b7310003f0ff634627d8a7bc53c6ccdee"
+    },
+    {
+      "instance_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "base_commit": "577def22dd83b999c5937cb2bf2ed49600943325"
+    },
+    {
+      "instance_id": "rich_3935",
+      "repo": "Textualize/rich",
+      "base_commit": "fe55a131c2780fa856464ad04d7d6dc8a1079b72"
+    },
+    {
+      "instance_id": "requests_7315",
+      "repo": "psf/requests",
+      "base_commit": "6360477c52303c9445b45fa8744b02d05a2f0905"
+    },
+    {
+      "instance_id": "requests_7433",
+      "repo": "psf/requests",
+      "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca"
+    }
+  ],
+  "heldout_tasks": [
+    {
+      "instance_id": "rich_3052",
+      "repo": "Textualize/rich",
+      "base_commit": "7a168a27c5097805b3bafa495f35e3955004ff4a"
+    },
+    {
+      "instance_id": "rich_3938",
+      "repo": "Textualize/rich",
+      "base_commit": "05ff970926cbd0b5d0acb6fc18cdbd1fc971e582"
+    },
+    {
+      "instance_id": "rich_3067",
+      "repo": "Textualize/rich",
+      "base_commit": "1ad6f73a4d1d3b40ac3f879feccfaad66412bd1d"
+    },
+    {
+      "instance_id": "rich_3518",
+      "repo": "Textualize/rich",
+      "base_commit": "5ba9cb56e68dcdf2db50c214d8f1412c8a50761b"
+    },
+    {
+      "instance_id": "fastapi_15588",
+      "repo": "fastapi/fastapi",
+      "base_commit": "cb83b83dcf78eab4ea17d504db5abcda705fbdc4"
+    },
+    {
+      "instance_id": "fastapi_14492",
+      "repo": "fastapi/fastapi",
+      "base_commit": "a456e92a21d5b94a67d6d0fd070218df09444443"
+    },
+    {
+      "instance_id": "fastapi_15589",
+      "repo": "fastapi/fastapi",
+      "base_commit": "22b02e26f9e8c7e32bd8266e2b0ebe8bb3a0db2b"
+    },
+    {
+      "instance_id": "fastapi_15745",
+      "repo": "fastapi/fastapi",
+      "base_commit": "016ab760faba1813ba235d5582a014a58bd2f417"
+    },
+    {
+      "instance_id": "requests_7328",
+      "repo": "psf/requests",
+      "base_commit": "cbce031327be4f1b4b5fd041ff4dcaa8efa2ce53"
+    },
+    {
+      "instance_id": "requests_7505",
+      "repo": "psf/requests",
+      "base_commit": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6"
+    },
+    {
+      "instance_id": "requests_7427",
+      "repo": "psf/requests",
+      "base_commit": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c"
+    },
+    {
+      "instance_id": "requests_6629",
+      "repo": "psf/requests",
+      "base_commit": "7a13c041dbef42f9f3feb14110f02626f6892e9a"
+    }
+  ],
+  "heldout_selection": "First four per repository by SHA256(BEAR-architecture-holdout-v1|instance_id), excluding original pilot and inspected fastapi_15661. Uses IDs/repositories only.",
+  "development_candidates": [
+    "fixed",
+    "concise",
+    "transaction",
+    "active"
+  ],
+  "primary_endpoint": "Qualified external test acceptance with a nonempty source patch; agent-induced syntax/import faults are failures.",
+  "selection_rule": "Development PASS count, then fewer empty/invalid patches, then lower measured agent time. Include all candidates and failures in the report.",
+  "heldout_rule": "Freeze the selected candidate implementation before running it and the fixed control on heldout. Never tune against heldout outcomes or reuse these tasks as confirmatory after tuning.",
+  "advantage_rule": "A positive heldout paired difference is an observed advantage only. A general or statistically supported advantage requires a suitably precise interval and additional repositories/seeds; do not equate nonsignificance with equivalence.",
+  "multiplicity": "Development is exploratory architecture search, not a confirmatory test. Record every tried revision and all new holdout allocations.",
+  "statistical_analysis": "Paired bootstrap and exact two-sided McNemar; descriptive repository strata. Single-seed selected issues do not establish population generalization.",
+  "infra_rule": "Keep all raw outcomes. Exclude unresolved infrastructure/qualification errors from matched comparison; retry zero-call infrastructure faults with identical assets and label sensitivity results.",
+  "timing": "Report actual agent time from trace timestamps separately from external verification and setup.",
+  "budget": "At most 4 candidates x 6 development tasks in round 1; then the selected candidate and fixed baseline on 12 untouched tasks. More rounds require a new logged protocol and fresh evaluation set."
+}

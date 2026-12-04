@@ -1,0 +1,60 @@
+{
+  "model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "seed": 42,
+  "max_tool_calls": 40,
+  "primary_endpoint": "Qualified external test acceptance with a nonempty source patch; agent-induced syntax/import faults are failures.",
+  "infra_rule": "Keep all raw outcomes. Exclude unresolved infrastructure/qualification errors from matched comparison; retry zero-call infrastructure faults with identical assets and label sensitivity results.",
+  "multiplicity": "Development is exploratory architecture search, not a confirmatory test. Record every tried revision and all new holdout allocations.",
+  "advantage_rule": "A positive heldout paired difference is an observed advantage only. A general or statistically supported advantage requires a suitably precise interval and additional repositories/seeds; do not equate nonsignificance with equivalence.",
+  "per_task_seconds": 240,
+  "max_turns": 60,
+  "tasks": [
+    {
+      "instance_id": "fastapi_14479",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7"
+    },
+    {
+      "instance_id": "fastapi_14962",
+      "repo": "fastapi/fastapi",
+      "base_commit": "1e78a36b7310003f0ff634627d8a7bc53c6ccdee"
+    },
+    {
+      "instance_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "base_commit": "577def22dd83b999c5937cb2bf2ed49600943325"
+    },
+    {
+      "instance_id": "rich_3935",
+      "repo": "Textualize/rich",
+      "base_commit": "fe55a131c2780fa856464ad04d7d6dc8a1079b72"
+    },
+    {
+      "instance_id": "requests_7315",
+      "repo": "psf/requests",
+      "base_commit": "6360477c52303c9445b45fa8744b02d05a2f0905"
+    },
+    {
+      "instance_id": "requests_7433",
+      "repo": "psf/requests",
+      "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca"
+    }
+  ],
+  "limitations": "Development selection after several attempted directions; report every attempted revision. Native command policy is an interface/workflow comparison, not proof of calibrated EVI or semantic repairability.",
+  "source_assets_frozen": true,
+  "created_utc": "2026-11-12T09:21:53.531379+00:00",
+  "stage": "development_guarded_v4",
+  "policies": [
+    "fixed",
+    "official_prompt",
+    "guarded"
+  ],
+  "motivation": "Correct the materialized-Skill/native-command tmp-path mismatch observed in v3, then evaluate a transactional CLI with source-version checks, syntax and boolean-tuple diagnostics, actual test status and review freshness. All runtime scripts execute inside the persistent sandbox; no host repair callbacks or labels are added.",
+  "primary_contrast": {
+    "candidate": "guarded",
+    "control": "fixed"
+  },
+  "selection": "Require more accepted source patches than fixed and official_prompt over all six equal-budget development issues. Record actual runtime activation and retain skipped/failed installation as assigned architecture failures. A candidate that does not lead stays in development; the holdout remains untouched.",
+  "runtime": "architecture/runtime_v5.py",
+  "transport_check": "Synthetic real-ADK materialization verifies installer writes sandbox TMPDIR, then native CLI reads/edits/tests/reviews the same repository. This is a local integration check, not repair efficacy."
+}

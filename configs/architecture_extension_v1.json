@@ -1,0 +1,97 @@
+{
+  "created_utc": "2026-11-12T09:05:12.361453+00:00",
+  "stage": "extension_test_qualification_only",
+  "model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "policies": [],
+  "tasks": [
+    {
+      "instance_id": "rich_3782",
+      "repo": "Textualize/rich",
+      "base_commit": "3b70db5a2997de191f7db3e422dbe4da35ca1c95"
+    },
+    {
+      "instance_id": "rich_3894",
+      "repo": "Textualize/rich",
+      "base_commit": "4d6d631a3d2deddf8405522d4b8c976a6d35726c"
+    },
+    {
+      "instance_id": "rich_3454",
+      "repo": "Textualize/rich",
+      "base_commit": "e1e6d745f670ff3df6b8f47377c0a4006cb74066"
+    },
+    {
+      "instance_id": "rich_3953",
+      "repo": "Textualize/rich",
+      "base_commit": "1d402e0c59f8765e420a5a4440eb2fca7465d1ae"
+    },
+    {
+      "instance_id": "rich_3105",
+      "repo": "Textualize/rich",
+      "base_commit": "9f620dc50c0008c35e9f8493f198e6e593574a70"
+    },
+    {
+      "instance_id": "rich_3043",
+      "repo": "Textualize/rich",
+      "base_commit": "8a616de8e25db3c93abaaa220c493d80878de69d"
+    },
+    {
+      "instance_id": "fastapi_14356",
+      "repo": "fastapi/fastapi",
+      "base_commit": "6cf40df24d1d199fd25d034fc87fcae284fc23a2"
+    },
+    {
+      "instance_id": "fastapi_15785",
+      "repo": "fastapi/fastapi",
+      "base_commit": "202b2d2f5f331db9102b5dbcef071a9e09bed10e"
+    },
+    {
+      "instance_id": "fastapi_14360",
+      "repo": "fastapi/fastapi",
+      "base_commit": "eead41bf4cf8587b4d86091dd3eabbb85796e717"
+    },
+    {
+      "instance_id": "fastapi_14482",
+      "repo": "fastapi/fastapi",
+      "base_commit": "71a17b5932e38bcf798fcd05c5bb384e6d4db5bf"
+    },
+    {
+      "instance_id": "fastapi_15280",
+      "repo": "fastapi/fastapi",
+      "base_commit": "6ee87478d821171139264cd9cd17cbd2232934ce"
+    },
+    {
+      "instance_id": "fastapi_14463",
+      "repo": "fastapi/fastapi",
+      "base_commit": "f2687dc1bb01f4cb62eee90e656b61c38c2aaf6a"
+    },
+    {
+      "instance_id": "requests_7309",
+      "repo": "psf/requests",
+      "base_commit": "7407309c8a8a73aa2f4337184025d440bbedab7a"
+    },
+    {
+      "instance_id": "requests_6589",
+      "repo": "psf/requests",
+      "base_commit": "7a13c041dbef42f9f3feb14110f02626f6892e9a"
+    },
+    {
+      "instance_id": "requests_6644",
+      "repo": "psf/requests",
+      "base_commit": "382fc2c0c6c0ef0874bc65bc1175f97c073e5086"
+    },
+    {
+      "instance_id": "requests_7502",
+      "repo": "psf/requests",
+      "base_commit": "661970d171d9c3e12e4c789c4768db647d8c4da0"
+    },
+    {
+      "instance_id": "requests_6757",
+      "repo": "psf/requests",
+      "base_commit": "0e322af87745eff34caffe4df68456ebc20d9068"
+    }
+  ],
+  "selection": "Up to six unused issue IDs per repository, ordered by SHA256(BEAR-architecture-extension-v1|id), using only IDs/repository/base commit. Exclude all prior qualified or inspected tasks.",
+  "purpose": "Qualify unused tasks before any new-task model evaluation. This calls no model.",
+  "usage_rule": "If a development candidate beats all controls, freeze its source before new-task inference and evaluate all twelve original eligible tasks plus the first four eligible extension issues per repository. Decide eligibility from CPU empty/reference/import controls only, never model outcomes. All selected new-task results must be reported together even if one batch is negative. No tuning on either batch; uncertainty and three-repository dependence retained.",
+  "if_fewer_than_four_eligible": "Use all available eligible extension issues in that repository and explicitly report the imbalance; do not choose new tasks by repair outcome."
+}

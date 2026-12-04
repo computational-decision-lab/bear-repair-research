@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Cite this version and describe its mechanical and semantic limits when reusing it."
+type: software
+title: "BEAR assertion-contract diagnostics and conformance fixtures"
+version: "0.3.0"
+authors:
+  - family-names: "colinwangasia"
+license: Apache-2.0
+abstract: "A Python/Git assertion-execution and syntactic-linkage diagnostic with a registered 64-case conformance study. Prepared for review; not a public release, semantic correctness oracle, or demonstrated repair improvement."

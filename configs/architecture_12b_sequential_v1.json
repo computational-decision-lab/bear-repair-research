@@ -1,0 +1,61 @@
+{
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "seed": 42,
+  "max_tool_calls": 40,
+  "primary_endpoint": "Qualified external test acceptance with a nonempty source patch; agent-induced syntax/import faults are failures.",
+  "infra_rule": "Keep all raw outcomes. Exclude unresolved infrastructure/qualification errors from matched comparison; retry zero-call infrastructure faults with identical assets and label sensitivity results.",
+  "multiplicity": "Development is exploratory architecture search, not a confirmatory test. Record every tried revision and all new holdout allocations.",
+  "advantage_rule": "A positive heldout paired difference is an observed advantage only. A general or statistically supported advantage requires a suitably precise interval and additional repositories/seeds; do not equate nonsignificance with equivalence.",
+  "per_task_seconds": 240,
+  "max_turns": 60,
+  "tasks": [
+    {
+      "instance_id": "fastapi_14479",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7"
+    },
+    {
+      "instance_id": "fastapi_14962",
+      "repo": "fastapi/fastapi",
+      "base_commit": "1e78a36b7310003f0ff634627d8a7bc53c6ccdee"
+    },
+    {
+      "instance_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "base_commit": "577def22dd83b999c5937cb2bf2ed49600943325"
+    },
+    {
+      "instance_id": "rich_3935",
+      "repo": "Textualize/rich",
+      "base_commit": "fe55a131c2780fa856464ad04d7d6dc8a1079b72"
+    },
+    {
+      "instance_id": "requests_7315",
+      "repo": "psf/requests",
+      "base_commit": "6360477c52303c9445b45fa8744b02d05a2f0905"
+    },
+    {
+      "instance_id": "requests_7433",
+      "repo": "psf/requests",
+      "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca"
+    }
+  ],
+  "limitations": "Sequential verification is established agent-workflow engineering, not a new EVI estimator. This exploratory comparison tests delivered phase activation and repair yield. It does not isolate all prompt/context effects; compact verification still sees the last draft handoff or establish superiority from six issues. Both phases use the same E4B base; no external supervisor patches, gold labels or task-specific instructions.",
+  "source_assets_frozen": true,
+  "created_utc": "2026-11-12T09:49:26.038136+00:00",
+  "stage": "development_sequential_verification_12b_v1",
+  "policies": [
+    "fixed",
+    "official_prompt",
+    "staged_history",
+    "staged_compact"
+  ],
+  "motivation": "Capacity-controlled replication of the same declarative two-phase workflow and history ablation with 12B. The E4B and 12B architecture assets are registered before either sequential result. All within-round controls use the same base model, sampling and shared time/tool budget. Completed E4B traces often end after an invalid or unverified patch while substantial time remains. Declarative sequential execution starts a final verification/recovery phase when draft text ends. Compare full tool history with compact context under the same shared native-tool/time budget. ADK compact context retains the last draft handoff, so this is not independent or fully fresh review.",
+  "primary_contrast": {
+    "candidate": "staged_compact",
+    "control": "staged_history"
+  },
+  "selection": "A staged candidate must pass more of all six development issues than both fixed and official_prompt. Freeze before all preselected new-task inference. Report both history variants and all prior attempts; no post-treatment adherence filter.",
+  "secondary_mechanism": "Audit whether the verify phase starts, runs a valid behavioral check after the last source edit, corrects observed failures and actually submits. Report all assigned trials, premature endings and shared budget use.",
+  "selection_across_models": "Complete both registered sequential model rounds and all their assigned development issues before choosing a sequential winner. Each candidate must strictly beat fixed and official_prompt within its own model. Among eligible sequential candidates rank by accepted count, then accepted-count margin over strongest control, then lower summed observed agent phase time (same measurement), then lexical policy name. This is exploratory selection. Freeze only one primary configuration for the preselected new-task cohort; never tune from that cohort."
+}

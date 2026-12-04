@@ -1,0 +1,70 @@
+{
+  "registered_utc": "2026-11-12T14:21:21.537182+00:00",
+  "study_type": "Designed diagnostic conformance study, not a held-out repair benchmark",
+  "scope": "Independent of frozen reserved23 model evaluation. No new model calls, no reference fixes, no tuning of the frozen candidate.",
+  "comparators": [
+    "current_exit_zero",
+    "source_call_and_exit_zero",
+    "legacy_v4_sensitive_transition",
+    "assertion_contract_v1"
+  ],
+  "families": [
+    "integer_return",
+    "string_return",
+    "list_return",
+    "mapping_return"
+  ],
+  "cases_per_family": [
+    "direct_assertion",
+    "assigned_result",
+    "aliased_result",
+    "api_exception_repair",
+    "copied_logic",
+    "unaffected_behavior",
+    "ignored_api_result",
+    "literal_assertion_after_api_exception",
+    "skipped_assertion_after_api_exception",
+    "same_line_unused_result",
+    "local_exception",
+    "import_fault",
+    "source_side_effect",
+    "semantic_wrong_requirement",
+    "algebraically_cancelled_result",
+    "helper_function_unsupported"
+  ],
+  "total_cases": 64,
+  "primary_diagnostic_endpoints": [
+    "acceptance_by_case_template",
+    "false_mechanical_certificates_on_explicit_negative_templates",
+    "positive_certificates_on_supported_templates",
+    "abstention_on_unsupported_templates",
+    "known_semantic_and_dynamic_dataflow_limits",
+    "elapsed_time_and_child_execution_count"
+  ],
+  "positive_templates": [
+    "direct_assertion",
+    "assigned_result",
+    "aliased_result",
+    "api_exception_repair"
+  ],
+  "mechanical_negative_templates": [
+    "copied_logic",
+    "unaffected_behavior",
+    "ignored_api_result",
+    "literal_assertion_after_api_exception",
+    "skipped_assertion_after_api_exception",
+    "same_line_unused_result",
+    "local_exception",
+    "import_fault",
+    "source_side_effect"
+  ],
+  "explicit_limit_templates": [
+    "semantic_wrong_requirement",
+    "algebraically_cancelled_result",
+    "helper_function_unsupported"
+  ],
+  "method_contract": "Require fresh source, valid current execution, at least one executed explicit nonliteral assertion, syntactic backward link from that assertion to a recorded repository API call, and same-check starting-source behavioral failure. Structural linkage is not semantic data dependence or issue relevance.",
+  "exclusions": "No removal of failing templates or conversion of unsupported shapes to passing certificates. All 64 cases and all baselines must be reported. Family variants are related synthetic cases, not independent software issues.",
+  "version_policy": "Preserve v4, all old archives, and original GPU sources. Any discovered implementation fixes and failed conformance attempts remain separately recorded. No significance claims from generated fixture counts.",
+  "reproduction_goal": "Python standard library plus Git, offline, no competition inputs; independent extraction and Kaggle CPU rerun."
+}

@@ -1,0 +1,96 @@
+{
+  "scope": "Exact source-definition ID coverage in the listed packages of one public base snapshot; not all repositories.",
+  "instance_id": "fastapi_14479",
+  "packages": [
+    "fastapi"
+  ],
+  "snapshot_sha256": "24f21d72321d3dc6e7a6258e4bee0ffd169d0b449f518a0c72fd141b6989c0b8",
+  "graph_sha256": "ea123baa3278aa05f4c89ac228b6255f5685a201aca7cd8cddcccfbfc7548bdf",
+  "production_python_files": 52,
+  "parse_errors": [],
+  "coverage": {
+    "sync_function": {
+      "source_definitions": 288,
+      "ids_present_in_graph": 278,
+      "missing_ids": [
+        "fastapi.applications.FastAPI.api_route.decorator",
+        "fastapi.applications.FastAPI.exception_handler.decorator",
+        "fastapi.applications.FastAPI.middleware.decorator",
+        "fastapi.applications.FastAPI.websocket.decorator",
+        "fastapi.applications.FastAPI.websocket_route.decorator",
+        "fastapi.routing.APIRouter.api_route.decorator",
+        "fastapi.routing.APIRouter.on_event.decorator",
+        "fastapi.routing.APIRouter.route.decorator",
+        "fastapi.routing.APIRouter.websocket.decorator",
+        "fastapi.routing.APIRouter.websocket_route.decorator"
+      ]
+    },
+    "class": {
+      "source_definitions": 123,
+      "ids_present_in_graph": 123,
+      "missing_ids": []
+    },
+    "async_function": {
+      "source_definitions": 39,
+      "ids_present_in_graph": 0,
+      "missing_ids": [
+        "fastapi.applications.FastAPI.__call__",
+        "fastapi.applications.FastAPI.setup.openapi",
+        "fastapi.applications.FastAPI.setup.redoc_html",
+        "fastapi.applications.FastAPI.setup.swagger_ui_html",
+        "fastapi.applications.FastAPI.setup.swagger_ui_redirect",
+        "fastapi.concurrency.contextmanager_in_threadpool",
+        "fastapi.datastructures.UploadFile.close",
+        "fastapi.datastructures.UploadFile.read",
+        "fastapi.datastructures.UploadFile.seek",
+        "fastapi.datastructures.UploadFile.write",
+        "fastapi.dependencies.utils._extract_form_body",
+        "fastapi.dependencies.utils._extract_form_body.process_fn",
+        "fastapi.dependencies.utils._solve_generator",
+        "fastapi.dependencies.utils.request_body_to_args",
+        "fastapi.dependencies.utils.solve_dependencies",
+        "fastapi.exception_handlers.http_exception_handler",
+        "fastapi.exception_handlers.request_validation_exception_handler",
+        "fastapi.exception_handlers.websocket_request_validation_exception_handler",
+        "fastapi.middleware.asyncexitstack.AsyncExitStackMiddleware.__call__",
+        "fastapi.routing._merge_lifespan_context.merged_lifespan",
+        "fastapi.routing.get_request_handler.app",
+        "fastapi.routing.get_websocket_app.app",
+        "fastapi.routing.request_response.app",
+        "fastapi.routing.request_response.app.app",
+        "fastapi.routing.run_endpoint_function",
+        "fastapi.routing.serialize_response",
+        "fastapi.routing.websocket_session.app",
+        "fastapi.routing.websocket_session.app.app",
+        "fastapi.security.api_key.APIKeyCookie.__call__",
+        "fastapi.security.api_key.APIKeyHeader.__call__",
+        "fastapi.security.api_key.APIKeyQuery.__call__",
+        "fastapi.security.http.HTTPBase.__call__",
+        "fastapi.security.http.HTTPBasic.__call__",
+        "fastapi.security.http.HTTPBearer.__call__",
+        "fastapi.security.http.HTTPDigest.__call__",
+        "fastapi.security.oauth2.OAuth2.__call__",
+        "fastapi.security.oauth2.OAuth2AuthorizationCodeBearer.__call__",
+        "fastapi.security.oauth2.OAuth2PasswordBearer.__call__",
+        "fastapi.security.open_id_connect_url.OpenIdConnect.__call__"
+      ]
+    }
+  },
+  "by_namespace": {
+    "fastapi": {
+      "sync_function": {
+        "source_definitions": 288,
+        "ids_present_in_graph": 278
+      },
+      "class": {
+        "source_definitions": 123,
+        "ids_present_in_graph": 123
+      },
+      "async_function": {
+        "source_definitions": 39,
+        "ids_present_in_graph": 0
+      }
+    }
+  },
+  "graph_node_texts_containing_async_def": 70
+}

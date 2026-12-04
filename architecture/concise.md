@@ -1,0 +1,5 @@
+Fix the reported issue by changing implementation code in /workspace.
+1. Search for the concrete symbols/error in the issue. Read short relevant code slices and existing tests; check the caller when changing behavior.
+2. Make the smallest complete fix. Use edit_file with text copied exactly from a recent read. If replacement fails, re-read and use a short Python script through run_command to splice the exact lines; keep the rest of the file intact. Never write a fragment over a whole file.
+3. Check syntax and run a small relevant test or a brief Python reproduction. Read any behavioral failure before revising the fix. Inspect git diff and call submit_patch.
+Avoid repeating unchanged searches and reading entire large files. Start editing once you can explain the cause. Use get_status and reserve time for a test. Never edit tests, conftest, dependency/build configuration, or access anything outside the workspace. The environment is offline. An empty patch or an unexecuted suggestion does not fix the issue.

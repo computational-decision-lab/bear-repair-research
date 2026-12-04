@@ -1,0 +1,105 @@
+{
+  "scope": "Public graph audit and issue-only BM25 localization proxy; no model inference or repair scores.",
+  "module_mapping": "Infer module from dotted definition id after stripping enclosing class ids and src prefix. Not a source-file-existence audit.",
+  "labels": "Non-test Python source paths changed by the public reference patch; labels never enter query or ranking.",
+  "bm25": {
+    "k1": 1.5,
+    "b": 0.75,
+    "ranking_tie_break": "lexicographic module id",
+    "query": "problem_statement only"
+  },
+  "tasks_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+  "unique_graphs": 127,
+  "overall": {
+    "tasks": 129,
+    "tasks_with_python_source_labels": 129,
+    "tasks_with_graph": 129,
+    "tasks_with_any_reference_module_represented": 123,
+    "tasks_with_all_reference_modules_represented": 106,
+    "changed_module_hits": {
+      "1": 30,
+      "5": 66,
+      "10": 85
+    },
+    "represented_subset_hits": {
+      "1": 30,
+      "5": 66,
+      "10": 85
+    }
+  },
+  "by_repo": {
+    "Textualize/rich": {
+      "tasks": 48,
+      "tasks_with_python_source_labels": 48,
+      "tasks_with_graph": 48,
+      "tasks_with_any_reference_module_represented": 46,
+      "tasks_with_all_reference_modules_represented": 42,
+      "changed_module_hits": {
+        "1": 7,
+        "5": 22,
+        "10": 28
+      },
+      "represented_subset_hits": {
+        "1": 7,
+        "5": 22,
+        "10": 28
+      }
+    },
+    "encode/httpx": {
+      "tasks": 1,
+      "tasks_with_python_source_labels": 1,
+      "tasks_with_graph": 1,
+      "tasks_with_any_reference_module_represented": 1,
+      "tasks_with_all_reference_modules_represented": 1,
+      "changed_module_hits": {
+        "1": 1,
+        "5": 1,
+        "10": 1
+      },
+      "represented_subset_hits": {
+        "1": 1,
+        "5": 1,
+        "10": 1
+      }
+    },
+    "fastapi/fastapi": {
+      "tasks": 67,
+      "tasks_with_python_source_labels": 67,
+      "tasks_with_graph": 67,
+      "tasks_with_any_reference_module_represented": 63,
+      "tasks_with_all_reference_modules_represented": 50,
+      "changed_module_hits": {
+        "1": 15,
+        "5": 31,
+        "10": 43
+      },
+      "represented_subset_hits": {
+        "1": 15,
+        "5": 31,
+        "10": 43
+      }
+    },
+    "psf/requests": {
+      "tasks": 13,
+      "tasks_with_python_source_labels": 13,
+      "tasks_with_graph": 13,
+      "tasks_with_any_reference_module_represented": 13,
+      "tasks_with_all_reference_modules_represented": 13,
+      "changed_module_hits": {
+        "1": 7,
+        "5": 12,
+        "10": 13
+      },
+      "represented_subset_hits": {
+        "1": 7,
+        "5": 12,
+        "10": 13
+      }
+    }
+  },
+  "definition_counts_across_unique_graphs": {
+    "class": 67669,
+    "def": 300316
+  },
+  "elapsed_seconds": 47.39385949703865
+}

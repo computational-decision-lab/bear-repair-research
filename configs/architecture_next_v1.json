@@ -1,0 +1,54 @@
+{
+  "schema_version": "bear_next_v1",
+  "created_utc": "2026-11-17T00:00:00Z",
+  "status": "pre_registered_not_launched",
+  "research_question": "Does an explicit first-patch deadline reduce no-patch failures and improve externally accepted repairs under the same model and task budget?",
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "seed": 42,
+  "temperature": 0.2,
+  "per_task_seconds": 240,
+  "max_tool_calls": 40,
+  "policies": ["fixed", "early_patch"],
+  "primary_contrast": {
+    "candidate": "early_patch",
+    "control": "fixed",
+    "endpoint": "paired external test acceptance with a nonempty repository-source patch",
+    "analysis": "paired difference, exact two-sided McNemar test, issue-resampled exploratory bootstrap"
+  },
+  "mechanism_endpoints": [
+    "agent_no_patch rate",
+    "time to first repository-source edit when trace evidence is available",
+    "independent behavioral-check failure rate",
+    "agent-induced syntax/import failure rate",
+    "observed agent seconds"
+  ],
+  "selection_rule": "The early-patch policy is retained only if it is not lower on accepted repairs and reduces no-patch failures by at least two paired tasks; otherwise abandon it. This rule is exploratory and does not establish generalization.",
+  "freshness_rule": "The twelve tasks below are qualified but have no model-run files in the recorded architecture and pilot directories as of this freeze. Do not tune prompts or budgets after observing their outcomes.",
+  "qualification_inputs": {
+    "data/official/tasks.jsonl": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+    "results/architecture_v1/expanded_qualifications_v1.json": "2af75c414fdaa854ab50f53ec653393db356ae014de0768fe78e4b97572c5ac2",
+    "results/architecture_v1/remaining_qualifications_v1_shard0.json": "f174330aa91ef6648df1042425322944767eb7126ed697ddb2fe3c731d7abd51",
+    "results/architecture_v1/remaining_qualifications_v1_shard1.json": "10ade7d87194aa6f176f5ddee82d561a33f6773d90105462f7a85849aa1d7b5a",
+    "results/architecture_v1/reserved23_reviewed_analysis_v1.json": "817445df72a8cb053e66aaabbe5a60e3890bf8eee3a88d5ce62448abde460a8d"
+  },
+  "tasks": [
+    {"instance_id": "fastapi_13920", "repo": "fastapi/fastapi", "base_commit": "0dd42b746e17d33a74ea267a62eace9ccdccf345"},
+    {"instance_id": "fastapi_14458", "repo": "fastapi/fastapi", "base_commit": "516169428d2fa189d34318ebc469a082c49c1189"},
+    {"instance_id": "fastapi_14455", "repo": "fastapi/fastapi", "base_commit": "603df6e36f59cc4a3e189f506b8f36d1e816c3ac"},
+    {"instance_id": "fastapi_5077", "repo": "fastapi/fastapi", "base_commit": "930b27e5fa32ce150ddcea61f0c913435ae71c83"},
+    {"instance_id": "fastapi_5624", "repo": "fastapi/fastapi", "base_commit": "c6487ed632056e450d844846a1b63be551a3cbc6"},
+    {"instance_id": "fastapi_14419", "repo": "fastapi/fastapi", "base_commit": "63d7a2b9978258d13dfc22664e60fc2110d30e20"},
+    {"instance_id": "fastapi_14791", "repo": "fastapi/fastapi", "base_commit": "08924400c2c75533685148b029defcf6913f1def"},
+    {"instance_id": "rich_3942", "repo": "Textualize/rich", "base_commit": "c595fa95068dd2c5095d25446b2f0571bc0b3995"},
+    {"instance_id": "rich_3468", "repo": "Textualize/rich", "base_commit": "ae15db600976a7999d21653002f338d0761b180c"},
+    {"instance_id": "rich_3278", "repo": "Textualize/rich", "base_commit": "4c5d305bb902ce97011666ada19e48d0b27b49e1"},
+    {"instance_id": "rich_3006", "repo": "Textualize/rich", "base_commit": "0c8bb032ad3b54a32fdb8a43f5ab457c8cd6dcb1"},
+    {"instance_id": "httpx_3672", "repo": "encode/httpx", "base_commit": "4acf5c2c37714cc63b5cf71b3e284fca83c90311"}
+  ],
+  "limitations": [
+    "The cohort is repository-imbalanced because no unused qualified Requests issue remained after prior experiments.",
+    "A single seed and twelve tasks are a mechanism test, not a competition score or generalization proof.",
+    "The deadline is prompt-enforced; the harness does not independently stop exploration at 120 seconds.",
+    "No launch is authorized by this file; GPU availability and identical compiled assets must be checked first."
+  ]
+}

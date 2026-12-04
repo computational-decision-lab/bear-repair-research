@@ -1,0 +1,122 @@
+{
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "seed": 42,
+  "max_tool_calls": 40,
+  "per_task_seconds": 240,
+  "max_turns": 60,
+  "tasks": [
+    {
+      "instance_id": "rich_3471",
+      "repo": "Textualize/rich",
+      "base_commit": "e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf"
+    },
+    {
+      "instance_id": "rich_3521",
+      "repo": "Textualize/rich",
+      "base_commit": "66074922edabeac684434b4d87ee994fb97b0627"
+    },
+    {
+      "instance_id": "rich_3675",
+      "repo": "Textualize/rich",
+      "base_commit": "edc6b0a39b6df1c0e26d409bb5c5eda7149b2de6"
+    },
+    {
+      "instance_id": "rich_3006",
+      "repo": "Textualize/rich",
+      "base_commit": "0c8bb032ad3b54a32fdb8a43f5ab457c8cd6dcb1"
+    },
+    {
+      "instance_id": "fastapi_14791",
+      "repo": "fastapi/fastapi",
+      "base_commit": "08924400c2c75533685148b029defcf6913f1def"
+    },
+    {
+      "instance_id": "fastapi_13537",
+      "repo": "fastapi/fastapi",
+      "base_commit": "3b4b5ab8c819dce27fbaf0aa0a9c74b7f3255ec0"
+    },
+    {
+      "instance_id": "fastapi_9555",
+      "repo": "fastapi/fastapi",
+      "base_commit": "4976568fc7cb7501729d8f84d946cde1e91299cd"
+    },
+    {
+      "instance_id": "fastapi_14986",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2f9c914d440e99fe8b62646b51e4d24c5bcd858b"
+    }
+  ],
+  "primary_endpoint": "Qualified external test acceptance with a nonempty source patch; agent-induced syntax/import faults are failures.",
+  "infra_rule": "Keep all raw outcomes. Exclude unresolved infrastructure/qualification errors from matched comparison; retry zero-call infrastructure faults with identical assets and label sensitivity results.",
+  "created_utc": "2026-11-12T14:40:45.648904+00:00",
+  "stage": "conditional_independent_contract_expansion_v2",
+  "policies": [
+    "fixed",
+    "official_prompt",
+    "contract_paired_control",
+    "contract_paired"
+  ],
+  "primary_contrast": {
+    "candidate": "contract_paired",
+    "control": "contract_paired_control"
+  },
+  "purpose": "Separate conditional exploratory new-issue validation of the assertion-contract direction. Does not replace the original 23-issue primary endpoint. Two represented repositories after eligibility/exposure exclusions; no claim of three-repository generalization.",
+  "paired_controls": "All three contract_* policies use identical new installer/coder prompts and native tool permissions. current_control and paired_control share frozen v4; only HEAD setting differs. contract_paired adds optional assertion contract diagnostics and implementation overhead; account for measured time, support abstentions and nonadherence.",
+  "selection": "First up to four eligible unused IDs per development repository by SHA256(BEAR-contract-independent-v1|id). Exclude six development IDs, all 23 original frozen-cohort IDs and separately inspected fastapi_15661. Zero-model empty/reference qualification alone is not agent outcome exposure. Requests has no eligible unused IDs; no replacements based on model outcomes.",
+  "launch_condition": "Only the strict complete 30-assignment development-v1 gate, identical frozen built candidate and adequate time for the entire cohort. Never exceed two active GPU sessions. No original reserved23 outcomes select this candidate or this cohort. If incomplete at 20:00 UTC evidence freeze, report as pending, never a favorable partial endpoint.",
+  "new_task_evaluation": "If strict gate is satisfied, freeze this exact built configuration on separately registered untouched tasks, not the reserved23 cohort. Require all assignments and keep negative results. Otherwise no expansion or efficacy claim.",
+  "secondary_metrics": [
+    "actual installer/helper invocations",
+    "mechanical diagnostic versus independently reviewed relevance",
+    "unsupported script shapes",
+    "phase/setup/helper costs",
+    "protected-test edits",
+    "source patch acceptance"
+  ],
+  "limitations": "New method extends established assertion slicing/taint and reproduction checks. Synthetic conformance and real integration fixtures are not repair gains. Reused six development issues, one seed, exploratory comparisons; no calibrated EVI estimator or global-budget optimum. Preserve every previous negative result.",
+  "excluded_ids": [
+    "fastapi_14360",
+    "fastapi_14371",
+    "fastapi_14463",
+    "fastapi_14479",
+    "fastapi_14482",
+    "fastapi_14492",
+    "fastapi_14962",
+    "fastapi_15280",
+    "fastapi_15588",
+    "fastapi_15589",
+    "fastapi_15661",
+    "requests_6644",
+    "requests_7205",
+    "requests_7309",
+    "requests_7315",
+    "requests_7328",
+    "requests_7427",
+    "requests_7433",
+    "requests_7502",
+    "requests_7505",
+    "rich_2725",
+    "rich_3052",
+    "rich_3067",
+    "rich_3105",
+    "rich_3454",
+    "rich_3518",
+    "rich_3894",
+    "rich_3935",
+    "rich_3938",
+    "rich_3953"
+  ],
+  "eligible_unused_counts": {
+    "fastapi/fastapi": 42,
+    "Textualize/rich": 26,
+    "encode/httpx": 1
+  },
+  "supersedes": {
+    "path": "configs/architecture_contract_independent_v1.json",
+    "sha256": "24fe9a533e7575212c6f13e0da81ea19fb870e16a6194224468c4301bf42c5b9",
+    "reason": "v1 incorrectly excluded zero-model qualification plans and registered an empty cohort; preserve it but never launch it."
+  },
+  "qualification_sha256": "41c6eecf99cb9519ee657670b9c8bab935f5530c43048f63d25f7553ff5f2257",
+  "new_contract_model_outcomes_inspected_before_registration": false,
+  "primary_cohort_outcomes_inspected_before_registration": false
+}

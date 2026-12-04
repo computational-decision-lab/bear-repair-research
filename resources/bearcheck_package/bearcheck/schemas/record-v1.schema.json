@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BEAR partial assertion-contract record, version 1",
+  "type": "object",
+  "required": ["schema", "status", "legacy_status", "assertion_contract", "mechanical_certificate", "semantic_relevance", "limitation"],
+  "properties": {
+    "schema": {"const": "bear-check/assertion-contract/v1"},
+    "status": {"enum": ["invalid_check", "source_changed_during_check", "check_execution_failed", "disconnected_check", "not_demonstrated_sensitive", "current_check_passed", "behavior_still_fails", "sensitive_transition", "assertion_link_unproven"]},
+    "legacy_status": {"type": "string"},
+    "mechanical_certificate": {"type": "boolean"},
+    "semantic_relevance": {"const": "unassessed"},
+    "assertion_contract": {
+      "type": "object",
+      "required": ["supported_shape", "unsupported_shapes", "executed_assertion_count", "linked_assertion_lines", "nonliteral_source_result_link_observed"],
+      "properties": {
+        "supported_shape": {"type": "boolean"},
+        "unsupported_shapes": {"type": "array", "items": {"type": "string"}},
+        "executed_assertion_count": {"type": "integer", "minimum": 0},
+        "linked_assertion_lines": {"type": "array", "items": {"type": "integer", "minimum": 1}},
+        "nonliteral_source_result_link_observed": {"type": "boolean"}
+      }
+    },
+    "limitation": {"type": "string"},
+    "witness_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "source_version_before": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "source_version_after": {"type": "string", "pattern": "^[0-9a-f]{64}$"}
+  },
+  "allOf": [
+    {"if": {"properties": {"mechanical_certificate": {"const": true}}},
+     "then": {"required": ["compare_baseline", "source_stable_during_check"],
+              "properties": {"status": {"const": "sensitive_transition"}, "compare_baseline": {"const": true}, "source_stable_during_check": {"const": true}}}}
+  ],
+  "additionalProperties": true,
+  "$comment": "This schema constrains record shape only. It does not validate user intent, semantic correctness, hidden tests or honest execution."
+}

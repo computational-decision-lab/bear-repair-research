@@ -1,0 +1,143 @@
+{
+  "schema_version": "bear_compute_development_v1",
+  "created_utc": "2026-11-18T05:55:21.032439+00:00",
+  "status": "preregistered_development_not_launched",
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "seed": 42,
+  "temperature": 0.2,
+  "per_task_seconds": 240,
+  "max_tool_calls": 40,
+  "max_turns": 60,
+  "policies": [
+    "matched_control",
+    "thinking_256_matched",
+    "thought_history_off_matched"
+  ],
+  "research_question": "Under fixed wall time, does reducing the current per-response thinking ceiling or removing historical thoughts improve completed source repairs?",
+  "interventions": {
+    "matched_control": {
+      "thinking_budget": 2048,
+      "include_thoughts": true
+    },
+    "thinking_256_matched": {
+      "thinking_budget": 256,
+      "include_thoughts": true
+    },
+    "thought_history_off_matched": {
+      "thinking_budget": 2048,
+      "include_thoughts": false
+    }
+  },
+  "invariants": "All prompts, tools, skills, model, temperature, seed, output cap and operational limits match the reviewed matched_control; each candidate changes exactly one sampling scalar. Positive current thinking stays enabled for every arm.",
+  "tasks": [
+    {
+      "instance_id": "fastapi_11355",
+      "repo": "fastapi/fastapi",
+      "base_commit": "811fa898752e7f5697733a2958ff79ad8dfb5276"
+    },
+    {
+      "instance_id": "fastapi_14266",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211"
+    },
+    {
+      "instance_id": "fastapi_14301",
+      "repo": "fastapi/fastapi",
+      "base_commit": "972a967d5d3fa24d450637c36c6b7ad1f1d8c1b6"
+    },
+    {
+      "instance_id": "fastapi_14306",
+      "repo": "fastapi/fastapi",
+      "base_commit": "08b09e5236e315b6f10265ed229f130d4befb4ea"
+    },
+    {
+      "instance_id": "fastapi_13786",
+      "repo": "fastapi/fastapi",
+      "base_commit": "e2354a0a063f2fcb890ec568f1a98e136a39fd25"
+    },
+    {
+      "instance_id": "rich_3521",
+      "repo": "Textualize/rich",
+      "base_commit": "66074922edabeac684434b4d87ee994fb97b0627"
+    },
+    {
+      "instance_id": "fastapi_14258",
+      "repo": "fastapi/fastapi",
+      "base_commit": "e94028ab60d18080810910352bc9129e8046c92d"
+    },
+    {
+      "instance_id": "rich_3043",
+      "repo": "Textualize/rich",
+      "base_commit": "8a616de8e25db3c93abaaa220c493d80878de69d"
+    },
+    {
+      "instance_id": "rich_3675",
+      "repo": "Textualize/rich",
+      "base_commit": "edc6b0a39b6df1c0e26d409bb5c5eda7149b2de6"
+    },
+    {
+      "instance_id": "rich_3471",
+      "repo": "Textualize/rich",
+      "base_commit": "e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf"
+    },
+    {
+      "instance_id": "rich_3777",
+      "repo": "Textualize/rich",
+      "base_commit": "49117ced6648a432d85951f72dce777038f6ce09"
+    },
+    {
+      "instance_id": "rich_2943",
+      "repo": "Textualize/rich",
+      "base_commit": "610fd75c433c3dfcd9c296e8b91363979127b9fa"
+    }
+  ],
+  "exposure": "All 12 tasks are reused from completed architecture_next_v2. Prior outcomes informed this development hypothesis. They are not a holdout or independent replication. No issue, description, reference patch, or test contents are added to agent assets.",
+  "v3_isolation": "No task overlap with the frozen 45-issue v3 cohort; do not inspect v3 outcomes for this registration, scheduling or selection. Frozen v3 source bytes remain unchanged.",
+  "primary_endpoint": "Qualified external tests accept a nonempty repository-source patch, with environment/source-import identity and complete hash-bound review. Scratch-only changes are not a source repair.",
+  "contrasts": [
+    {
+      "control": "matched_control",
+      "candidate": "thinking_256_matched"
+    },
+    {
+      "control": "matched_control",
+      "candidate": "thought_history_off_matched"
+    }
+  ],
+  "analysis": "Report all 36 assigned outcomes, paired issue differences, discordant counts, exploratory issue bootstrap intervals, exact two-sided McNemar and Holm adjustment across both planned contrasts. Count agent timeouts, invalid source, no source edits and verification failures as failures. No architecture superiority or generalization claim from this reused development set.",
+  "mechanism_endpoints": [
+    "agent_no_patch",
+    "nonempty_repository_source_patch",
+    "observed_first_source_edit_time",
+    "model_request_seconds",
+    "prompt_and_completion_tokens",
+    "executed_behavioral_checks",
+    "observed_agent_seconds"
+  ],
+  "selection": "Only after complete identity checks and review. An arm is a follow-up candidate only if it accepts at least one more issue than contemporaneous control and its no-patch count is not higher. If both qualify rank by accepted count, then lower no-patch count, then lower summed observed agent seconds, then policy name. This is post-search development selection, never confirmatory evidence; no automatic leaderboard submission. Preserve all negative results.",
+  "execution": {
+    "task_order": "SHA256(instance_id) ascending",
+    "policy_order": "Within each of two repositories (6 tasks each), shuffle all six policy permutations with random.Random(20261119 + sorted_repository_index); bind one permutation per SHA256-sorted task before inference. Every arm occupies each execution position twice per repository.",
+    "state_isolation": "Fresh workspace and conversation per issue/arm; same shared server with balanced order.",
+    "interim_analysis": "Do not inspect outcomes or stop for efficacy until all assignments terminate.",
+    "infrastructure_retry": "No automatic inference retry. A single byte-identical retry may be considered only for a verified failure before the first model request; preserve original attempt. Never retry agent-induced failures.",
+    "maximum_active_gpu_sessions": 2
+  },
+  "compute_estimate": {
+    "assignments": 36,
+    "agent_task_cap_sum_hours": 2.4,
+    "note": "Initialization, external validation and Kaggle quota multiplier add cost. No whole-competition throughput inferred."
+  },
+  "input_sha256": {
+    "configs/architecture_next_v2.json": "341188029ab5009ad1c343fde81e464a1ce01afd0c8fec6d15bb66c8673f9f26",
+    "configs/architecture_next_v3_confirmatory.json": "7da48dce2e26cfeab856b7d78f548e3145bec1ede917e4c396c65c1fd9540e3c",
+    "results/architecture_next_v2_manual_review_20261117.json": "af7d0b02a67a390504a14b8963f4a84bb7e90dfb8cf840f50c1feb7e3c70141d",
+    "results/architecture_v1/public_qualifications_v1.json": "41c6eecf99cb9519ee657670b9c8bab935f5530c43048f63d25f7553ff5f2257"
+  },
+  "limitations": [
+    "Single seed, reused 12-task development set, FastAPI/Rich only.",
+    "Lower generation latency can come with worse reasoning; throughput alone is not repair quality.",
+    "include_thoughts=false changes historical context and output thought visibility, not the current 2048 thinking ceiling.",
+    "This tests compute settings, not a learned repairability estimator or full BEAR controller."
+  ]
+}

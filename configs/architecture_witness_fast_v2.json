@@ -1,0 +1,70 @@
+{
+  "model": "gemma-4-12b-it-qat-w4a16-ct",
+  "seed": 42,
+  "max_tool_calls": 40,
+  "primary_endpoint": "Qualified external test acceptance with a nonempty source patch; agent-induced syntax/import faults are failures.",
+  "infra_rule": "Keep all raw outcomes. Exclude unresolved infrastructure/qualification errors from matched comparison; retry zero-call infrastructure faults with identical assets and label sensitivity results.",
+  "multiplicity": "Development is exploratory architecture search, not a confirmatory test. Record every tried revision and all new holdout allocations.",
+  "advantage_rule": "A positive heldout paired difference is an observed advantage only. A general or statistically supported advantage requires a suitably precise interval and additional repositories/seeds; do not equate nonsignificance with equivalence.",
+  "per_task_seconds": 240,
+  "max_turns": 60,
+  "tasks": [
+    {
+      "instance_id": "fastapi_14479",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7"
+    },
+    {
+      "instance_id": "fastapi_14962",
+      "repo": "fastapi/fastapi",
+      "base_commit": "1e78a36b7310003f0ff634627d8a7bc53c6ccdee"
+    },
+    {
+      "instance_id": "rich_2725",
+      "repo": "Textualize/rich",
+      "base_commit": "577def22dd83b999c5937cb2bf2ed49600943325"
+    },
+    {
+      "instance_id": "rich_3935",
+      "repo": "Textualize/rich",
+      "base_commit": "fe55a131c2780fa856464ad04d7d6dc8a1079b72"
+    },
+    {
+      "instance_id": "requests_7315",
+      "repo": "psf/requests",
+      "base_commit": "6360477c52303c9445b45fa8744b02d05a2f0905"
+    },
+    {
+      "instance_id": "requests_7433",
+      "repo": "psf/requests",
+      "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca"
+    }
+  ],
+  "limitations": "Same 12B base in all agents. Real fixture execution demonstrates limited sensitivity/source provenance, not semantic issue relevance, qualified runtime equivalence or a repair-rate gain. Counterfactual regression checks are established practice. There is no learned/calibrated EVI estimator or optimality claim. Preserve the failed original helper round and all prior development attempts.",
+  "source_assets_frozen": true,
+  "created_utc": "2026-11-12T11:55:53.996982+00:00",
+  "stage": "development_source_bound_witness_fast_v2_bytecode_correction",
+  "policies": [
+    "fixed",
+    "official_prompt",
+    "witness_current_v2",
+    "witness_paired_v2"
+  ],
+  "motivation": "Real-Requests replay shows original helper times out during dependency imports. This technical revision uses call-only tracing and cached paths, retains identical coder/installer prompts and native permissions, and correctly labels execution faults. Actual paired real-Requests checks now finish in 1.49\u20131.95 seconds in a local fixture; this is not agent repair performance. A same-size/restored-mtime source fixture additionally requires fresh byte compilation of repository modules; all 69 local implementation/analysis checks pass after this pre-inference correction.",
+  "primary_contrast": {
+    "candidate": "witness_paired_v2",
+    "control": "witness_current_v2"
+  },
+  "selection": "Require complete reviewed equal-budget assignments. witness_paired_v2 qualifies only if it strictly exceeds fixed, official_prompt and witness_current_v2 in independent external accepted count. witness_current_v2 can qualify as engineering only if it strictly exceeds fixed/official_prompt and is at least as successful as witness_paired_v2; no paired-mechanism efficacy follows. Rank eligible candidates by accepted count, margin over strongest declared control, summed observed agent time, then policy name. Freeze one candidate before all 23 reserved tasks.",
+  "secondary_mechanism": "Count every installer/helper call, source execution, missing/invalid/disconnected witness, assertion failure on HEAD, paired transition, source freshness, final external acceptance and time. Review original issue relevance explicitly; neither copied logic nor passing modified tests establishes meaningful verification.",
+  "selection_across_models": "Complete both registered sequential model rounds and all their assigned development issues before choosing a sequential winner. Each candidate must strictly beat fixed and official_prompt within its own model. Among eligible sequential candidates rank by accepted count, then accepted-count margin over strongest control, then lower summed observed agent phase time (same measurement), then lexical policy name. This is exploratory selection. Freeze only one primary configuration for the preselected new-task cohort; never tune from that cohort.",
+  "launch_condition": "GPU backup only: complete and review both sequential rounds, original witness round, and the primed round if its original condition triggers. Launch this technical revision only if that complete registered pool has no eligible candidate. CPU compilation preflight is permitted beforehand.",
+  "technical_revision": {
+    "diagnostic_record": "results/architecture_v1/witness_runtime_diagnostic_v1.json",
+    "changed": "Only the installed helper implementation: call-only trace, path cache, and explicit execution-fault status. Both fast policies share the new helper. Old model round remains frozen and retains all assigned failures.",
+    "local_integration_result": "data/witness_fixture_v4/fixture_result.json",
+    "helper": "architecture/witness_ledger_v3.py",
+    "extra_correction": "Before GPU launch, a meaningful equal-size/restored-mtime regression exposes stale pyc execution in helper v2. Helper v3 compiles repository source directly through SourceFileLoader and uses cached dependency bytecode normally. Frozen fast v1 remains unlaunched; its compiler-only preflight is retained.",
+    "supersedes_plan_sha256": "6b96744369824677684567ebb7352470a4cf565ce1c9ae01897a104bdecdb2e8"
+  }
+}

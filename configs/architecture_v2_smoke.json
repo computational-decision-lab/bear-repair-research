@@ -1,0 +1,36 @@
+{
+  "model": "gemma-4-e4b-it-qat-w4a16-ct",
+  "seed": 42,
+  "max_tool_calls": 40,
+  "primary_endpoint": "Qualified external test acceptance with a nonempty source patch; agent-induced syntax/import faults are failures.",
+  "infra_rule": "Keep all raw outcomes. Exclude unresolved infrastructure/qualification errors from matched comparison; retry zero-call infrastructure faults with identical assets and label sensitivity results.",
+  "multiplicity": "Development is exploratory architecture search, not a confirmatory test. Record every tried revision and all new holdout allocations.",
+  "created_utc": "2026-11-12T08:27:02.187285+00:00",
+  "stage": "development_protocol_smoke_v2",
+  "policies": [
+    "envelope",
+    "split",
+    "command"
+  ],
+  "per_task_seconds": 120,
+  "max_turns": 35,
+  "tasks": [
+    {
+      "instance_id": "fastapi_14479",
+      "repo": "fastapi/fastapi",
+      "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7"
+    },
+    {
+      "instance_id": "requests_7433",
+      "repo": "psf/requests",
+      "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca"
+    }
+  ],
+  "selection": "Mechanism smoke on previously used development tasks only. First require correctly executed read/edit operations; no holdout or advantage claim from a 120-second smoke.",
+  "directions": {
+    "envelope": "Complete outer-call demonstrations and transactional v3 executor.",
+    "split": "Named operation scripts eliminate op routing key; same transactional v3 executor.",
+    "command": "Three native tools; repository operations use run_command and transactional Python edit instructions."
+  },
+  "next_step": "Advance functioning interfaces to six-task 240-second development with strong official prompt control. Preserve every trial; compare at equal budget before selecting a holdout candidate."
+}

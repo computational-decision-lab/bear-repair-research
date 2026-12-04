@@ -1,0 +1,3963 @@
+[
+  {
+    "instance_id": "fastapi_15661",
+    "repo": "fastapi/fastapi",
+    "base_commit": "ee22a4b8ca46dcce26c8c183afc4992a888d8be2",
+    "graph_present": true,
+    "reference_source_modules": [
+      "scripts.prepare_release"
+    ],
+    "represented_source_modules": [],
+    "any_reference_module_represented": false,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "scripts.topic_repos",
+      "scripts.people",
+      "scripts.contributors",
+      "scripts.notify_translations",
+      "scripts.sponsors",
+      "scripts.translate",
+      "fastapi.applications",
+      "scripts.deploy_docs_status",
+      "scripts.doc_parsing_utils",
+      "fastapi.routing"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_15588",
+    "repo": "fastapi/fastapi",
+    "base_commit": "cb83b83dcf78eab4ea17d504db5abcda705fbdc4",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.sse"
+    ],
+    "represented_source_modules": [
+      "fastapi.sse"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.routing",
+      "scripts.notify_translations",
+      "scripts.contributors",
+      "scripts.people",
+      "fastapi.param_functions",
+      "fastapi.security.oauth2",
+      "scripts.topic_repos",
+      "scripts.sponsors",
+      "scripts.translate"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_15589",
+    "repo": "fastapi/fastapi",
+    "base_commit": "22b02e26f9e8c7e32bd8266e2b0ebe8bb3a0db2b",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "scripts.people",
+      "scripts.topic_repos",
+      "scripts.contributors",
+      "scripts.notify_translations",
+      "scripts.sponsors",
+      "scripts.translate",
+      "fastapi.dependencies.utils",
+      "fastapi.param_functions",
+      "scripts.docs",
+      "fastapi.applications"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_15030",
+    "repo": "fastapi/fastapi",
+    "base_commit": "48d58ae3b6ef4ded5a4794618c00345667256d98",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.server_sent_events.tutorial001_py310",
+      "docs_src.server_sent_events.tutorial002_py310",
+      "docs_src.server_sent_events.tutorial003_py310",
+      "docs_src.server_sent_events.tutorial004_py310",
+      "docs_src.server_sent_events.tutorial005_py310",
+      "fastapi.openapi.utils",
+      "fastapi.responses",
+      "fastapi.routing",
+      "fastapi.sse"
+    ],
+    "represented_source_modules": [
+      "fastapi.openapi.utils",
+      "fastapi.responses",
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "fastapi.openapi.docs",
+      "fastapi.applications",
+      "fastapi.security.api_key",
+      "tests.test_tutorial.test_events.test_tutorial002",
+      "fastapi.security.oauth2",
+      "tests.test_router_events",
+      "tests.test_tutorial.test_events.test_tutorial001",
+      "tests.test_tutorial.test_dataclasses.test_tutorial002",
+      "fastapi.background",
+      "fastapi.exceptions"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14962",
+    "repo": "fastapi/fastapi",
+    "base_commit": "1e78a36b7310003f0ff634627d8a7bc53c6ccdee",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.custom_response.tutorial010_py310",
+      "fastapi._compat.v2",
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.v2",
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "tests.test_inherited_custom_class",
+      "tests.test_schema_ref_pydantic_v2",
+      "tests.test_datetime_custom_encoder",
+      "tests.test_compat",
+      "fastapi._compat.v2",
+      "tests.test_serialize_response_model",
+      "tests.test_serialize_response_dataclass",
+      "tests.test_jsonable_encoder",
+      "fastapi.routing",
+      "fastapi.applications"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_15280",
+    "repo": "fastapi/fastapi",
+    "base_commit": "6ee87478d821171139264cd9cd17cbd2232934ce",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.vibe.tutorial001_py310",
+      "fastapi.applications"
+    ],
+    "represented_source_modules": [
+      "fastapi.applications"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "tests.test_router_events",
+      "app_testing.app_b_an_py310.test_main",
+      "app_testing.app_b_py310.test_main",
+      "tests.test_operations_signatures",
+      "tests.test_ws_router",
+      "tests.test_deprecated_responses",
+      "settings.app02_an_py310.test_main",
+      "settings.app02_py310.test_main",
+      "tests.test_tutorial.test_settings.test_tutorial001",
+      "tests.test_tutorial.test_events.test_tutorial002"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14964",
+    "repo": "fastapi/fastapi",
+    "base_commit": "bc06e4296d588f39f38c7ac2fc96d3913c565962",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.responses"
+    ],
+    "represented_source_modules": [
+      "fastapi.responses"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.responses",
+      "fastapi.param_functions",
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.openapi.docs",
+      "scripts.translate",
+      "fastapi.security.oauth2",
+      "scripts.notify_translations",
+      "scripts.deploy_docs_status",
+      "fastapi.dependencies.utils"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_15023",
+    "repo": "fastapi/fastapi",
+    "base_commit": "c0836dc1b7f4ba91e9563c8c4ccd0ebe655bc914",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.stream_data.tutorial002_py310"
+    ],
+    "represented_source_modules": [],
+    "any_reference_module_represented": false,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "scripts.docs",
+      "tests.test_dependency_after_yield_streaming",
+      "scripts.playwright.cookie_param_models.image01",
+      "scripts.contributors",
+      "scripts.playwright.sql_databases.image01",
+      "scripts.playwright.sql_databases.image02",
+      "scripts.playwright.json_base64_bytes.image01",
+      "scripts.playwright.query_param_models.image01",
+      "stream_data.tutorial001_py310",
+      "scripts.playwright.separate_openapi_schemas.image05"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14986",
+    "repo": "fastapi/fastapi",
+    "base_commit": "2f9c914d440e99fe8b62646b51e4d24c5bcd858b",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.applications",
+      "fastapi.openapi.docs"
+    ],
+    "represented_source_modules": [
+      "fastapi.applications",
+      "fastapi.openapi.docs"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.param_functions",
+      "fastapi.security.oauth2",
+      "fastapi.openapi.docs",
+      "fastapi.routing",
+      "fastapi.encoders",
+      "scripts.docs",
+      "fastapi.security.open_id_connect_url",
+      "fastapi.security.api_key",
+      "fastapi.security.http"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14978",
+    "repo": "fastapi/fastapi",
+    "base_commit": "94a1ee749e63591e6e275b726a66e07a25f6c407",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.strict_content_type.tutorial001_py310",
+      "fastapi.applications",
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi.applications",
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "tests.test_security_oauth2",
+      "tests.test_security_oauth2_optional",
+      "tests.test_security_oauth2_optional_description",
+      "fastapi.params",
+      "fastapi.param_functions",
+      "fastapi.security.oauth2",
+      "scripts.contributors",
+      "app_testing.tutorial004_py310",
+      "tests.test_dependency_paramless",
+      "fastapi.openapi.docs"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "requests_7505",
+    "repo": "psf/requests",
+    "base_commit": "6f205ff422bccd5e4c4fc0b64c5f3e7df5181db6",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests._types",
+      "requests.models"
+    ],
+    "represented_source_modules": [
+      "requests._types",
+      "requests.models"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "requests.models",
+      "requests.sessions",
+      "requests.adapters",
+      "requests.utils",
+      "requests.cookies",
+      "requests._types",
+      "tests.test_requests",
+      "requests.auth",
+      "requests.api",
+      "requests.exceptions"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "requests_7502",
+    "repo": "psf/requests",
+    "base_commit": "661970d171d9c3e12e4c789c4768db647d8c4da0",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.models"
+    ],
+    "represented_source_modules": [
+      "requests.models"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "requests.models",
+      "tests.test_requests",
+      "requests.utils",
+      "tests.test_utils",
+      "requests.sessions",
+      "requests.structures",
+      "requests.auth",
+      "requests.adapters",
+      "requests.api",
+      "requests.compat"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "requests_7433",
+    "repo": "psf/requests",
+    "base_commit": "0b401c76b6e80a4eecf3c690085b2553f6e261ca",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.models"
+    ],
+    "represented_source_modules": [
+      "requests.models"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "requests.models",
+      "requests.utils",
+      "tests.test_requests",
+      "requests.structures",
+      "requests.sessions",
+      "requests.api",
+      "requests.adapters",
+      "requests.cookies",
+      "tests.test_utils",
+      "requests.auth"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "requests_7427",
+    "repo": "psf/requests",
+    "base_commit": "b684dcb9bbf3aa557d1238e72062c4a29737dd1c",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.utils"
+    ],
+    "represented_source_modules": [
+      "requests.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "requests.sessions",
+      "tests.test_requests",
+      "requests.utils",
+      "requests.cookies",
+      "requests.structures",
+      "requests.adapters",
+      "requests.models",
+      "requests.help",
+      "tests.test_utils",
+      "tests.test_lowlevel"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "requests_7315",
+    "repo": "psf/requests",
+    "base_commit": "6360477c52303c9445b45fa8744b02d05a2f0905",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.adapters"
+    ],
+    "represented_source_modules": [
+      "requests.adapters"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_requests",
+      "requests.utils",
+      "requests.models",
+      "requests.adapters",
+      "requests.sessions",
+      "tests.test_utils",
+      "requests.api",
+      "requests.cookies",
+      "tests.test_adapters",
+      "tests.test_lowlevel"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "requests_7328",
+    "repo": "psf/requests",
+    "base_commit": "cbce031327be4f1b4b5fd041ff4dcaa8efa2ce53",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.sessions"
+    ],
+    "represented_source_modules": [
+      "requests.sessions"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "requests.sessions",
+      "requests.utils",
+      "tests.test_requests",
+      "requests.models",
+      "tests.test_lowlevel",
+      "requests.adapters",
+      "requests.api",
+      "tests.test_testserver",
+      "requests.cookies",
+      "requests.exceptions"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "requests_7309",
+    "repo": "psf/requests",
+    "base_commit": "7407309c8a8a73aa2f4337184025d440bbedab7a",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.utils"
+    ],
+    "represented_source_modules": [
+      "requests.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "requests.utils",
+      "tests.test_utils",
+      "requests.adapters",
+      "tests.test_lowlevel",
+      "requests.sessions",
+      "requests.models",
+      "tests.test_requests",
+      "requests.cookies",
+      "requests.auth",
+      "requests.exceptions"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "requests_7205",
+    "repo": "psf/requests",
+    "base_commit": "1b40fdd004bfc8ba5301bcf8a6908264e9b6b877",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.utils"
+    ],
+    "represented_source_modules": [
+      "requests.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "requests.utils",
+      "requests.models",
+      "tests.test_requests",
+      "requests.sessions",
+      "requests.adapters",
+      "requests.auth",
+      "tests.test_lowlevel",
+      "tests.test_utils",
+      "requests.cookies",
+      "requests.api"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_4070",
+    "repo": "Textualize/rich",
+    "base_commit": "fc41075a3206d2a5fd846c6f41c4d2becab814fa",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich._emoji_replace",
+      "rich.console",
+      "rich.emoji",
+      "rich.logging",
+      "rich.protocol",
+      "rich.repr",
+      "rich.segment",
+      "rich.syntax",
+      "rich.theme"
+    ],
+    "represented_source_modules": [
+      "rich._emoji_replace",
+      "rich.console",
+      "rich.emoji",
+      "rich.logging",
+      "rich.protocol",
+      "rich.repr",
+      "rich.segment",
+      "rich.syntax",
+      "rich.theme"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.console",
+      "rich.logging",
+      "tests.test_console",
+      "rich.traceback",
+      "rich.pretty",
+      "tests.test_inspect",
+      "tests.test_traceback",
+      "rich._inspect",
+      "rich.progress",
+      "tests.test_logging"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_4077",
+    "repo": "Textualize/rich",
+    "base_commit": "58ac15120fe254886c10d6253667733c83604cb4",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.file_proxy"
+    ],
+    "represented_source_modules": [
+      "rich.file_proxy"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_console",
+      "tests.test_markdown",
+      "tests.test_panel",
+      "tests.test_text",
+      "tests.test_markup",
+      "tests.test_traceback",
+      "examples.fullscreen",
+      "tests.test_ansi",
+      "tests.test_table",
+      "tests.test_cells"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_4079",
+    "repo": "Textualize/rich",
+    "base_commit": "19c67b9a3479841e9133bea94607c89ee931d3fc",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.markdown"
+    ],
+    "represented_source_modules": [
+      "rich.markdown"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "examples.fullscreen",
+      "tests.test_traceback",
+      "tests.test_panel",
+      "rich.markdown",
+      "tests.test_table",
+      "tests.test_text",
+      "tests.test_console",
+      "tests.test_ansi",
+      "tests.test_file_proxy"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_4076",
+    "repo": "Textualize/rich",
+    "base_commit": "9cb198944f8184df92217efc8b20d3fffa4b4fa0",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.ansi"
+    ],
+    "represented_source_modules": [
+      "rich.ansi"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "tests.test_panel",
+      "tests.test_text",
+      "tests.test_markup",
+      "tests.test_traceback",
+      "examples.fullscreen",
+      "tests.test_table",
+      "tests.test_cells",
+      "tests.test_style",
+      "tests.test_console"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_4075",
+    "repo": "Textualize/rich",
+    "base_commit": "1fc7cb210ae52eb099df39818ddb9569e5b14c7b",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.console"
+    ],
+    "represented_source_modules": [
+      "rich.console"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "tests.test_traceback",
+      "tests.test_text",
+      "tests.test_panel",
+      "tests.test_markup",
+      "tests.test_pretty",
+      "examples.fullscreen",
+      "tests.test_console",
+      "tests.test_table",
+      "tests.test_style"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_4006",
+    "repo": "Textualize/rich",
+    "base_commit": "27701029082052c6541031b6f139097230253900",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.cells"
+    ],
+    "represented_source_modules": [
+      "rich.cells"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_cells",
+      "tests.test_text",
+      "rich.cells",
+      "tests.test_traceback",
+      "tests.test_markdown",
+      "tests.test_panel",
+      "examples.fullscreen",
+      "tests.test_markup",
+      "tests.test_segment",
+      "tests.test_table"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14258",
+    "repo": "fastapi/fastapi",
+    "base_commit": "e94028ab60d18080810910352bc9129e8046c92d",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.routing",
+      "scripts.notify_translations",
+      "fastapi.applications",
+      "scripts.translate",
+      "scripts.topic_repos",
+      "scripts.people",
+      "scripts.contributors",
+      "scripts.sponsors",
+      "scripts.deploy_docs_status",
+      "fastapi.security.api_key"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14851",
+    "repo": "fastapi/fastapi",
+    "base_commit": "8e50c55fd90c4433ddc9096ff439da9498a8314a",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.param_functions",
+      "tests.test_router_events",
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.security.oauth2",
+      "fastapi.security.open_id_connect_url",
+      "scripts.notify_translations",
+      "fastapi.security.http",
+      "tests.test_webhooks_security",
+      "fastapi.security.api_key"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14873",
+    "repo": "fastapi/fastapi",
+    "base_commit": "cd31576d5704b6aef1bdadc43770238cd88aad2b",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_router_events",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.exceptions",
+      "fastapi.datastructures",
+      "fastapi.background",
+      "fastapi.security.oauth2",
+      "fastapi.openapi.docs",
+      "fastapi.param_functions",
+      "scripts.notify_translations"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_13920",
+    "repo": "fastapi/fastapi",
+    "base_commit": "0dd42b746e17d33a74ea267a62eace9ccdccf345",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "scripts.deploy_docs_status",
+      "scripts.doc_parsing_utils",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.param_functions",
+      "scripts.notify_translations",
+      "fastapi.utils",
+      "fastapi.encoders",
+      "fastapi.datastructures",
+      "fastapi.security.oauth2"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14794",
+    "repo": "fastapi/fastapi",
+    "base_commit": "464c359bb03f7ba72330198cc9f44df36194837d",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_ambiguous_params",
+      "fastapi.dependencies.utils",
+      "fastapi.param_functions",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.exceptions",
+      "fastapi.security.api_key",
+      "fastapi.params",
+      "tests.test_security_scopes",
+      "fastapi.security.oauth2"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14786",
+    "repo": "fastapi/fastapi",
+    "base_commit": "eacbce24c9d299c6a28110d9fc8ac50f53cddb08",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.security.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.security.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.security.http",
+      "fastapi.security.oauth2",
+      "fastapi.param_functions",
+      "fastapi.security.api_key",
+      "fastapi.applications",
+      "fastapi.exceptions",
+      "fastapi.routing",
+      "tests.test_security_http_bearer_description",
+      "tests.test_security_http_bearer",
+      "tests.test_security_http_bearer_optional"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14492",
+    "repo": "fastapi/fastapi",
+    "base_commit": "a456e92a21d5b94a67d6d0fd070218df09444443",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.metadata.tutorial001_1_py39"
+    ],
+    "represented_source_modules": [],
+    "any_reference_module_represented": false,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "tests.test_tutorial.test_metadata.test_tutorial001_1",
+      "tests.test_tutorial.test_metadata.test_tutorial001",
+      "fastapi.applications",
+      "fastapi.openapi.models",
+      "fastapi.security.api_key",
+      "fastapi.openapi.utils",
+      "fastapi.routing",
+      "tests.test_tutorial.test_metadata.test_tutorial003",
+      "tests.test_schema_extra_examples",
+      "fastapi.exceptions"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14479",
+    "repo": "fastapi/fastapi",
+    "base_commit": "2b212ddd7604891d42e2ffbafe764c334230bdb7",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.dependencies.utils",
+      "fastapi.routing",
+      "fastapi.param_functions",
+      "fastapi.exceptions",
+      "fastapi.applications",
+      "fastapi.openapi.utils",
+      "fastapi.security.oauth2",
+      "fastapi.utils",
+      "scripts.docs",
+      "fastapi.datastructures"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14463",
+    "repo": "fastapi/fastapi",
+    "base_commit": "f2687dc1bb01f4cb62eee90e656b61c38c2aaf6a",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.openapi.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.openapi.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.openapi.utils",
+      "fastapi.routing",
+      "fastapi.param_functions",
+      "fastapi.utils",
+      "fastapi.security.oauth2",
+      "tests.test_filter_pydantic_sub_model_pv2",
+      "tests.test_union_body_discriminator",
+      "fastapi.dependencies.utils",
+      "tests.test_generate_unique_id_function"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_12942",
+    "repo": "fastapi/fastapi",
+    "base_commit": "27c0f7e75fc0ce26ca75295d455eb36f0ca033d3",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi._compat"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.param_functions",
+      "fastapi.routing",
+      "fastapi.dependencies.utils",
+      "fastapi.applications",
+      "fastapi.utils",
+      "fastapi._compat",
+      "fastapi.encoders",
+      "fastapi.datastructures",
+      "fastapi.exceptions",
+      "fastapi.openapi.utils"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14099",
+    "repo": "fastapi/fastapi",
+    "base_commit": "861b22c40897a03d2d7e5926923d962121ed5e2e",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.dependencies.tutorial013_an_py310",
+      "docs_src.dependencies.tutorial014_an_py310",
+      "fastapi.applications",
+      "fastapi.middleware.asyncexitstack",
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi.applications",
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "fastapi.datastructures",
+      "tests.test_custom_middleware_exception",
+      "custom_response.tutorial008",
+      "fastapi.background",
+      "fastapi.routing",
+      "tests.test_datastructures",
+      "tests.test_ws_router",
+      "fastapi.exceptions",
+      "fastapi.applications",
+      "tests.test_compat"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14609",
+    "repo": "fastapi/fastapi",
+    "base_commit": "1b3bea8b6be2220cc1544653ea785d2134fcb35b",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.request_form_models.tutorial002_pv1_an_py39",
+      "docs_src.request_form_models.tutorial002_pv1_py39",
+      "fastapi._compat",
+      "fastapi._compat.main",
+      "fastapi._compat.may_v1",
+      "fastapi._compat.model_field",
+      "fastapi._compat.shared",
+      "fastapi._compat.v1",
+      "fastapi._compat.v2",
+      "fastapi.datastructures",
+      "fastapi.dependencies.utils",
+      "fastapi.encoders",
+      "fastapi.exceptions",
+      "fastapi.openapi.models",
+      "fastapi.openapi.utils",
+      "fastapi.param_functions",
+      "fastapi.params",
+      "fastapi.routing",
+      "fastapi.temp_pydantic_v1_params",
+      "fastapi.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.main",
+      "fastapi._compat.may_v1",
+      "fastapi._compat.model_field",
+      "fastapi._compat.shared",
+      "fastapi._compat.v1",
+      "fastapi._compat.v2",
+      "fastapi.datastructures",
+      "fastapi.dependencies.utils",
+      "fastapi.encoders",
+      "fastapi.exceptions",
+      "fastapi.openapi.models",
+      "fastapi.openapi.utils",
+      "fastapi.param_functions",
+      "fastapi.params",
+      "fastapi.routing",
+      "fastapi.temp_pydantic_v1_params",
+      "fastapi.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.utils",
+      "fastapi.dependencies.utils",
+      "fastapi.datastructures",
+      "fastapi.temp_pydantic_v1_params",
+      "tests.test_custom_middleware_exception",
+      "fastapi.openapi.docs",
+      "fastapi.params",
+      "fastapi.param_functions"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14372",
+    "repo": "fastapi/fastapi",
+    "base_commit": "566e3157a5517784c741dbf36e39687af326fe90",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils",
+      "fastapi.params"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils",
+      "fastapi.params"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.security.oauth2",
+      "fastapi.routing",
+      "fastapi.param_functions",
+      "fastapi.security.api_key",
+      "fastapi.security.http",
+      "scripts.translate",
+      "fastapi.openapi.docs",
+      "fastapi.exceptions",
+      "fastapi.security.open_id_connect_url"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14349",
+    "repo": "fastapi/fastapi",
+    "base_commit": "eaf611f9ee56de4f16c837d4f487a4b9fca507c4",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_tutorial.test_custom_request_and_route.test_tutorial002",
+      "scripts.deploy_docs_status",
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.openapi.docs",
+      "tests.test_tutorial.test_behind_a_proxy.test_tutorial004",
+      "tests.test_tutorial.test_behind_a_proxy.test_tutorial003",
+      "tests.test_tutorial.test_handling_errors.test_tutorial003",
+      "tests.test_tutorial.test_handling_errors.test_tutorial005",
+      "tests.test_tutorial.test_handling_errors.test_tutorial001"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14512",
+    "repo": "fastapi/fastapi",
+    "base_commit": "1fcec88ad2df4541b6a81c4786c4d039dc745e1e",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.param_functions",
+      "tests.test_tutorial.test_custom_request_and_route.test_tutorial002",
+      "scripts.notify_translations",
+      "tests.test_union_body_discriminator",
+      "scripts.people",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.openapi.docs",
+      "fastapi.temp_pydantic_v1_params",
+      "fastapi.params"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14487",
+    "repo": "fastapi/fastapi",
+    "base_commit": "4a98a66778987648d2195155c9cbe0824d67b02a",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.handling_errors.tutorial004"
+    ],
+    "represented_source_modules": [],
+    "any_reference_module_represented": false,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.param_functions",
+      "fastapi.exceptions",
+      "tests.test_tutorial.test_path_operation_configurations.test_tutorial005",
+      "tests.test_tutorial.test_path_operation_advanced_configurations.test_tutorial004",
+      "tests.test_tutorial.test_response_directly.test_tutorial001",
+      "fastapi.encoders",
+      "tests.test_tutorial.test_body_updates.test_tutorial001",
+      "tests.test_tutorial.test_schema_extra_example.test_tutorial001_pv1"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_11355",
+    "repo": "fastapi/fastapi",
+    "base_commit": "811fa898752e7f5697733a2958ff79ad8dfb5276",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.routing",
+      "scripts.notify_translations",
+      "tests.test_tutorial.test_custom_response.test_tutorial006",
+      "tests.test_return_none_stringified_annotations",
+      "fastapi.security.oauth2",
+      "scripts.people",
+      "tests.test_openapi_servers",
+      "scripts.deploy_docs_status",
+      "fastapi.openapi.docs"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14485",
+    "repo": "fastapi/fastapi",
+    "base_commit": "60699f306b67dc1f4918ebea17f04d7a48cda645",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_tutorial.test_custom_request_and_route.test_tutorial002",
+      "scripts.notify_translations",
+      "tests.test_stringified_annotations_simple",
+      "scripts.people",
+      "tests.test_return_none_stringified_annotations",
+      "tests.test_pydanticv2_dataclasses_uuid_stringified_annotations",
+      "scripts.topic_repos",
+      "scripts.contributors",
+      "scripts.deploy_docs_status",
+      "tests.test_get_model_definitions_formfeed_escape"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14482",
+    "repo": "fastapi/fastapi",
+    "base_commit": "71a17b5932e38bcf798fcd05c5bb384e6d4db5bf",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_tutorial.test_custom_request_and_route.test_tutorial002",
+      "tests.test_jsonable_encoder",
+      "tests.test_inherited_custom_class",
+      "scripts.notify_translations",
+      "tests.test_compat",
+      "scripts.people",
+      "scripts.deploy_docs_status",
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.responses"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14306",
+    "repo": "fastapi/fastapi",
+    "base_commit": "08b09e5236e315b6f10265ed229f130d4befb4ea",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.exceptions",
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi.exceptions",
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.exceptions",
+      "tests.test_tutorial.test_query_params.test_tutorial006",
+      "fastapi.applications",
+      "fastapi.routing",
+      "tests.test_tutorial.test_body.test_tutorial001",
+      "tests.test_tutorial.test_handling_errors.test_tutorial006",
+      "tests.test_multi_query_errors",
+      "fastapi.param_functions",
+      "tests.test_tutorial.test_handling_errors.test_tutorial005",
+      "tests.test_tutorial.test_body_nested_models.test_tutorial009"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14458",
+    "repo": "fastapi/fastapi",
+    "base_commit": "516169428d2fa189d34318ebc469a082c49c1189",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.models"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.models"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.dependencies.models",
+      "tests.test_dependency_wrapped",
+      "tests.test_dependency_class",
+      "tests.test_dependency_partial",
+      "fastapi.param_functions",
+      "fastapi.routing",
+      "fastapi.background",
+      "fastapi.applications",
+      "fastapi.security.oauth2",
+      "fastapi.datastructures"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14459",
+    "repo": "fastapi/fastapi",
+    "base_commit": "eb1d50479ba0ac873e4ffa08a824b1d822ca3a17",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.models",
+      "fastapi.dependencies.utils",
+      "fastapi.openapi.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.models",
+      "fastapi.dependencies.utils",
+      "fastapi.openapi.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.security.oauth2",
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.param_functions",
+      "fastapi.openapi.docs",
+      "tests.test_dependency_paramless",
+      "fastapi.security.http",
+      "fastapi.security.api_key",
+      "fastapi.security.open_id_connect_url",
+      "fastapi.dependencies.utils"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14448",
+    "repo": "fastapi/fastapi",
+    "base_commit": "c57ac7bdf3613798c94caceff562a41fa16d4a2d",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.models",
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.models",
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.param_functions",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.security.oauth2",
+      "fastapi.background",
+      "scripts.translate",
+      "tests.test_dependency_partial",
+      "fastapi.dependencies.models",
+      "fastapi.utils",
+      "fastapi.encoders"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14455",
+    "repo": "fastapi/fastapi",
+    "base_commit": "603df6e36f59cc4a3e189f506b8f36d1e816c3ac",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.openapi.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.openapi.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.security.oauth2",
+      "fastapi.openapi.docs",
+      "tests.test_security_oauth2_password_bearer_optional_description",
+      "fastapi.security.http",
+      "tests.test_security_oauth2_authorization_code_bearer_description",
+      "tests.test_dependency_paramless",
+      "fastapi.applications",
+      "tests.test_security_oauth2_password_bearer_optional",
+      "fastapi.openapi.models",
+      "tests.test_security_oauth2_authorization_code_bearer"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_9753",
+    "repo": "fastapi/fastapi",
+    "base_commit": "aee8e78078e8a7f2736d3cab7a1cb7197356951c",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.models"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.models"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.routing",
+      "scripts.notify_translations",
+      "fastapi.security.oauth2",
+      "fastapi.applications",
+      "fastapi.param_functions",
+      "fastapi.datastructures",
+      "scripts.people",
+      "fastapi.background",
+      "tests.test_dependency_class",
+      "tests.test_inherited_custom_class"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14430",
+    "repo": "fastapi/fastapi",
+    "base_commit": "cff2236dacb7aedcaf2d2de0873cfbc9bb2b897a",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.param_functions",
+      "fastapi.routing",
+      "fastapi.security.oauth2",
+      "fastapi.security.http",
+      "fastapi.exceptions",
+      "fastapi.security.api_key",
+      "fastapi._compat.v2",
+      "scripts.notify_translations",
+      "fastapi._compat.shared"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_5077",
+    "repo": "fastapi/fastapi",
+    "base_commit": "930b27e5fa32ce150ddcea61f0c913435ae71c83",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.dependencies.utils",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.openapi.utils",
+      "fastapi.utils",
+      "fastapi.param_functions",
+      "fastapi.security.oauth2",
+      "fastapi.datastructures",
+      "scripts.docs",
+      "tests.utils"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_9555",
+    "repo": "fastapi/fastapi",
+    "base_commit": "4976568fc7cb7501729d8f84d946cde1e91299cd",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.models"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.models"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.dependencies.utils",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.param_functions",
+      "fastapi.datastructures",
+      "fastapi.security.oauth2",
+      "fastapi.background",
+      "fastapi.dependencies.models",
+      "fastapi.exceptions",
+      "fastapi.security.http"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14361",
+    "repo": "fastapi/fastapi",
+    "base_commit": "5265c4f5cb4d8fb4fb5015bccf1a6de8f3fc6044",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi._compat.v2",
+      "tests.test_compat",
+      "scripts.notify_translations",
+      "fastapi.utils",
+      "scripts.docs",
+      "tests.test_compat_params_v1",
+      "tests.test_orjson_response_class",
+      "fastapi._compat.v1",
+      "scripts.people",
+      "fastapi._compat.main"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_13207",
+    "repo": "fastapi/fastapi",
+    "base_commit": "5126e099bdda51f261fd5a101b5f914991d31897",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.openapi.utils",
+      "tests.test_openapi_separate_input_output_schemas",
+      "fastapi._compat.main",
+      "fastapi._compat.v1",
+      "tests.test_computed_fields",
+      "fastapi._compat.v2",
+      "fastapi.param_functions",
+      "fastapi.openapi.docs"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14360",
+    "repo": "fastapi/fastapi",
+    "base_commit": "eead41bf4cf8587b4d86091dd3eabbb85796e717",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.param_functions",
+      "fastapi.dependencies.utils",
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.encoders",
+      "fastapi.security.api_key",
+      "fastapi.security.oauth2",
+      "fastapi.openapi.utils",
+      "tests.test_query_cookie_header_model_extra_params",
+      "fastapi.utils"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14356",
+    "repo": "fastapi/fastapi",
+    "base_commit": "6cf40df24d1d199fd25d034fc87fcae284fc23a2",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.param_functions",
+      "fastapi.security.oauth2",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.dependencies.utils",
+      "tests.test_ambiguous_params",
+      "tests.test_compat_params_v1",
+      "tests.test_compat",
+      "tests.test_schema_extra_examples",
+      "tests.test_forms_single_model"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_5624",
+    "repo": "fastapi/fastapi",
+    "base_commit": "c6487ed632056e450d844846a1b63be551a3cbc6",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.dependencies.models",
+      "tests.test_dependency_cache",
+      "tests.test_tutorial.test_security.test_tutorial005",
+      "tests.test_depends_hashable",
+      "fastapi.security.oauth2",
+      "fastapi.dependencies.utils",
+      "tests.test_tutorial.test_security.test_tutorial003",
+      "tests.test_security_oauth2",
+      "tests.test_security_oauth2_optional",
+      "tests.test_security_oauth2_optional_description"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14419",
+    "repo": "fastapi/fastapi",
+    "base_commit": "63d7a2b9978258d13dfc22664e60fc2110d30e20",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.models",
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.models",
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.param_functions",
+      "fastapi.security.oauth2",
+      "fastapi.dependencies.utils",
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.dependencies.models",
+      "tests.test_dependency_paramless",
+      "fastapi.openapi.docs",
+      "fastapi.security.open_id_connect_url",
+      "fastapi.security.http"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14301",
+    "repo": "fastapi/fastapi",
+    "base_commit": "972a967d5d3fa24d450637c36c6b7ad1f1d8c1b6",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.dependencies.utils",
+      "fastapi.routing",
+      "fastapi.param_functions",
+      "fastapi.applications",
+      "tests.test_dependency_yield_scope",
+      "tests.test_dependency_yield_scope_websockets",
+      "fastapi.security.oauth2",
+      "fastapi.openapi.utils",
+      "tests.test_dependency_paramless",
+      "fastapi.dependencies.models"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14262",
+    "repo": "fastapi/fastapi",
+    "base_commit": "425a4c5bb1d1a8e00007e82e5188fc4d30585767",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.dependencies.tutorial008e",
+      "docs_src.dependencies.tutorial008e_an",
+      "docs_src.dependencies.tutorial008e_an_py39",
+      "fastapi.dependencies.models",
+      "fastapi.dependencies.utils",
+      "fastapi.exceptions",
+      "fastapi.param_functions",
+      "fastapi.params",
+      "fastapi.routing",
+      "fastapi.types"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.models",
+      "fastapi.dependencies.utils",
+      "fastapi.exceptions",
+      "fastapi.param_functions",
+      "fastapi.params",
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "fastapi.security.oauth2",
+      "fastapi.param_functions",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.openapi.docs",
+      "fastapi.dependencies.utils",
+      "app_testing.tutorial004",
+      "tests.test_dependency_contextvars",
+      "tests.test_router_events",
+      "fastapi.security.api_key"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14266",
+    "repo": "fastapi/fastapi",
+    "base_commit": "2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.routing",
+      "scripts.people",
+      "tests.test_tutorial.test_custom_request_and_route.test_tutorial002",
+      "fastapi.param_functions",
+      "fastapi.openapi.docs",
+      "fastapi.security.http",
+      "scripts.notify_translations",
+      "extending_openapi.tutorial001",
+      "tests.test_response_model_data_filter"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14246",
+    "repo": "fastapi/fastapi",
+    "base_commit": "7132a690461c2367f22556eb87c2b5eb7d9cfb45",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_tutorial.test_custom_request_and_route.test_tutorial002",
+      "scripts.people",
+      "scripts.notify_translations",
+      "scripts.deploy_docs_status",
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.openapi.docs",
+      "tests.test_get_model_definitions_formfeed_escape",
+      "tests.test_tutorial.test_body_nested_models.test_tutorial009",
+      "tests.test_tutorial.test_behind_a_proxy.test_tutorial004"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_14186",
+    "repo": "fastapi/fastapi",
+    "base_commit": "6e49dc029541aaa896fa63c47647ccd3f066df67",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi._compat",
+      "fastapi._compat.main",
+      "fastapi._compat.may_v1",
+      "fastapi._compat.shared",
+      "fastapi._compat.v1",
+      "fastapi._compat.v2",
+      "fastapi.dependencies.utils",
+      "fastapi.encoders",
+      "fastapi.temp_pydantic_v1_params",
+      "fastapi.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.main",
+      "fastapi._compat.shared",
+      "fastapi._compat.v1",
+      "fastapi._compat.v2",
+      "fastapi.dependencies.utils",
+      "fastapi.encoders",
+      "fastapi.temp_pydantic_v1_params",
+      "fastapi.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.param_functions",
+      "fastapi.encoders",
+      "fastapi.openapi.docs",
+      "scripts.contributors",
+      "tests.test_tutorial.test_openapi_callbacks.test_tutorial001",
+      "tests.test_tutorial.test_sql_databases.test_tutorial001",
+      "scripts.topic_repos",
+      "tests.test_multipart_installation"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_9425",
+    "repo": "fastapi/fastapi",
+    "base_commit": "0bdc3ca3732e3742e094bea2b320e9774659ac38",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.dependencies.utils",
+      "fastapi.utils",
+      "tests.test_compat",
+      "tests.test_generate_unique_id_function",
+      "fastapi._compat",
+      "tests.test_response_model_as_return_annotation",
+      "fastapi.openapi.utils",
+      "tests.test_custom_route_class"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_13713",
+    "repo": "fastapi/fastapi",
+    "base_commit": "5c1f87c56387a96dbdddb2b1c4ec9ba48dcebc4e",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.applications",
+      "fastapi.openapi.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.applications",
+      "fastapi.openapi.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.security.api_key",
+      "fastapi.security.oauth2",
+      "fastapi.routing",
+      "fastapi.security.http",
+      "fastapi.param_functions",
+      "fastapi.security.open_id_connect_url",
+      "fastapi.openapi.docs",
+      "fastapi.datastructures",
+      "fastapi.openapi.utils"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14077",
+    "repo": "fastapi/fastapi",
+    "base_commit": "16d75d90eb96976a57b94cc24e4018859cd54c4d",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.handling_errors.tutorial005",
+      "fastapi.exception_handlers",
+      "fastapi.openapi.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.openapi.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "scripts.sponsors",
+      "scripts.contributors",
+      "scripts.topic_repos",
+      "fastapi.applications",
+      "fastapi.param_functions",
+      "fastapi.routing",
+      "tests.test_enforce_once_required_parameter",
+      "fastapi.utils",
+      "fastapi.params",
+      "fastapi.security.oauth2"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3718",
+    "repo": "Textualize/rich",
+    "base_commit": "7d36119f8378b36129502c3281a7faffef837e02",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.panel"
+    ],
+    "represented_source_modules": [
+      "rich.panel"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.console",
+      "tests.test_markdown",
+      "tests.test_style",
+      "tests.test_console",
+      "examples.fullscreen",
+      "rich.syntax",
+      "tests.test_text",
+      "rich._inspect",
+      "tests.test_traceback",
+      "tests.test_segment"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3934",
+    "repo": "Textualize/rich",
+    "base_commit": "6764b24739b580c0c32ff5ef0b971ed4cfcf4f75",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.live",
+      "rich.live_render"
+    ],
+    "represented_source_modules": [
+      "rich.live",
+      "rich.live_render"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "tests.test_panel",
+      "tests.test_markup",
+      "tests.test_traceback",
+      "tests.test_style",
+      "tests.test_text",
+      "examples.fullscreen",
+      "tests.test_pretty",
+      "tests.test_console",
+      "tests.test_segment"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3953",
+    "repo": "Textualize/rich",
+    "base_commit": "1d402e0c59f8765e420a5a4440eb2fca7465d1ae",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.cells"
+    ],
+    "represented_source_modules": [
+      "rich.cells"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "examples.fullscreen",
+      "tests.test_markdown",
+      "tests.test_panel",
+      "tests.test_table",
+      "tests.test_text",
+      "tests.test_markup",
+      "tests.test_traceback",
+      "tests.test_segment",
+      "tests.test_cells",
+      "tests.test_style"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3944",
+    "repo": "Textualize/rich",
+    "base_commit": "36fe3f7ca9becca4777861d5e6e625f5a4a37545",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.cells"
+    ],
+    "represented_source_modules": [
+      "rich.cells"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "tests.test_panel",
+      "tests.test_text",
+      "tests.test_markup",
+      "tests.test_traceback",
+      "examples.fullscreen",
+      "tests.test_table",
+      "tests.test_style",
+      "tests.test_console",
+      "tests.test_segment"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3942",
+    "repo": "Textualize/rich",
+    "base_commit": "c595fa95068dd2c5095d25446b2f0571bc0b3995",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.default_styles",
+      "rich.markdown"
+    ],
+    "represented_source_modules": [
+      "rich.markdown"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "tests.test_markdown",
+      "rich.markdown",
+      "rich.__main__",
+      "rich.spinner",
+      "tests.test_markdown_no_hyperlinks",
+      "rich.console",
+      "rich.theme",
+      "rich.style",
+      "rich.table",
+      "tests.test_table"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3938",
+    "repo": "Textualize/rich",
+    "base_commit": "05ff970926cbd0b5d0acb6fc18cdbd1fc971e582",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.console",
+      "rich.segment"
+    ],
+    "represented_source_modules": [
+      "rich.console",
+      "rich.segment"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_text",
+      "tests.test_panel",
+      "tests.test_console",
+      "tests.test_markdown",
+      "examples.fullscreen",
+      "tests.test_syntax",
+      "tests.test_table",
+      "tests.test_style",
+      "tests.test_markup",
+      "rich.console"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3882",
+    "repo": "Textualize/rich",
+    "base_commit": "4d6d631a3d2deddf8405522d4b8c976a6d35726c",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.prompt"
+    ],
+    "represented_source_modules": [
+      "rich.prompt"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.prompt",
+      "rich.console",
+      "rich.progress",
+      "rich.traceback",
+      "tests.test_inspect",
+      "tests.test_console",
+      "rich",
+      "rich.syntax",
+      "tests.test_text",
+      "tests.test_prompt"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3894",
+    "repo": "Textualize/rich",
+    "base_commit": "4d6d631a3d2deddf8405522d4b8c976a6d35726c",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich._inspect"
+    ],
+    "represented_source_modules": [
+      "rich._inspect"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.console",
+      "rich._inspect",
+      "tests.test_inspect",
+      "rich.style",
+      "rich",
+      "rich.pretty",
+      "rich.progress",
+      "rich.traceback",
+      "rich.syntax",
+      "rich.segment"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3935",
+    "repo": "Textualize/rich",
+    "base_commit": "fe55a131c2780fa856464ad04d7d6dc8a1079b72",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.table"
+    ],
+    "represented_source_modules": [
+      "rich.table"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_panel",
+      "tests.test_markdown",
+      "examples.fullscreen",
+      "tests.test_traceback",
+      "tests.test_text",
+      "tests.test_markup",
+      "tests.test_console",
+      "tests.test_syntax",
+      "tests.test_table",
+      "tests.test_style"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3905",
+    "repo": "Textualize/rich",
+    "base_commit": "96dd4b60e3a7c647c43a85ad375afa690b3bb85b",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.progress"
+    ],
+    "represented_source_modules": [
+      "rich.progress"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.console",
+      "rich.progress",
+      "rich.traceback",
+      "rich.style",
+      "rich.live",
+      "rich.segment",
+      "rich.pretty",
+      "rich",
+      "tests.test_inspect",
+      "rich.syntax"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3930",
+    "repo": "Textualize/rich",
+    "base_commit": "53757bc234cf18977cade41a5b64f3abaccb0b85",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.__main__",
+      "rich._cell_widths",
+      "rich._unicode_data",
+      "rich._unicode_data._versions",
+      "rich._unicode_data.unicode10-0-0",
+      "rich._unicode_data.unicode11-0-0",
+      "rich._unicode_data.unicode12-0-0",
+      "rich._unicode_data.unicode12-1-0",
+      "rich._unicode_data.unicode13-0-0",
+      "rich._unicode_data.unicode14-0-0",
+      "rich._unicode_data.unicode15-0-0",
+      "rich._unicode_data.unicode15-1-0",
+      "rich._unicode_data.unicode16-0-0",
+      "rich._unicode_data.unicode17-0-0",
+      "rich._unicode_data.unicode4-1-0",
+      "rich._unicode_data.unicode5-0-0",
+      "rich._unicode_data.unicode5-1-0",
+      "rich._unicode_data.unicode5-2-0",
+      "rich._unicode_data.unicode6-0-0",
+      "rich._unicode_data.unicode6-1-0",
+      "rich._unicode_data.unicode6-2-0",
+      "rich._unicode_data.unicode6-3-0",
+      "rich._unicode_data.unicode7-0-0",
+      "rich._unicode_data.unicode8-0-0",
+      "rich._unicode_data.unicode9-0-0",
+      "rich.cells"
+    ],
+    "represented_source_modules": [
+      "rich.__main__",
+      "rich.cells"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "rich.console",
+      "tests.test_text",
+      "tests.test_inspect",
+      "benchmarks.benchmarks",
+      "rich.cells",
+      "rich.progress",
+      "rich.logging",
+      "rich.text",
+      "tools.make_terminal_widths",
+      "tests.test_console"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "httpx_3672",
+    "repo": "encode/httpx",
+    "base_commit": "4acf5c2c37714cc63b5cf71b3e284fca83c90311",
+    "graph_present": true,
+    "reference_source_modules": [
+      "ahttpx._parsers",
+      "ahttpx._pool",
+      "ahttpx._server",
+      "httpx._network",
+      "httpx._parsers",
+      "httpx._pool",
+      "httpx._server"
+    ],
+    "represented_source_modules": [
+      "ahttpx._parsers",
+      "ahttpx._pool",
+      "ahttpx._server",
+      "httpx._network",
+      "httpx._parsers",
+      "httpx._pool",
+      "httpx._server"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "httpx._parsers",
+      "ahttpx._parsers",
+      "httpx._pool",
+      "httpx._server",
+      "httpx._streams",
+      "httpx._network",
+      "tests.test_parsers",
+      "ahttpx._server",
+      "httpx._client",
+      "httpx._request"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14791",
+    "repo": "fastapi/fastapi",
+    "base_commit": "08924400c2c75533685148b029defcf6913f1def",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.openapi.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.openapi.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.openapi.utils",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.utils",
+      "scripts.docs",
+      "fastapi.param_functions",
+      "fastapi._compat.v2",
+      "fastapi.exceptions",
+      "tests.test_filter_pydantic_sub_model_pv2",
+      "fastapi.params"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_15800",
+    "repo": "fastapi/fastapi",
+    "base_commit": "f1d750fddad90e2faad6c3cc5c85c7687b787e89",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.frontend.tutorial001_py310",
+      "docs_src.frontend.tutorial002_py310",
+      "docs_src.frontend.tutorial003_py310",
+      "docs_src.frontend.tutorial004_py310",
+      "docs_src.frontend.tutorial005_py310",
+      "docs_src.frontend.tutorial006_py310",
+      "fastapi.applications",
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi.applications",
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "scripts.topic_repos",
+      "scripts.people",
+      "scripts.contributors",
+      "scripts.sponsors",
+      "scripts.notify_translations",
+      "scripts.translate",
+      "scripts.docs",
+      "fastapi.applications",
+      "fastapi.openapi.docs",
+      "fastapi.routing"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_15785",
+    "repo": "fastapi/fastapi",
+    "base_commit": "202b2d2f5f331db9102b5dbcef071a9e09bed10e",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.openapi.utils",
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi.openapi.utils",
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "scripts.people",
+      "fastapi.routing",
+      "scripts.notify_translations",
+      "scripts.translate",
+      "scripts.contributors",
+      "fastapi.applications",
+      "scripts.topic_repos",
+      "scripts.sponsors",
+      "scripts.deploy_docs_status",
+      "fastapi.param_functions"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14371",
+    "repo": "fastapi/fastapi",
+    "base_commit": "3fe6522aaed4d36d6a38175a4a8137ee0fc62451",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi._compat.v2",
+      "fastapi.dependencies.utils",
+      "fastapi.openapi.utils",
+      "fastapi.params"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.v2",
+      "fastapi.dependencies.utils",
+      "fastapi.openapi.utils",
+      "fastapi.params"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.param_functions",
+      "tests.test_repeated_parameter_alias",
+      "fastapi.applications",
+      "fastapi.params",
+      "fastapi.temp_pydantic_v1_params",
+      "fastapi.routing",
+      "tests.test_tutorial.test_custom_request_and_route.test_tutorial002",
+      "fastapi.dependencies.utils",
+      "fastapi.encoders",
+      "scripts.people"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14605",
+    "repo": "fastapi/fastapi",
+    "base_commit": "6b53786f626db95a42fd0f66afd360bab161f4b1",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils",
+      "fastapi.exceptions",
+      "fastapi.openapi.utils",
+      "fastapi.params",
+      "fastapi.routing",
+      "fastapi.temp_pydantic_v1_params",
+      "fastapi.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils",
+      "fastapi.exceptions",
+      "fastapi.openapi.utils",
+      "fastapi.params",
+      "fastapi.routing",
+      "fastapi.temp_pydantic_v1_params",
+      "fastapi.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_pydantic_v1_deprecation_warnings",
+      "fastapi.applications",
+      "fastapi.routing",
+      "fastapi.param_functions",
+      "fastapi.temp_pydantic_v1_params",
+      "fastapi.params",
+      "tests.test_tutorial.test_pydantic_v1_in_v2.test_tutorial002",
+      "tests.test_tutorial.test_pydantic_v1_in_v2.test_tutorial003",
+      "tests.test_tutorial.test_pydantic_v1_in_v2.test_tutorial004",
+      "tests.test_tutorial.test_custom_response.test_tutorial006c"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_15763",
+    "repo": "fastapi/fastapi",
+    "base_commit": "9a9c4ad5d06f5fe8ee6775a5aeaa2f83c854f263",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "scripts.topic_repos",
+      "scripts.people",
+      "scripts.contributors",
+      "scripts.sponsors",
+      "scripts.notify_translations",
+      "fastapi.applications",
+      "fastapi.routing",
+      "scripts.translate",
+      "scripts.deploy_docs_status",
+      "scripts.docs"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14583",
+    "repo": "fastapi/fastapi",
+    "base_commit": "6513d4daa16a536d17743de6a292f49bd06388a4",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils",
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils",
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_tutorial.test_sql_databases.test_tutorial001",
+      "tests.test_tutorial.test_sql_databases.test_tutorial002",
+      "tests.test_multipart_installation",
+      "fastapi.temp_pydantic_v1_params",
+      "tests.test_schema_extra_examples",
+      "fastapi.params",
+      "tests.test_compat_params_v1",
+      "tests.test_tutorial.test_using_request_directly.test_tutorial001",
+      "using_request_directly.tutorial001_py39",
+      "fastapi.datastructures"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_15745",
+    "repo": "fastapi/fastapi",
+    "base_commit": "016ab760faba1813ba235d5582a014a58bd2f417",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.path_operation_advanced_configuration.tutorial002_py310",
+      "fastapi.applications",
+      "fastapi.openapi.utils",
+      "fastapi.routing"
+    ],
+    "represented_source_modules": [
+      "fastapi.applications",
+      "fastapi.openapi.utils",
+      "fastapi.routing"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "fastapi.applications",
+      "fastapi.routing",
+      "scripts.docs",
+      "fastapi.security.oauth2",
+      "fastapi.param_functions",
+      "scripts.translate",
+      "scripts.people",
+      "scripts.doc_parsing_utils",
+      "scripts.notify_translations",
+      "scripts.topic_repos"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14297",
+    "repo": "fastapi/fastapi",
+    "base_commit": "3c54a8f07b70cdd40e3d81ea319e9fcccd2481d2",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.v2"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi._compat.shared",
+      "tests.test_compat",
+      "fastapi.applications",
+      "fastapi.datastructures",
+      "tests.test_tutorial.test_request_files.test_tutorial002",
+      "fastapi._compat.v2",
+      "tests.test_tutorial.test_request_files.test_tutorial003",
+      "fastapi.routing",
+      "tests.test_compat_params_v1",
+      "fastapi._compat.main"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14303",
+    "repo": "fastapi/fastapi",
+    "base_commit": "740ec2787b25e59f7aa9e3df1db09d4489c22718",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.param_functions",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.security.oauth2",
+      "fastapi.dependencies.utils",
+      "fastapi.utils",
+      "fastapi.security.api_key",
+      "fastapi.openapi.docs",
+      "fastapi.openapi.utils",
+      "fastapi.security.http"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_13537",
+    "repo": "fastapi/fastapi",
+    "base_commit": "3b4b5ab8c819dce27fbaf0aa0a9c74b7f3255ec0",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.dependencies.utils",
+      "fastapi.param_functions",
+      "fastapi.routing",
+      "fastapi.applications",
+      "fastapi.security.oauth2",
+      "fastapi.openapi.docs",
+      "fastapi.utils",
+      "fastapi.encoders",
+      "tests.test_tutorial.test_body.test_tutorial001",
+      "tests.test_tutorial.test_request_forms.test_tutorial001"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14953",
+    "repo": "fastapi/fastapi",
+    "base_commit": "d2c17b603d2f986d5f3800d3bf24acba8e1f485b",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.json_base64_bytes.tutorial001_py310",
+      "fastapi._compat.v2",
+      "fastapi.datastructures",
+      "scripts.playwright.json_base64_bytes.image01"
+    ],
+    "represented_source_modules": [
+      "fastapi._compat.v2",
+      "fastapi.datastructures"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "fastapi.param_functions",
+      "fastapi.security.oauth2",
+      "fastapi.applications",
+      "fastapi.security.http",
+      "fastapi.routing",
+      "fastapi.exceptions",
+      "fastapi.security.api_key",
+      "fastapi.params",
+      "scripts.docs",
+      "fastapi.openapi.docs"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "fastapi_13786",
+    "repo": "fastapi/fastapi",
+    "base_commit": "e2354a0a063f2fcb890ec568f1a98e136a39fd25",
+    "graph_present": true,
+    "reference_source_modules": [
+      "docs_src.authentication_error_status_code.tutorial001_an",
+      "docs_src.authentication_error_status_code.tutorial001_an_py39",
+      "docs_src.security.tutorial003",
+      "docs_src.security.tutorial003_an",
+      "docs_src.security.tutorial003_an_py310",
+      "docs_src.security.tutorial003_an_py39",
+      "docs_src.security.tutorial003_py310",
+      "fastapi.security.api_key",
+      "fastapi.security.http",
+      "fastapi.security.oauth2",
+      "fastapi.security.open_id_connect_url"
+    ],
+    "represented_source_modules": [
+      "fastapi.security.api_key",
+      "fastapi.security.http",
+      "fastapi.security.oauth2",
+      "fastapi.security.open_id_connect_url"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "fastapi.security.oauth2",
+      "fastapi.applications",
+      "fastapi.security.http",
+      "fastapi.param_functions",
+      "fastapi.routing",
+      "fastapi.security.api_key",
+      "fastapi.openapi.docs",
+      "fastapi.openapi.utils",
+      "fastapi.security.open_id_connect_url",
+      "fastapi.encoders"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_14616",
+    "repo": "fastapi/fastapi",
+    "base_commit": "54f8aeeb9a15e4d5a12401ec5549840966df0087",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.datastructures",
+      "fastapi.applications",
+      "tests.test_compat",
+      "fastapi.routing",
+      "fastapi._compat.v2",
+      "fastapi.dependencies.utils",
+      "fastapi.param_functions",
+      "fastapi._compat.shared",
+      "fastapi.security.oauth2",
+      "tests.test_tutorial.test_request_files.test_tutorial001"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "fastapi_11194",
+    "repo": "fastapi/fastapi",
+    "base_commit": "a7f2dbe976bf72703376f0cd04487bfc4a849f83",
+    "graph_present": true,
+    "reference_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "represented_source_modules": [
+      "fastapi.dependencies.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "fastapi.param_functions",
+      "tests.test_tutorial.test_request_files.test_tutorial003",
+      "fastapi.security.oauth2",
+      "tests.test_tutorial.test_request_files.test_tutorial002",
+      "tests.test_tutorial.test_request_forms_and_files.test_tutorial001",
+      "fastapi.openapi.utils",
+      "tests.test_tutorial.test_request_files.test_tutorial001_02",
+      "tests.test_tutorial.test_request_files.test_tutorial001",
+      "tests.test_tutorial.test_request_files.test_tutorial001_03",
+      "fastapi.security.api_key"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "requests_6757",
+    "repo": "psf/requests",
+    "base_commit": "0e322af87745eff34caffe4df68456ebc20d9068",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.compat",
+      "requests.utils"
+    ],
+    "represented_source_modules": [
+      "requests.compat",
+      "requests.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "requests.sessions",
+      "requests.adapters",
+      "requests.models",
+      "requests.utils",
+      "tests.test_utils",
+      "tests.test_requests",
+      "tests.test_lowlevel",
+      "requests.auth",
+      "requests.exceptions",
+      "tests.conftest"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "requests_6629",
+    "repo": "psf/requests",
+    "base_commit": "7a13c041dbef42f9f3feb14110f02626f6892e9a",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.exceptions"
+    ],
+    "represented_source_modules": [
+      "requests.exceptions"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "requests.models",
+      "tests.test_requests",
+      "requests.adapters",
+      "requests.cookies",
+      "requests.exceptions",
+      "requests.sessions",
+      "requests.utils",
+      "tests.test_lowlevel",
+      "tests.test_utils",
+      "requests.api"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "requests_6644",
+    "repo": "psf/requests",
+    "base_commit": "382fc2c0c6c0ef0874bc65bc1175f97c073e5086",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.adapters"
+    ],
+    "represented_source_modules": [
+      "requests.adapters"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "requests.adapters",
+      "tests.test_requests",
+      "requests.utils",
+      "requests.models",
+      "requests.sessions",
+      "requests.cookies",
+      "tests.test_lowlevel",
+      "tests.test_testserver",
+      "requests.auth",
+      "requests.exceptions"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "requests_6589",
+    "repo": "psf/requests",
+    "base_commit": "7a13c041dbef42f9f3feb14110f02626f6892e9a",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.utils"
+    ],
+    "represented_source_modules": [
+      "requests.utils"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_utils",
+      "requests.utils",
+      "requests.models",
+      "tests.test_requests",
+      "requests.sessions",
+      "requests.auth",
+      "tests.test_lowlevel",
+      "tests.testserver.server",
+      "tests.conftest",
+      "requests.structures"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "requests_6592",
+    "repo": "psf/requests",
+    "base_commit": "0b4d494192de489701d3a2e32acef8fb5d3f042e",
+    "graph_present": true,
+    "reference_source_modules": [
+      "requests.status_codes"
+    ],
+    "represented_source_modules": [
+      "requests.status_codes"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_requests",
+      "tests.test_lowlevel",
+      "requests.sessions",
+      "requests.models",
+      "requests.cookies",
+      "requests.auth",
+      "requests.utils",
+      "tests.test_testserver",
+      "requests.adapters",
+      "requests.status_codes"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3180",
+    "repo": "Textualize/rich",
+    "base_commit": "e76f3c3ea78481342e21a7b3328075462ab69c2b",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich._wrap",
+      "rich.cells"
+    ],
+    "represented_source_modules": [
+      "rich._wrap",
+      "rich.cells"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.text",
+      "rich.console",
+      "rich.syntax",
+      "tests.test_text",
+      "tests.test_console",
+      "rich.segment",
+      "tests.test_inspect",
+      "rich._win32_console",
+      "rich.progress",
+      "rich.pretty"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3486",
+    "repo": "Textualize/rich",
+    "base_commit": "d0de442c08df8793c5ff36d9ad322ca5c47fc38c",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.default_styles",
+      "rich.syntax",
+      "rich.traceback"
+    ],
+    "represented_source_modules": [
+      "rich.syntax",
+      "rich.traceback"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "tests.test_traceback",
+      "rich.diagnose",
+      "rich.traceback",
+      "rich.logging",
+      "rich.filesize",
+      "rich._null_file",
+      "rich.console",
+      "rich._extension",
+      "rich.status",
+      "rich.segment"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3777",
+    "repo": "Textualize/rich",
+    "base_commit": "49117ced6648a432d85951f72dce777038f6ce09",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.console",
+      "rich.diagnose"
+    ],
+    "represented_source_modules": [
+      "rich.console",
+      "rich.diagnose"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_console",
+      "rich.console",
+      "rich.progress",
+      "rich.diagnose",
+      "examples.dynamic_progress",
+      "tests.test_progress",
+      "rich.live",
+      "rich.progress_bar",
+      "rich.text",
+      "tests.test_markdown"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3468",
+    "repo": "Textualize/rich",
+    "base_commit": "ae15db600976a7999d21653002f338d0761b180c",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.console"
+    ],
+    "represented_source_modules": [
+      "rich.console"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markup",
+      "examples.fullscreen",
+      "tests.test_traceback",
+      "tests.test_markdown",
+      "tests.test_console",
+      "tests.test_text",
+      "tests.test_style",
+      "tests.test_pretty",
+      "rich.highlighter",
+      "tests.test_inspect"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3782",
+    "repo": "Textualize/rich",
+    "base_commit": "3b70db5a2997de191f7db3e422dbe4da35ca1c95",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.syntax"
+    ],
+    "represented_source_modules": [
+      "rich.syntax"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "examples.fullscreen",
+      "tests.test_traceback",
+      "tests.test_markdown",
+      "tests.test_markup",
+      "tests.test_style",
+      "tests.test_text",
+      "tests.test_syntax",
+      "tests.test_console",
+      "tests.test_table",
+      "rich.syntax"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3772",
+    "repo": "Textualize/rich",
+    "base_commit": "2809954800af15b4027364cebf82390fe23dc194",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.traceback"
+    ],
+    "represented_source_modules": [
+      "rich.traceback"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "tests.test_traceback",
+      "tests.test_markup",
+      "tests.test_text",
+      "examples.fullscreen",
+      "tests.test_style",
+      "tests.test_console",
+      "tests.test_segment",
+      "tests.test_table",
+      "tests.test_pretty"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3296",
+    "repo": "Textualize/rich",
+    "base_commit": "fde5d6eee3b0437eaecdcbf6f8b11aeab3a5d503",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.syntax"
+    ],
+    "represented_source_modules": [
+      "rich.syntax"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.console",
+      "examples.fullscreen",
+      "tests.test_style",
+      "rich.syntax",
+      "rich.segment",
+      "rich.traceback",
+      "rich.style",
+      "tests.test_syntax",
+      "tests.test_traceback",
+      "rich.markdown"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3675",
+    "repo": "Textualize/rich",
+    "base_commit": "edc6b0a39b6df1c0e26d409bb5c5eda7149b2de6",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.console",
+      "rich.diagnose"
+    ],
+    "represented_source_modules": [
+      "rich.console",
+      "rich.diagnose"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "tests.test_markup",
+      "tests.test_text",
+      "examples.fullscreen",
+      "tests.test_console",
+      "tests.test_traceback",
+      "tests.test_segment",
+      "tests.test_style",
+      "tests.test_table",
+      "tests.test_pretty"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3676",
+    "repo": "Textualize/rich",
+    "base_commit": "2b5d648b2c62960deb6439f4204ed8fa6eb3cf7b",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.default_styles",
+      "rich.traceback"
+    ],
+    "represented_source_modules": [
+      "rich.traceback"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "tests.test_traceback",
+      "examples.exception",
+      "tests.test_logging",
+      "rich.traceback",
+      "rich._null_file",
+      "rich.status",
+      "rich.errors",
+      "rich.live",
+      "rich.repr",
+      "rich.theme"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3518",
+    "repo": "Textualize/rich",
+    "base_commit": "5ba9cb56e68dcdf2db50c214d8f1412c8a50761b",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.table"
+    ],
+    "represented_source_modules": [
+      "rich.table"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.progress",
+      "examples.fullscreen",
+      "rich.table",
+      "rich.__main__",
+      "rich.console",
+      "rich.markdown",
+      "tests.test_markdown",
+      "tests.test_inspect",
+      "rich.columns",
+      "rich.syntax"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3535",
+    "repo": "Textualize/rich",
+    "base_commit": "0f2f51b872d14588de3a65968f5cdde6fb5694a3",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.cells",
+      "rich.segment"
+    ],
+    "represented_source_modules": [
+      "rich.cells",
+      "rich.segment"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.highlighter",
+      "tests.test_inspect",
+      "rich.traceback",
+      "rich.logging",
+      "rich.console",
+      "rich.segment",
+      "rich",
+      "rich.text",
+      "tests.test_cells",
+      "rich._inspect"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3521",
+    "repo": "Textualize/rich",
+    "base_commit": "66074922edabeac684434b4d87ee994fb97b0627",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.segment"
+    ],
+    "represented_source_modules": [
+      "rich.segment"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_segment",
+      "tests.test_markdown",
+      "tests.test_text",
+      "examples.fullscreen",
+      "rich.segment",
+      "tests.test_markup",
+      "tests.test_console",
+      "tests.test_traceback",
+      "tests.test_style",
+      "rich.text"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3506",
+    "repo": "Textualize/rich",
+    "base_commit": "4101991898ee7a09fe1706daca24af5e1e054862",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.segment"
+    ],
+    "represented_source_modules": [
+      "rich.segment"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "tests.test_text",
+      "examples.fullscreen",
+      "rich.segment",
+      "tests.test_markup",
+      "tests.test_console",
+      "tests.test_segment",
+      "tests.test_traceback",
+      "tests.test_style",
+      "rich.table"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3480",
+    "repo": "Textualize/rich",
+    "base_commit": "9ec419154102acce7363e3958bec6c261864d7fb",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.text"
+    ],
+    "represented_source_modules": [
+      "rich.text"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "tests.test_text",
+      "tests.test_markup",
+      "examples.fullscreen",
+      "tests.test_traceback",
+      "tests.test_console",
+      "tests.test_style",
+      "tests.test_pretty",
+      "rich.box",
+      "rich.protocol"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3472",
+    "repo": "Textualize/rich",
+    "base_commit": "b6f2f7aa5b27f612f391cd28212aff51ad0d42d1",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.pretty"
+    ],
+    "represented_source_modules": [
+      "rich.pretty"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "tests.test_markup",
+      "tests.test_text",
+      "tests.test_pretty",
+      "examples.fullscreen",
+      "tests.test_traceback",
+      "tests.test_console",
+      "tests.test_style",
+      "rich.pretty",
+      "rich.highlighter"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3454",
+    "repo": "Textualize/rich",
+    "base_commit": "e1e6d745f670ff3df6b8f47377c0a4006cb74066",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.highlighter"
+    ],
+    "represented_source_modules": [
+      "rich.highlighter"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.highlighter",
+      "tests.test_inspect",
+      "rich.console",
+      "tests.test_highlighter",
+      "tests.test_text",
+      "tests.test_markdown",
+      "rich.traceback",
+      "rich._inspect",
+      "rich.logging",
+      "tests.test_markup"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3471",
+    "repo": "Textualize/rich",
+    "base_commit": "e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.text"
+    ],
+    "represented_source_modules": [
+      "rich.text"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "tests.test_traceback",
+      "tests.test_markup",
+      "tests.test_text",
+      "examples.fullscreen",
+      "rich.syntax",
+      "tests.test_console",
+      "tests.test_style",
+      "rich.pretty",
+      "rich.text"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3470",
+    "repo": "Textualize/rich",
+    "base_commit": "0ba607dc080c9f102b5ae5346bcdb70d6e9c969d",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.console"
+    ],
+    "represented_source_modules": [
+      "rich.console"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markdown",
+      "tests.test_markup",
+      "tests.test_console",
+      "tests.test_text",
+      "tests.test_traceback",
+      "examples.fullscreen",
+      "tests.test_style",
+      "rich.console",
+      "tests.test_pretty",
+      "tests.test_logging"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3469",
+    "repo": "Textualize/rich",
+    "base_commit": "c478588f3c228a4e86741a057c42b452d7bc6bce",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.markdown"
+    ],
+    "represented_source_modules": [
+      "rich.markdown"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "examples.fullscreen",
+      "tests.test_markdown",
+      "tests.test_markup",
+      "tests.test_text",
+      "tests.test_traceback",
+      "tests.test_style",
+      "tests.test_console",
+      "rich.highlighter",
+      "tests.test_pretty",
+      "tests.test_syntax"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3052",
+    "repo": "Textualize/rich",
+    "base_commit": "7a168a27c5097805b3bafa495f35e3955004ff4a",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.prompt"
+    ],
+    "represented_source_modules": [
+      "rich.prompt"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.prompt",
+      "rich.console",
+      "rich.text",
+      "tests.test_prompt",
+      "rich.progress",
+      "tests.test_inspect",
+      "rich.traceback",
+      "rich.markdown",
+      "rich",
+      "rich.live"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3278",
+    "repo": "Textualize/rich",
+    "base_commit": "4c5d305bb902ce97011666ada19e48d0b27b49e1",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.ansi"
+    ],
+    "represented_source_modules": [
+      "rich.ansi"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.console",
+      "tests.test_markdown",
+      "rich._win32_console",
+      "rich.live_render",
+      "rich.text",
+      "rich.progress",
+      "tests.test_style",
+      "rich.live",
+      "rich.control",
+      "rich"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_2943",
+    "repo": "Textualize/rich",
+    "base_commit": "610fd75c433c3dfcd9c296e8b91363979127b9fa",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.style"
+    ],
+    "represented_source_modules": [
+      "rich.style"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.style",
+      "rich.console",
+      "rich.text",
+      "tests.test_style",
+      "rich.segment",
+      "tests.test_text",
+      "tests.test_console",
+      "examples.fullscreen",
+      "rich.syntax",
+      "rich.live_render"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_2725",
+    "repo": "Textualize/rich",
+    "base_commit": "577def22dd83b999c5937cb2bf2ed49600943325",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.table"
+    ],
+    "represented_source_modules": [
+      "rich.table"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.box",
+      "rich.__main__",
+      "examples.export",
+      "rich.table",
+      "tests.test_markdown",
+      "benchmarks.benchmarks",
+      "rich.console",
+      "examples.fullscreen",
+      "rich.markdown",
+      "rich.progress"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3105",
+    "repo": "Textualize/rich",
+    "base_commit": "9f620dc50c0008c35e9f8493f198e6e593574a70",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich._export_format"
+    ],
+    "represented_source_modules": [],
+    "any_reference_module_represented": false,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "rich.console",
+      "rich.progress",
+      "tests.test_markdown",
+      "examples.fullscreen",
+      "tests.test_inspect",
+      "rich.syntax",
+      "rich.text",
+      "rich.segment",
+      "tests.test_console",
+      "rich.live_render"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3130",
+    "repo": "Textualize/rich",
+    "base_commit": "720800e6930d85ad027b1e9bd0cbb96b5e994ce3",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.markdown"
+    ],
+    "represented_source_modules": [
+      "rich.markdown"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.markdown",
+      "rich.console",
+      "rich.progress",
+      "rich.text",
+      "tests.test_console",
+      "rich.style",
+      "rich.segment",
+      "rich.__main__",
+      "rich.syntax",
+      "rich.traceback"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3043",
+    "repo": "Textualize/rich",
+    "base_commit": "8a616de8e25db3c93abaaa220c493d80878de69d",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich._export_format"
+    ],
+    "represented_source_modules": [],
+    "any_reference_module_represented": false,
+    "all_reference_modules_represented": false,
+    "top10_modules": [
+      "rich.console",
+      "tests.test_console",
+      "rich.theme",
+      "rich.style",
+      "tests.test_style",
+      "tests.test_theme",
+      "tests.test_pretty",
+      "rich.segment",
+      "rich.progress",
+      "rich.status"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3067",
+    "repo": "Textualize/rich",
+    "base_commit": "1ad6f73a4d1d3b40ac3f879feccfaad66412bd1d",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.highlighter"
+    ],
+    "represented_source_modules": [
+      "rich.highlighter"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.console",
+      "examples.fullscreen",
+      "rich.markdown",
+      "tests.test_traceback",
+      "rich.text",
+      "tests.test_markup",
+      "rich.progress",
+      "rich.style",
+      "rich.segment",
+      "rich.syntax"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3006",
+    "repo": "Textualize/rich",
+    "base_commit": "0c8bb032ad3b54a32fdb8a43f5ab457c8cd6dcb1",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.repr"
+    ],
+    "represented_source_modules": [
+      "rich.repr"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.console",
+      "tests.test_inspect",
+      "rich.progress",
+      "tests.test_style",
+      "tests.test_pretty",
+      "rich.segment",
+      "rich.text",
+      "rich.pretty",
+      "rich.style",
+      "tests.test_markup"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3064",
+    "repo": "Textualize/rich",
+    "base_commit": "01b85ac116c4635b6ddb8b488be8254be6df2a84",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.markdown"
+    ],
+    "represented_source_modules": [
+      "rich.markdown"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "examples.fullscreen",
+      "tests.test_markup",
+      "tests.test_traceback",
+      "rich.markdown",
+      "tests.test_console",
+      "rich.__main__",
+      "tests.test_pretty",
+      "tests.test_text",
+      "tests.test_markdown_no_hyperlinks",
+      "tests.test_markdown"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  },
+  {
+    "instance_id": "rich_3063",
+    "repo": "Textualize/rich",
+    "base_commit": "368e8ad77c95a6bef8f9d332039091d1417296bc",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.markup"
+    ],
+    "represented_source_modules": [
+      "rich.markup"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "tests.test_markup",
+      "examples.fullscreen",
+      "tests.test_traceback",
+      "tests.test_console",
+      "tests.test_pretty",
+      "tests.test_text",
+      "rich.highlighter",
+      "rich._fileno",
+      "tests.test_style",
+      "rich.box"
+    ],
+    "changed_module_hit_at_1": false,
+    "changed_module_hit_at_5": false,
+    "changed_module_hit_at_10": false
+  },
+  {
+    "instance_id": "rich_3061",
+    "repo": "Textualize/rich",
+    "base_commit": "aca9467ec6a482b3bed1ba7d2e3de72271c5f817",
+    "graph_present": true,
+    "reference_source_modules": [
+      "rich.text"
+    ],
+    "represented_source_modules": [
+      "rich.text"
+    ],
+    "any_reference_module_represented": true,
+    "all_reference_modules_represented": true,
+    "top10_modules": [
+      "rich.text",
+      "rich.console",
+      "tests.test_text",
+      "rich.syntax",
+      "examples.fullscreen",
+      "rich.containers",
+      "rich.panel",
+      "tests.test_console",
+      "rich.rule",
+      "rich.segment"
+    ],
+    "changed_module_hit_at_1": true,
+    "changed_module_hit_at_5": true,
+    "changed_module_hit_at_10": true
+  }
+]

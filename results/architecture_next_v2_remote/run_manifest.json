@@ -1,0 +1,452 @@
+{
+  "plan": {
+    "schema_version": "bear_next_v2_matched_prompt",
+    "created_utc": "2026-11-17T00:00:00Z",
+    "status": "pre_registered_not_launched",
+    "research_question": "When tools, skills, model, sampling, and task budget are held fixed, does a first-source-patch deadline change repair outcomes?",
+    "model": "gemma-4-12b-it-qat-w4a16-ct",
+    "seed": 42,
+    "temperature": 0.2,
+    "per_task_seconds": 240,
+    "max_tool_calls": 40,
+    "policies": [
+      "matched_control",
+      "early_patch_matched"
+    ],
+    "primary_contrast": {
+      "candidate": "early_patch_matched",
+      "control": "matched_control",
+      "endpoint": "paired external test acceptance with a nonempty repository-source patch",
+      "analysis": "paired difference, exact two-sided McNemar test, issue-resampled exploratory bootstrap"
+    },
+    "mechanism_endpoints": [
+      "agent_no_patch rate",
+      "time to first repository-source edit when trace evidence is available",
+      "independent behavioral-check failure rate",
+      "agent-induced syntax/import failure rate",
+      "observed agent seconds"
+    ],
+    "selection_rule": "This is a mechanism pilot. Retain the deadline prompt for a later held-out study only if accepted repairs are not lower and no-patch failures decrease; this pilot does not establish generalization.",
+    "freshness_rule": "The twelve tasks below are qualified and were frozen before this matched-prompt build. Do not tune prompts, tasks, or budgets after observing outcomes.",
+    "qualification_inputs": {
+      "data/official/tasks.jsonl": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+      "results/architecture_v1/public_qualifications_v1.json": "41c6eecf99cb9519ee657670b9c8bab935f5530c43048f63d25f7553ff5f2257",
+      "results/architecture_v1/expanded_qualifications_v1.json": "2af75c414fdaa854ab50f53ec653393db356ae014de0768fe78e4b97572c5ac2",
+      "results/architecture_v1/remaining_qualifications_v1_shard0.json": "f174330aa91ef6648df1042425322944767eb7126ed697ddb2fe3c731d7abd51",
+      "results/architecture_v1/remaining_qualifications_v1_shard1.json": "10ade7d87194aa6f176f5ddee82d561a33f6773d90105462f7a85849aa1d7b5a",
+      "results/architecture_v1/reserved23_reviewed_analysis_v1.json": "817445df72a8cb053e66aaabbe5a60e3890bf8eee3a88d5ce62448abde460a8d"
+    },
+    "tasks": [
+      {
+        "instance_id": "fastapi_14306",
+        "repo": "fastapi/fastapi",
+        "base_commit": "08b09e5236e315b6f10265ed229f130d4befb4ea"
+      },
+      {
+        "instance_id": "rich_3521",
+        "repo": "Textualize/rich",
+        "base_commit": "66074922edabeac684434b4d87ee994fb97b0627"
+      },
+      {
+        "instance_id": "fastapi_11355",
+        "repo": "fastapi/fastapi",
+        "base_commit": "811fa898752e7f5697733a2958ff79ad8dfb5276"
+      },
+      {
+        "instance_id": "fastapi_14301",
+        "repo": "fastapi/fastapi",
+        "base_commit": "972a967d5d3fa24d450637c36c6b7ad1f1d8c1b6"
+      },
+      {
+        "instance_id": "rich_3675",
+        "repo": "Textualize/rich",
+        "base_commit": "edc6b0a39b6df1c0e26d409bb5c5eda7149b2de6"
+      },
+      {
+        "instance_id": "fastapi_14258",
+        "repo": "fastapi/fastapi",
+        "base_commit": "e94028ab60d18080810910352bc9129e8046c92d"
+      },
+      {
+        "instance_id": "rich_3043",
+        "repo": "Textualize/rich",
+        "base_commit": "8a616de8e25db3c93abaaa220c493d80878de69d"
+      },
+      {
+        "instance_id": "rich_3471",
+        "repo": "Textualize/rich",
+        "base_commit": "e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf"
+      },
+      {
+        "instance_id": "rich_3777",
+        "repo": "Textualize/rich",
+        "base_commit": "49117ced6648a432d85951f72dce777038f6ce09"
+      },
+      {
+        "instance_id": "fastapi_13786",
+        "repo": "fastapi/fastapi",
+        "base_commit": "e2354a0a063f2fcb890ec568f1a98e136a39fd25"
+      },
+      {
+        "instance_id": "fastapi_14266",
+        "repo": "fastapi/fastapi",
+        "base_commit": "2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211"
+      },
+      {
+        "instance_id": "rich_2943",
+        "repo": "Textualize/rich",
+        "base_commit": "610fd75c433c3dfcd9c296e8b91363979127b9fa"
+      }
+    ],
+    "limitations": [
+      "This is a single-seed, twelve-task mechanism pilot with six FastAPI and six Rich tasks; no Requests task was fresh and qualified for this freeze.",
+      "A prompt deadline is not enforced by the harness; actual first-edit timing is an observed mechanism endpoint.",
+      "The first queued early_patch bundle changed tools and skills as well as prompt text and is not part of this matched contrast.",
+      "A positive pilot difference is not a competition score or evidence of hidden-task generalization."
+    ]
+  },
+  "started_utc": "2026-11-17T06:19:56Z",
+  "devices": [
+    "NVIDIA L4",
+    "NVIDIA L4",
+    "NVIDIA L4",
+    "NVIDIA L4"
+  ],
+  "versions": {
+    "swegemma": "0.2.11",
+    "adk-submission": "0.2.13",
+    "adk-eval-core": "0.1.0",
+    "google-adk": "1.36.1",
+    "vllm": "0.19.1",
+    "torch": "2.10.0"
+  },
+  "source_import_policy": "workspace_source_first_v1",
+  "source_hashes": {
+    "architecture/assertion_contract.py": "3feb2625b30a39dc4da5512fdd8b349f3dec5e4bbef75149969cac13c4d2b45e",
+    "architecture/bootstrap.md": "68a2a1d222894ddc7ed60790bdb0a925f496dd7e5f409d32136eb10d894c998e",
+    "architecture/command.md": "39ec9843090d24fdac08c520fc260501975bee2299ca6b45ec3b7daa60b0abbd",
+    "architecture/concise.md": "070e83f9c3222d3f9b6507e24712bb24b087771d1e928801745b88ab2a89cd2d",
+    "architecture/contract_cli.py": "12888480da41baeb09ae34c723332c7d017140aa320a0ace6ac44ff4cd6b4f75",
+    "architecture/contract_coder.md": "4451845abbbfc6aae4e536901ed21070e00b84d6d71b13ec41d02274cdb99a28",
+    "architecture/early_patch.md": "dd14e857af7cc8dfd33c010ae45130b3a4dace2690d371198a88461bd8399ab5",
+    "architecture/early_patch_matched.md": "0136b19f2952a217fcf0ab78cffdc7b3d32907f10ce7eec564f2ed1a95349f3b",
+    "architecture/envelope.md": "eb8ab3c40796cb1ecbb9389fb64117a9f13b75c52a757e4926022862bc1d69b4",
+    "architecture/guarded.md": "5dd27a6c1b0508bf5ce80f197e65ff56f80a1db0003ebb7ddc477ad4a233df03",
+    "architecture/install_phase.md": "5ef019a9f375865962e112fae90b7294e7f8531dce3c6a794b99f0b11b608577",
+    "architecture/matched_control.md": "47b1326420e5492a4fc21f4c98b57aafa5e9073519104ea0f10ed4891b891168",
+    "architecture/probe.md": "076cb586f5d243a645f927ac752b3649b8e111e1d932a3ad7fb91f5b11b5f1dd",
+    "architecture/runtime.py": "2ae46139099017c37801a201a9e4a5b98349728a1d23d7cf0d31a33896157a21",
+    "architecture/runtime_v2.py": "0cd068c96ca7b2a26345e2a0b0415a72f56bc35a5a3fcd927222ec9de69fef27",
+    "architecture/runtime_v3.py": "3ec6ad7b195495b1bd2c1631480140a798f08dd292dcb0b5d202bda5da2f7a5c",
+    "architecture/runtime_v4.py": "f61bbb99f5974435a1d71fb36de338ceb6c6ad1e85fe867046d77b462e831e70",
+    "architecture/runtime_v5.py": "bcc2fbf041f54c077362886d0ebd82765e3e5e422d77be2fa618c707767881b7",
+    "architecture/split.md": "dbb19e5efeae832063cd25c8e1b85acf0c54dd2a0f0e71c77ef12e27e43aebcc",
+    "architecture/staged_draft.md": "8b54de41f5b47fd5a1627ff8ff2bd899867a471a4d250f90e7c33325105e6e3a",
+    "architecture/staged_verify.md": "8ee7b13272c064c7c4a7f4875e5b9614c3c3c763ea3bc9f34a2498679cf8f8ba",
+    "architecture/transaction.md": "b01146415f7f529d7ea96e703ab592df01142768ff450e347abfb8757a689ce5",
+    "architecture/witness_coder.md": "e62f9c071a9a8d29fdda6413a7988ee7bfb81f4ac9ae51a93d6c78864c69138f",
+    "architecture/witness_contract_v1.py": "b3987e67f935d7691bf1b7fc42d7e6a18eab0c0fdd2a5a2e14a2d094d089deb8",
+    "architecture/witness_install.md": "6ab33cfdf899263ec64710bd59bb8171a801500db51fa325daa403ad37d6c123",
+    "architecture/witness_ledger.py": "3c1b1291619ad49a45bac91ea0e6daa304f66e728667a8ff7381dcf27195877d",
+    "architecture/witness_ledger_v2.py": "3a45ef0d3d9f1f62bb83a3a5357e174ea50bd821feef046ba14b97b0a2c45bf4",
+    "architecture/witness_ledger_v3.py": "00d3e9e2ff719fc001df75404497b233d25084829429f67d2b7648538036437e",
+    "architecture/witness_ledger_v4.py": "b1a4560782f83d448fe10a9c2902e2b6b78826310f132aecaaaeb5cb594018dc",
+    "configs/architecture_v1.json": "45bd2164f4d8680c9cb2ac8db2aca627a2613a0b41833d8fd6a7e6758b6009ab",
+    "configs/pilot.json": "428180c8be658c3b345582f7513e135aae5a2e6352bfe538f580620f36483a7a",
+    "scripts/build_architecture.py": "97c8dad9fb38f5259d9f30774bd6a1363c4d6a56acd86838bdc1059adcbe004b",
+    "scripts/build_submission.py": "5460878e220f90a7c6c904c363bfb2ff1225a6ae0300d9d19100e7ed42b1b807",
+    "scripts/pilot_results.py": "076fee029d78bb948a3535615baa4680a5b1be9bd096c5d3ae677a3a4ba85a87",
+    "scripts/preflight_submission.py": "d89450316349d1debd9df9e3d5d2024f206627acd93aaef3e01ce1933c4a4aa1",
+    "scripts/sandbox_checks.py": "15bb5199e57890c1c7793cbaa3a95892ba7becb272a04ac7ab014011ea5c2c9a",
+    "submission/agent.yaml": "0e9eb4cd594408f9051ca7dc7422d4a4473f6227fee61d6651701ed053887380",
+    "submission/configs/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+    "submission/eval_config.yaml": "35d21a9b175983c9a803397fb65e5b59f12f9b5ff7a1e575209a6ecddfcc7d3a",
+    "submission/prompts/bear_policy.md": "ffbb255e5efba1c74a777822abf03a73cbb77ae5e7d1a39879777fcc31bf7329",
+    "submission/prompts/common.md": "c5e98a749ae7a1c5c1ce4d75250f8787159d2d8013085cd7b08c4c6b76d154c3",
+    "submission/prompts/fixed_policy.md": "9575608242431288df7159695aa7998c0bf26944bea6ae3f7471dec4de2f82b9",
+    "submission/skills/bear-tools/SKILL.md": "0a6880e218a6ec83aa84b4ab8a659c1cea8540f5c5183d9b226135b8d42733f4",
+    "submission/skills/bear-tools/scripts/bear.py": "5ce74d3753da8ffbd130955dd8ad805e39f1cd18d115ee394356f471b4b1552f"
+  },
+  "tasks_sha256": "e4b3fd60f69dbc2b9213e54eeb9636db78aefe92c1d06269d73d9f5f8f3c8ad6",
+  "model_config_sha256": "ba14713d084391532b285f7c252b954b7c6c0db97f427a9d8fb788edc2949168",
+  "sandbox": "official_subprocess_development_backend",
+  "note": "Development architecture search; all tried variants and outcomes retained. No LoRA or labels are supplied to the agent.",
+  "environment_sha256": "717935cdc0acf5c6d34414a3897447128c50b0eb37dd039c481302fda4915868",
+  "runner_sha256": "4904d3b96fe364a8f12fc58b7da686e3b3af1b40a0aa9bd5fff88655cc0eec97",
+  "task_input_hashes": {
+    "fastapi_14306": {
+      "graphs/fastapi_08b09e5236e315b6f10265ed229f130d4befb4ea.json": {
+        "exists": true,
+        "sha256": "25898fc36a61623c5a3e1ca57e59936f28eee71c84e4ec5dce5e10c0f6b622f8",
+        "bytes": 4419006
+      },
+      "embeddings/fastapi_08b09e5236e315b6f10265ed229f130d4befb4ea.npz": {
+        "exists": true,
+        "sha256": "6b628f57d4fbad6398c7188a036c2ea6ba8752634c71392a8b21f9a2856d5508",
+        "bytes": 4902251
+      },
+      "snapshots/fastapi_14306.tgz": {
+        "exists": true,
+        "sha256": "5a305fba65f0d2f2bf4b6470ab4d13b68ff699d75f6264fa421d166974d1fef5",
+        "bytes": 229743707
+      }
+    },
+    "rich_3521": {
+      "graphs/rich_66074922edabeac684434b4d87ee994fb97b0627.json": {
+        "exists": true,
+        "sha256": "09c5d9d6e135b38e44e527010e6c0a1b9ea23da1ccceff69f1a7c021e9e69df0",
+        "bytes": 2286862
+      },
+      "embeddings/rich_66074922edabeac684434b4d87ee994fb97b0627.npz": {
+        "exists": true,
+        "sha256": "134fe447b6d23695b8a8af9a3b87103a6466bbd259cb7c64ea34131cf8416f52",
+        "bytes": 2421421
+      },
+      "snapshots/rich_3521.tgz": {
+        "exists": true,
+        "sha256": "25c32265f1649c4eef6c0f9c295b3f5d16239d0207edb0e0851fe88b15c5d8fd",
+        "bytes": 94207629
+      }
+    },
+    "fastapi_11355": {
+      "graphs/fastapi_811fa898752e7f5697733a2958ff79ad8dfb5276.json": {
+        "exists": true,
+        "sha256": "71bd54efda92336e5cc202343f8d80d635b70367989e79cf416bb7fb7e858226",
+        "bytes": 4393596
+      },
+      "embeddings/fastapi_811fa898752e7f5697733a2958ff79ad8dfb5276.npz": {
+        "exists": true,
+        "sha256": "2125a6e361f52811b4ef0cf0cbcc3c5ef09829cf9fb10f74369e63ebe02d3905",
+        "bytes": 4877106
+      },
+      "snapshots/fastapi_11355.tgz": {
+        "exists": true,
+        "sha256": "221c813ac48ec99474ff8c2805e0f4e8f86a978be78760b609f0c15e25c5ec18",
+        "bytes": 229097851
+      }
+    },
+    "fastapi_14301": {
+      "graphs/fastapi_972a967d5d3fa24d450637c36c6b7ad1f1d8c1b6.json": {
+        "exists": true,
+        "sha256": "d6e8d0e49d4b4a448bd852014c82cb2def2b36d0c17516eee0b27c8a3fe81607",
+        "bytes": 4306296
+      },
+      "embeddings/fastapi_972a967d5d3fa24d450637c36c6b7ad1f1d8c1b6.npz": {
+        "exists": true,
+        "sha256": "d51ef20e1aef113878827a72945755b852f24735574334365651ea773d339337",
+        "bytes": 4695858
+      },
+      "snapshots/fastapi_14301.tgz": {
+        "exists": true,
+        "sha256": "bd0ceaa0d2060c9d29aea4c863ffb97f3f80776f2a38b36b0a8786d2585aaf7e",
+        "bytes": 222669293
+      }
+    },
+    "rich_3675": {
+      "graphs/rich_edc6b0a39b6df1c0e26d409bb5c5eda7149b2de6.json": {
+        "exists": true,
+        "sha256": "9da9b8f5a126b4938f51334797bee1b68a2862e05236b74718de2130d6fd44ac",
+        "bytes": 2288451
+      },
+      "embeddings/rich_edc6b0a39b6df1c0e26d409bb5c5eda7149b2de6.npz": {
+        "exists": true,
+        "sha256": "aa7545c7090767ff031a3962773033f55902129e5a263b13ab4c9d23ea448123",
+        "bytes": 2422339
+      },
+      "snapshots/rich_3675.tgz": {
+        "exists": true,
+        "sha256": "7cb07e8147469a56f4233136be8e10df024e102d32e4e351d14882b851b72f70",
+        "bytes": 94441088
+      }
+    },
+    "fastapi_14258": {
+      "graphs/fastapi_e94028ab60d18080810910352bc9129e8046c92d.json": {
+        "exists": true,
+        "sha256": "19354d620847e7cf29b0c90ca084b19e10662b512fc17472ad20206f7fb08220",
+        "bytes": 4887384
+      },
+      "embeddings/fastapi_e94028ab60d18080810910352bc9129e8046c92d.npz": {
+        "exists": true,
+        "sha256": "314ab643a6dd8eceec41fd30bef08b8d21ae173987ec8cebc15b49edcdf7b040",
+        "bytes": 5648696
+      },
+      "snapshots/fastapi_14258.tgz": {
+        "exists": true,
+        "sha256": "351ec847826fba8ef8093b8c490fb062ddfda88eac33f6bb894b4687ce7f5d88",
+        "bytes": 259958390
+      }
+    },
+    "rich_3043": {
+      "graphs/rich_8a616de8e25db3c93abaaa220c493d80878de69d.json": {
+        "exists": true,
+        "sha256": "5969d69f63b102ab71abc975a67ee2e796351c1830ee4f85e00de106aea85f50",
+        "bytes": 2221729
+      },
+      "embeddings/rich_8a616de8e25db3c93abaaa220c493d80878de69d.npz": {
+        "exists": true,
+        "sha256": "3cc0d00eb121e8f2fae5039b8c15c41b221ae0932aa9459212f64d79e088ac97",
+        "bytes": 2366606
+      },
+      "snapshots/rich_3043.tgz": {
+        "exists": true,
+        "sha256": "71edf847e2907fcde33ce124f6d57871448c8b55aba059cda75bad05b7653d2d",
+        "bytes": 90818810
+      }
+    },
+    "rich_3471": {
+      "graphs/rich_e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf.json": {
+        "exists": true,
+        "sha256": "33208b8cfbe766e0f8af8c54167a90ef339c1d8fc939badd0b4fb56079aa25e4",
+        "bytes": 2267543
+      },
+      "embeddings/rich_e2a982d5ea747f0deb7f78e8eaa5b4be7d9194cf.npz": {
+        "exists": true,
+        "sha256": "fc9f11fbe7d9c03a348a9ad76dededc07ca59ad1fa68e08b0ca9098830a5e1f5",
+        "bytes": 2406467
+      },
+      "snapshots/rich_3471.tgz": {
+        "exists": true,
+        "sha256": "e5741f04e126767135ac1636f15711565a9a96435882bdf0c70564bda080fb8e",
+        "bytes": 92976607
+      }
+    },
+    "rich_3777": {
+      "graphs/rich_49117ced6648a432d85951f72dce777038f6ce09.json": {
+        "exists": true,
+        "sha256": "4542eee1089d7ff1056e88bf618e33fd93ddec5b68fb52522f5a2488a8e07f87",
+        "bytes": 2305624
+      },
+      "embeddings/rich_49117ced6648a432d85951f72dce777038f6ce09.npz": {
+        "exists": true,
+        "sha256": "ba8128bfe2b3f75d3c45ef7f2e6285b49d1aacb631cde30321aa972d655fe7ca",
+        "bytes": 2432379
+      },
+      "snapshots/rich_3777.tgz": {
+        "exists": true,
+        "sha256": "6df90ba3a5f1339ce74e421e0341138add5ec1d9ec3cc8a1794f72726166cd78",
+        "bytes": 95182145
+      }
+    },
+    "fastapi_13786": {
+      "graphs/fastapi_e2354a0a063f2fcb890ec568f1a98e136a39fd25.json": {
+        "exists": true,
+        "sha256": "23d8b81db65c4ec34a06af3cef31abf8767d3529d6474f5a769b98d42b7c450e",
+        "bytes": 4320639
+      },
+      "embeddings/fastapi_e2354a0a063f2fcb890ec568f1a98e136a39fd25.npz": {
+        "exists": true,
+        "sha256": "3386bb9fc4adc54000928843a5d01169611c9a93da2635ce667dee01678259aa",
+        "bytes": 4722407
+      },
+      "snapshots/fastapi_13786.tgz": {
+        "exists": true,
+        "sha256": "f6a2b3fe75e54cac68642f542932a236c9d95502b7cecf7444a401ccc59bc7a6",
+        "bytes": 225016644
+      }
+    },
+    "fastapi_14266": {
+      "graphs/fastapi_2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211.json": {
+        "exists": true,
+        "sha256": "4ced725ca06d6c7c7662fd4f7153e8860fd75faccee253b734396a0d15f98a20",
+        "bytes": 4275565
+      },
+      "embeddings/fastapi_2cf04ee30db9df2db04a5b1e0d2c625dfbf1a211.npz": {
+        "exists": true,
+        "sha256": "bde845fdfe09c4333b7b231f7cb2eac3804a2595105e06b7dffdd7a1c60909c1",
+        "bytes": 4632223
+      },
+      "snapshots/fastapi_14266.tgz": {
+        "exists": true,
+        "sha256": "ad0ea388809562bb74d3b9bff453ce9d4cf4459b771f5fcecc8031f31b65d935",
+        "bytes": 221646802
+      }
+    },
+    "rich_2943": {
+      "graphs/rich_610fd75c433c3dfcd9c296e8b91363979127b9fa.json": {
+        "exists": true,
+        "sha256": "976d0562cd1245357e98e16cf2e81beddb2e277a065daed248752616e395ecf1",
+        "bytes": 2253855
+      },
+      "embeddings/rich_610fd75c433c3dfcd9c296e8b91363979127b9fa.npz": {
+        "exists": true,
+        "sha256": "ea5ea4f6d923a1a6407e93071324502e3a317577495ba27069500af9bdfa8d44",
+        "bytes": 2394962
+      },
+      "snapshots/rich_2943.tgz": {
+        "exists": true,
+        "sha256": "9b7afcf417a93866ce39ec0feec48e8b2448423f098ec28172171f31dd1e05ad",
+        "bytes": 92032925
+      }
+    }
+  },
+  "compilation": {
+    "matched_control": {
+      "compiled": true,
+      "tool_names": [
+        "edit_file",
+        "get_code_neighbors",
+        "get_code_subgraph",
+        "get_status",
+        "list_skills",
+        "load_skill",
+        "load_skill_resource",
+        "read_file",
+        "run_command",
+        "run_skill_script",
+        "search_similar_code",
+        "submit_patch",
+        "write_file"
+      ],
+      "model_calls": 0
+    },
+    "early_patch_matched": {
+      "compiled": true,
+      "tool_names": [
+        "edit_file",
+        "get_code_neighbors",
+        "get_code_subgraph",
+        "get_status",
+        "list_skills",
+        "load_skill",
+        "load_skill_resource",
+        "read_file",
+        "run_command",
+        "run_skill_script",
+        "search_similar_code",
+        "submit_patch",
+        "write_file"
+      ],
+      "model_calls": 0
+    }
+  },
+  "built_agent_hashes": {
+    "matched_control": {
+      "agent.yaml": "f9ff29e67e4e846a1fb05265b7a86ee207979b467b879503ea69d012733d42b9",
+      "configs/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+      "eval_config.yaml": "35d21a9b175983c9a803397fb65e5b59f12f9b5ff7a1e575209a6ecddfcc7d3a",
+      "prompts/bear_policy.md": "ffbb255e5efba1c74a777822abf03a73cbb77ae5e7d1a39879777fcc31bf7329",
+      "prompts/common.md": "c5e98a749ae7a1c5c1ce4d75250f8787159d2d8013085cd7b08c4c6b76d154c3",
+      "prompts/fixed_policy.md": "9575608242431288df7159695aa7998c0bf26944bea6ae3f7471dec4de2f82b9",
+      "prompts/system.md": "1d673531439c60daba5d147f33e53b5434a89fb1998669614eda7b314214e8f8",
+      "skills/bear-tools/SKILL.md": "0a6880e218a6ec83aa84b4ab8a659c1cea8540f5c5183d9b226135b8d42733f4",
+      "skills/bear-tools/scripts/bear.py": "5ce74d3753da8ffbd130955dd8ad805e39f1cd18d115ee394356f471b4b1552f"
+    },
+    "early_patch_matched": {
+      "agent.yaml": "f9ff29e67e4e846a1fb05265b7a86ee207979b467b879503ea69d012733d42b9",
+      "configs/sampling.yaml": "de2a5610ffcad0701e7f054f02f9e7959bb7aebfdfe996b733825a0dd212a945",
+      "eval_config.yaml": "35d21a9b175983c9a803397fb65e5b59f12f9b5ff7a1e575209a6ecddfcc7d3a",
+      "prompts/bear_policy.md": "ffbb255e5efba1c74a777822abf03a73cbb77ae5e7d1a39879777fcc31bf7329",
+      "prompts/common.md": "c5e98a749ae7a1c5c1ce4d75250f8787159d2d8013085cd7b08c4c6b76d154c3",
+      "prompts/fixed_policy.md": "9575608242431288df7159695aa7998c0bf26944bea6ae3f7471dec4de2f82b9",
+      "prompts/system.md": "6f297203917659ba98a7939cea9ff6432f1ab05269adfa7d693cf4463a8712d0",
+      "skills/bear-tools/SKILL.md": "0a6880e218a6ec83aa84b4ab8a659c1cea8540f5c5183d9b226135b8d42733f4",
+      "skills/bear-tools/scripts/bear.py": "5ce74d3753da8ffbd130955dd8ad805e39f1cd18d115ee394356f471b4b1552f"
+    }
+  },
+  "server_extra_args": [
+    "--hf-overrides",
+    "{\"architectures\": [\"Gemma4ForCausalLM\"], \"model_type\": \"gemma4\"}"
+  ],
+  "server_startup_seconds": 203.26774943100008,
+  "finished_utc": "2026-11-17T08:01:56Z"
+}

@@ -1,0 +1,31 @@
+{
+  "created_utc": "2026-11-12T07:29:14Z",
+  "tasks": [
+    {
+      "instance_id": "fastapi_14371",
+      "repo": "fastapi/fastapi",
+      "base_commit": "3fe6522aaed4d36d6a38175a4a8137ee0fc62451"
+    },
+    {
+      "instance_id": "fastapi_14372",
+      "repo": "fastapi/fastapi",
+      "base_commit": "566e3157a5517784c741dbf36e39687af326fe90"
+    },
+    {
+      "instance_id": "requests_7205",
+      "repo": "psf/requests",
+      "base_commit": "1b40fdd004bfc8ba5301bcf8a6908264e9b6b877"
+    },
+    {
+      "instance_id": "requests_6592",
+      "repo": "psf/requests",
+      "base_commit": "0b4d494192de489701d3a2e32acef8fb5d3f042e"
+    }
+  ],
+  "primary_qualification_sha256": "6b8c34e80acc503c18302af2c94ab2e6982dc4fbbb0052cd3b8176ff9b0cebfd",
+  "reason": "Two original heldout tasks fail pre-inference verification controls. Qualify next two by the original hash ordering in each affected repository; retain first eligible per required replacement. No model repair outcomes on heldout are available.",
+  "excluded_primary": {
+    "fastapi_15745": "verification_unavailable",
+    "requests_6629": "reference_patch_not_verified_on_workspace_source"
+  }
+}

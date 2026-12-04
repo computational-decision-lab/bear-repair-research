@@ -1,0 +1,163 @@
+{
+  "scope": "Exact source-definition ID coverage in the listed packages of one public base snapshot; not all repositories.",
+  "instance_id": "httpx_3672",
+  "packages": [
+    "httpx",
+    "ahttpx"
+  ],
+  "snapshot_sha256": "d1afdad9b9d433ebc345968ed90c4c401ed82f5fdfd27ab82eeaf92a49d9e2ed",
+  "graph_sha256": "85e7d53e72ea73db45bef4db2941e57a798219a68b4d2015be669c8863612c5c",
+  "production_python_files": 32,
+  "parse_errors": [],
+  "coverage": {
+    "class": {
+      "source_definitions": 75,
+      "ids_present_in_graph": 75,
+      "missing_ids": []
+    },
+    "sync_function": {
+      "source_definitions": 521,
+      "ids_present_in_graph": 520,
+      "missing_ids": [
+        "httpx._server.serve_http.handler"
+      ]
+    },
+    "async_function": {
+      "source_definitions": 100,
+      "ids_present_in_graph": 0,
+      "missing_ids": [
+        "ahttpx._client.Client.__aenter__",
+        "ahttpx._client.Client.__aexit__",
+        "ahttpx._client.Client.close",
+        "ahttpx._client.Client.delete",
+        "ahttpx._client.Client.get",
+        "ahttpx._client.Client.patch",
+        "ahttpx._client.Client.post",
+        "ahttpx._client.Client.put",
+        "ahttpx._client.Client.request",
+        "ahttpx._client.Client.stream",
+        "ahttpx._client.RedirectMiddleware.close",
+        "ahttpx._client.RedirectMiddleware.send",
+        "ahttpx._network.NetworkBackend.connect",
+        "ahttpx._network.NetworkBackend.connect_tls",
+        "ahttpx._network.NetworkBackend.serve",
+        "ahttpx._network.NetworkBackend.serve.callback",
+        "ahttpx._network.NetworkServer.__aenter__",
+        "ahttpx._network.NetworkServer.__aexit__",
+        "ahttpx._network.NetworkStream.__aenter__",
+        "ahttpx._network.NetworkStream.__aexit__",
+        "ahttpx._network.NetworkStream.close",
+        "ahttpx._network.NetworkStream.read",
+        "ahttpx._network.NetworkStream.write",
+        "ahttpx._parsers.HTTPParser.close",
+        "ahttpx._parsers.HTTPParser.complete",
+        "ahttpx._parsers.HTTPParser.recv_body",
+        "ahttpx._parsers.HTTPParser.recv_headers",
+        "ahttpx._parsers.HTTPParser.recv_method_line",
+        "ahttpx._parsers.HTTPParser.recv_status_line",
+        "ahttpx._parsers.HTTPParser.send_body",
+        "ahttpx._parsers.HTTPParser.send_headers",
+        "ahttpx._parsers.HTTPParser.send_method_line",
+        "ahttpx._parsers.HTTPParser.send_status_line",
+        "ahttpx._parsers.ReadAheadParser._read_some",
+        "ahttpx._parsers.ReadAheadParser.read",
+        "ahttpx._parsers.ReadAheadParser.read_until",
+        "ahttpx._pool.Connection.__aenter__",
+        "ahttpx._pool.Connection.__aexit__",
+        "ahttpx._pool.Connection._close",
+        "ahttpx._pool.Connection._complete",
+        "ahttpx._pool.Connection._recv_body",
+        "ahttpx._pool.Connection._recv_head",
+        "ahttpx._pool.Connection._send_body",
+        "ahttpx._pool.Connection._send_head",
+        "ahttpx._pool.Connection.close",
+        "ahttpx._pool.Connection.request",
+        "ahttpx._pool.Connection.send",
+        "ahttpx._pool.Connection.stream",
+        "ahttpx._pool.ConnectionPool.__aenter__",
+        "ahttpx._pool.ConnectionPool.__aexit__",
+        "ahttpx._pool.ConnectionPool._cleanup",
+        "ahttpx._pool.ConnectionPool._get_connection",
+        "ahttpx._pool.ConnectionPool.close",
+        "ahttpx._pool.ConnectionPool.send",
+        "ahttpx._pool.Transport.close",
+        "ahttpx._pool.Transport.request",
+        "ahttpx._pool.Transport.send",
+        "ahttpx._pool.Transport.stream",
+        "ahttpx._pool.open_connection",
+        "ahttpx._quickstart.delete",
+        "ahttpx._quickstart.get",
+        "ahttpx._quickstart.patch",
+        "ahttpx._quickstart.post",
+        "ahttpx._quickstart.put",
+        "ahttpx._request.Request.__aenter__",
+        "ahttpx._request.Request.__aexit__",
+        "ahttpx._request.Request.close",
+        "ahttpx._request.Request.read",
+        "ahttpx._response.Response.__aenter__",
+        "ahttpx._response.Response.__aexit__",
+        "ahttpx._response.Response.close",
+        "ahttpx._response.Response.read",
+        "ahttpx._server.HTTPConnection._complete",
+        "ahttpx._server.HTTPConnection._recv_body",
+        "ahttpx._server.HTTPConnection._recv_head",
+        "ahttpx._server.HTTPConnection._send_body",
+        "ahttpx._server.HTTPConnection._send_head",
+        "ahttpx._server.HTTPConnection.close",
+        "ahttpx._server.HTTPConnection.handle_requests",
+        "ahttpx._server.HTTPServer.wait",
+        "ahttpx._server.run",
+        "ahttpx._server.serve_http",
+        "ahttpx._server.serve_http.handler",
+        "ahttpx._streams.ByteStream.close",
+        "ahttpx._streams.ByteStream.read",
+        "ahttpx._streams.DuplexStream.close",
+        "ahttpx._streams.DuplexStream.read",
+        "ahttpx._streams.DuplexStream.write",
+        "ahttpx._streams.FileStream.close",
+        "ahttpx._streams.FileStream.read",
+        "ahttpx._streams.HTTPStream.close",
+        "ahttpx._streams.HTTPStream.read",
+        "ahttpx._streams.MultiPartStream._read_next_section",
+        "ahttpx._streams.MultiPartStream.close",
+        "ahttpx._streams.MultiPartStream.read",
+        "ahttpx._streams.Stream.__aenter__",
+        "ahttpx._streams.Stream.__aexit__",
+        "ahttpx._streams.Stream.close",
+        "ahttpx._streams.Stream.read",
+        "ahttpx._streams.Stream.write"
+      ]
+    }
+  },
+  "by_namespace": {
+    "httpx": {
+      "class": {
+        "source_definitions": 38,
+        "ids_present_in_graph": 38
+      },
+      "sync_function": {
+        "source_definitions": 319,
+        "ids_present_in_graph": 318
+      },
+      "async_function": {
+        "source_definitions": 0,
+        "ids_present_in_graph": 0
+      }
+    },
+    "ahttpx": {
+      "class": {
+        "source_definitions": 37,
+        "ids_present_in_graph": 37
+      },
+      "sync_function": {
+        "source_definitions": 202,
+        "ids_present_in_graph": 202
+      },
+      "async_function": {
+        "source_definitions": 100,
+        "ids_present_in_graph": 0
+      }
+    }
+  },
+  "graph_node_texts_containing_async_def": 0
+}
